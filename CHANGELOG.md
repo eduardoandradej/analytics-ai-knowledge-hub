@@ -9,6 +9,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 - O link "Idealizador e mantenedor" do rodapé, discreto demais, virou um cartão sóbrio: ícone neutro de pessoa (sem fotografia), "Eduardo Andrade", "Idealizador e mantenedor do AAI HUB" e o ícone do Credly. O corpo do README continua sem destaques pessoais.
 - `docs/mantenedor.md` com link para as certificações no Credly, único perfil externo.
 - Diretriz de identidade coletiva e teste atualizados para o novo formato.
+- Rodapé (aviso e cartão) alinhado à esquerda.
 
 ### Adicionado
 

@@ -169,13 +169,11 @@ Detalhes em [AGENTS.md](AGENTS.md) (modelo operacional), [docs/fluxo-git.md](doc
 
 ---
 
-<div align="center"><sub>AAI HUB · iniciativa independente de estudantes, sem vínculo oficial com a FGV · conteúdo externo pertence aos respectivos titulares · acesso gratuito não implica direito de redistribuição</sub></div>
+<sub>AAI HUB · iniciativa independente de estudantes, sem vínculo oficial com a FGV · conteúdo externo pertence aos respectivos titulares · acesso gratuito não implica direito de redistribuição</sub>
 
-<div align="center">
 <table>
 <tr>
 <td><a href="docs/mantenedor.md"><img src="assets/avatar.svg" width="56" alt="Ícone de pessoa"></a></td>
 <td><a href="docs/mantenedor.md"><strong>Eduardo Andrade</strong></a><br><sub>Idealizador e mantenedor do AAI HUB</sub><br><a href="https://www.credly.com/users/eduardoandradej"><img src="assets/icone-credly.svg" width="20" alt="Certificações (Credly)"></a></td>
 </tr>
 </table>
-</div>

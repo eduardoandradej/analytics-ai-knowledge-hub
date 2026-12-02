@@ -1,0 +1,42 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "titulo",
+      "url",
+      "idioma",
+      "tipo",
+      "disciplinas",
+      "status",
+      "acesso",
+      "licenca"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "disciplinas": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        }
+      },
+      "status": {
+        "enum": [
+          "pendente",
+          "validado",
+          "indisponivel",
+          "revisar"
+        ]
+      }
+    }
+  }
+}

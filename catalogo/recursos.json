@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "r001",
+    "titulo": "CS50 Python",
+    "url": "https://cs50.harvard.edu/python/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r002",
+    "titulo": "CS50 R",
+    "url": "https://cs50.harvard.edu/r/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r003",
+    "titulo": "CS50 SQL",
+    "url": "https://cs50.harvard.edu/sql/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      3
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r004",
+    "titulo": "CS50 AI",
+    "url": "https://cs50.harvard.edu/ai/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r005",
+    "titulo": "Cibele Russo USP",
+    "url": "https://www.youtube.com/@CibeleRussoUSP",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r006",
+    "titulo": "Ciência de Dados Cibele Russo (repositório comunitário)",
+    "url": "https://github.com/alexander-stack1/ciencia-de-dados-cibele-russo",
+    "idioma": "pt",
+    "tipo": "repositorio",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r007",
+    "titulo": "DSA Blog",
+    "url": "https://blog.dsacademy.com.br/",
+    "idioma": "pt",
+    "tipo": "blog",
+    "disciplinas": [
+      2,
+      12,
+      13
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r008",
+    "titulo": "Data Science Academy",
+    "url": "https://www.datascienceacademy.com.br/",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r009",
+    "titulo": "ICMC DATA Python",
+    "url": "https://github.com/icmc-data/Curso-de-Python-2024",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r010",
+    "titulo": "Curso POLEN USP",
+    "url": "https://sites.usp.br/pen/curso-polen/",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r011",
+    "titulo": "e-Aulas USP",
+    "url": "https://eaulas.usp.br/",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r012",
+    "titulo": "UNIVESP TV",
+    "url": "https://www.youtube.com/@univesptv",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      1,
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r013",
+    "titulo": "IMPA",
+    "url": "https://impa.br/",
+    "idioma": "pt",
+    "tipo": "instituicao",
+    "disciplinas": [
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r014",
+    "titulo": "Escola Virtual de Governo",
+    "url": "https://www.escolavirtual.gov.br/",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      16,
+      17
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r015",
+    "titulo": "SciELO",
+    "url": "https://www.scielo.br/",
+    "idioma": "multi",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      19,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r016",
+    "titulo": "CAPES",
+    "url": "https://www.periodicos.capes.gov.br/",
+    "idioma": "multi",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      19,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r017",
+    "titulo": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/",
+    "idioma": "en",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r018",
+    "titulo": "Stanford CS229",
+    "url": "https://cs229.stanford.edu/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r019",
+    "titulo": "Stanford CS224N",
+    "url": "https://web.stanford.edu/class/cs224n/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      10
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r020",
+    "titulo": "Stanford CS231N",
+    "url": "https://cs231n.stanford.edu/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r021",
+    "titulo": "Coursera",
+    "url": "https://www.coursera.org/",
+    "idioma": "multi",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r022",
+    "titulo": "edX",
+    "url": "https://www.edx.org/",
+    "idioma": "multi",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r023",
+    "titulo": "Google ML Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "idioma": "multi",
+    "tipo": "curso",
+    "disciplinas": [
+      5
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r024",
+    "titulo": "fast.ai",
+    "url": "https://course.fast.ai/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r025",
+    "titulo": "Hugging Face Learn",
+    "url": "https://huggingface.co/learn",
+    "idioma": "multi",
+    "tipo": "curso",
+    "disciplinas": [
+      10,
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r026",
+    "titulo": "Full Stack Deep Learning",
+    "url": "https://fullstackdeeplearning.com/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      14
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r027",
+    "titulo": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "idioma": "en",
+    "tipo": "plataforma",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r028",
+    "titulo": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/training/",
+    "idioma": "multi",
+    "tipo": "plataforma",
+    "disciplinas": [
+      12,
+      16
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r029",
+    "titulo": "ML Zoomcamp",
+    "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      5
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r030",
+    "titulo": "Data Engineering Zoomcamp",
+    "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      12,
+      13
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r031",
+    "titulo": "MLOps Zoomcamp",
+    "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      14
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r032",
+    "titulo": "Introduction to Statistical Learning",
+    "url": "https://www.statlearning.com/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      2,
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r033",
+    "titulo": "Mathematics for Machine Learning",
+    "url": "https://mml-book.github.io/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r034",
+    "titulo": "R for Data Science",
+    "url": "https://r4ds.hadley.nz/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2,
+      15
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r035",
+    "titulo": "Python for Data Analysis",
+    "url": "https://wesmckinney.com/book/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r036",
+    "titulo": "OpenIntro Statistics",
+    "url": "https://www.openintro.org/book/os/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r037",
+    "titulo": "Elements of Statistical Learning",
+    "url": "https://hastie.su.domains/ElemStatLearn/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r038",
+    "titulo": "Deep Learning",
+    "url": "https://www.deeplearningbook.org/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r039",
+    "titulo": "Dive into Deep Learning",
+    "url": "https://d2l.ai/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      9,
+      10
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r040",
+    "titulo": "Speech and Language Processing",
+    "url": "https://web.stanford.edu/~jurafsky/slp3/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      10
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r041",
+    "titulo": "Forecasting Principles and Practice",
+    "url": "https://otexts.com/fpp3/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      18
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r042",
+    "titulo": "Geocomputation with R",
+    "url": "https://r.geocompx.org/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      7
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r043",
+    "titulo": "Network Science",
+    "url": "https://networksciencebook.com/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      8
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r044",
+    "titulo": "Think Python",
+    "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r045",
+    "titulo": "StatQuest",
+    "url": "https://www.youtube.com/@statquest",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r046",
+    "titulo": "3Blue1Brown",
+    "url": "https://www.youtube.com/@3blue1brown",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r047",
+    "titulo": "Andrej Karpathy",
+    "url": "https://www.youtube.com/@AndrejKarpathy",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      9,
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r048",
+    "titulo": "Curso em Vídeo",
+    "url": "https://www.youtube.com/@CursoemVideo",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r049",
+    "titulo": "Programação Dinâmica",
+    "url": "https://www.youtube.com/@pgdinamica",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r050",
+    "titulo": "Didática Tech",
+    "url": "https://www.youtube.com/@didaticatech",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r051",
+    "titulo": "Universo Discreto",
+    "url": "https://www.youtube.com/@UniversoDiscreto",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r052",
+    "titulo": "Filipe Deschamps",
+    "url": "https://www.youtube.com/@FilipeDeschamps",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r053",
+    "titulo": "MIT OCW YouTube",
+    "url": "https://www.youtube.com/@mitocw",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r054",
+    "titulo": "Harvard CS50 YouTube",
+    "url": "https://www.youtube.com/@cs50",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      1,
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r055",
+    "titulo": "Stanford Online",
+    "url": "https://www.youtube.com/@stanfordonline",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      9,
+      10
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r056",
+    "titulo": "DeepLearning.AI",
+    "url": "https://www.youtube.com/@Deeplearningai",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      9,
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r057",
+    "titulo": "PostgreSQL",
+    "url": "https://www.postgresql.org/docs/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      3
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r058",
+    "titulo": "MongoDB University",
+    "url": "https://learn.mongodb.com/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      4
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r059",
+    "titulo": "Apache Spark",
+    "url": "https://spark.apache.org/docs/latest/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      13
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r060",
+    "titulo": "QGIS",
+    "url": "https://docs.qgis.org/",
+    "idioma": "multi",
+    "tipo": "documentacao",
+    "disciplinas": [
+      7
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r061",
+    "titulo": "NetworkX",
+    "url": "https://networkx.org/documentation/stable/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      8
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r062",
+    "titulo": "Scikit-learn",
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      5,
+      6
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r063",
+    "titulo": "PyTorch",
+    "url": "https://pytorch.org/tutorials/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r064",
+    "titulo": "MLflow",
+    "url": "https://mlflow.org/docs/latest/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      14
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r065",
+    "titulo": "OpenAI Cookbook",
+    "url": "https://cookbook.openai.com/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r066",
+    "titulo": "Anthropic Docs",
+    "url": "https://docs.anthropic.com/",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r067",
+    "titulo": "ISP Dados",
+    "url": "https://www.ispdados.rj.gov.br/",
+    "idioma": "pt",
+    "tipo": "dataset",
+    "disciplinas": [
+      2,
+      7,
+      18
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r068",
+    "titulo": "IBGE",
+    "url": "https://www.ibge.gov.br/",
+    "idioma": "pt",
+    "tipo": "dataset",
+    "disciplinas": [
+      7,
+      18
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r069",
+    "titulo": "Dados Abertos",
+    "url": "https://dados.gov.br/",
+    "idioma": "pt",
+    "tipo": "dataset",
+    "disciplinas": [
+      12,
+      18
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r070",
+    "titulo": "Base dos Dados",
+    "url": "https://basedosdados.org/",
+    "idioma": "pt",
+    "tipo": "dataset",
+    "disciplinas": [
+      12,
+      13
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r071",
+    "titulo": "Fórum Brasileiro de Segurança Pública",
+    "url": "https://forumseguranca.org.br/",
+    "idioma": "pt",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      18,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r072",
+    "titulo": "IPEA",
+    "url": "https://www.ipea.gov.br/",
+    "idioma": "pt",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      18,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r073",
+    "titulo": "UNODC Data",
+    "url": "https://dataunodc.un.org/",
+    "idioma": "en",
+    "tipo": "dataset",
+    "disciplinas": [
+      18
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r074",
+    "titulo": "NIST AI Resource Center",
+    "url": "https://airc.nist.gov/",
+    "idioma": "en",
+    "tipo": "governanca",
+    "disciplinas": [
+      16,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r075",
+    "titulo": "Google Scholar",
+    "url": "https://scholar.google.com/",
+    "idioma": "multi",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      19,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r076",
+    "titulo": "arXiv",
+    "url": "https://arxiv.org/",
+    "idioma": "en",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      19
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r077",
+    "titulo": "Awesome",
+    "url": "https://github.com/sindresorhus/awesome",
+    "idioma": "en",
+    "tipo": "repositorio",
+    "disciplinas": [
+      17
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r078",
+    "titulo": "Awesome Machine Learning",
+    "url": "https://github.com/josephmisiti/awesome-machine-learning",
+    "idioma": "en",
+    "tipo": "repositorio",
+    "disciplinas": [
+      5
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r079",
+    "titulo": "OSSU Computer Science",
+    "url": "https://github.com/ossu/computer-science",
+    "idioma": "en",
+    "tipo": "repositorio",
+    "disciplinas": [
+      1
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r080",
+    "titulo": "OSSU Data Science",
+    "url": "https://github.com/ossu/data-science",
+    "idioma": "en",
+    "tipo": "repositorio",
+    "disciplinas": [
+      2
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r081",
+    "titulo": "Made With ML",
+    "url": "https://madewithml.com/",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      14,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r082",
+    "titulo": "The Turing Way",
+    "url": "https://the-turing-way.netlify.app/",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      17,
+      19,
+      20
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r083",
+    "titulo": "Roadmap.sh",
+    "url": "https://roadmap.sh/",
+    "idioma": "en",
+    "tipo": "plataforma",
+    "disciplinas": [
+      1,
+      12
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r084",
+    "titulo": "Papers With Code",
+    "url": "https://github.com/paperswithcode",
+    "idioma": "en",
+    "tipo": "repositorio",
+    "disciplinas": [
+      19
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r085",
+    "titulo": "Introdução à IA Generativa",
+    "url": "https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r086",
+    "titulo": "Engenharia de Prompts",
+    "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r087",
+    "titulo": "System Prompts e RAG",
+    "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r088",
+    "titulo": "IA Generativa no Ensino",
+    "url": "https://www.youtube.com/playlist?list=PL_kRkvxqHjkqjnhAdSdejAkyQf1TnPkNM",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r089",
+    "titulo": "Ensino com IA",
+    "url": "https://www.hbsp.harvard.edu/educator-training/teaching-with-ai",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r090",
+    "titulo": "Fundamentos de IA Generativa",
+    "url": "https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r091",
+    "titulo": "CS50x IA",
+    "url": "https://cs50.harvard.edu/x/weeks/ai/",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      9
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r092",
+    "titulo": "CS50 Extension IA",
+    "url": "https://cs50.harvard.edu/extension/2025/spring/weeks/10/",
+    "idioma": "en",
+    "tipo": "aula",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r093",
+    "titulo": "GPT-4 (título a confirmar)",
+    "url": "https://www.youtube.com/watch?v=vw-KWfKwvTQ",
+    "idioma": "en",
+    "tipo": "video",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  },
+  {
+    "id": "r094",
+    "titulo": "LLMs and the End of Programming",
+    "url": "https://www.youtube.com/watch?v=JhCl-GeT4jw",
+    "idioma": "en",
+    "tipo": "video",
+    "disciplinas": [
+      11
+    ],
+    "status": "pendente",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "data_verificacao": null
+  }
+]

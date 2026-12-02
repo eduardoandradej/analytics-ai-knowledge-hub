@@ -26,7 +26,7 @@
 
 ## Próximos
 
-- [ ] Concluir as 31 referências do AAI-0002 em revisão (ver motivos em `docs/validacao-fontes.md`, rodada 2), liberando os hosts de redirecionamento (sites2.icmc.usp.br, revista.ibraspp.com.br) e conferindo manualmente as páginas com bloqueio automatizado.
+- [ ] Conferir manualmente no navegador as 24 referências do AAI-0002 em revisão (lista em `docs/validacao-fontes.md`, rodada 2b).
 
 - [ ] Testar a navegação com colegas em celulares reais e no aplicativo do GitHub; registrar ajustes.
 - [ ] Avaliar habilitar Discussions para dúvidas da comunidade (decisão do mantenedor).

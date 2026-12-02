@@ -10,7 +10,7 @@
 
 Artigos publicados, preprints e relatórios institucionais, separados para não confundir revisão por pares com divulgação prévia.
 
-**14 referências** · ✅ 11 validadas · 🇧🇷 4 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
+**14 referências** · ✅ 13 validadas · 🇧🇷 4 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
 
 **Nesta página:** [Artigos publicados](#publicados) (2) · [Preprints](#preprints) (9) · [Relatórios institucionais](#relatorios) (3)
 
@@ -22,8 +22,8 @@ Artigos publicados, preprints e relatórios institucionais, separados para não 
 
 | Recurso | Autoria | Idioma | Temas | Nível | Acesso | Status |
 |---|---|---|---|---|---|---|
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Luciano Rocha de Oliveira; Américo Bedê Jr. · Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | Governança, ética e riscos de IA, Dados públicos e segurança pública, Pesquisa científica e metodologia |  | Livre, sem cadastro | ✅ validado |
 | [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | Governança, ética e riscos de IA, Pesquisa científica e metodologia |  | Não verificado | 🔎 revisar |
-| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | Governança, ética e riscos de IA, Dados públicos e segurança pública, Pesquisa científica e metodologia |  | Não verificado | 🔎 revisar |
 
 [↑ Topo](#topo)
 
@@ -53,7 +53,7 @@ Artigos publicados, preprints e relatórios institucionais, separados para não 
 |---|---|---|---|---|---|---|
 | [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | Dados públicos e segurança pública |  | Livre, sem cadastro | ✅ validado |
 | [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | Ministério da Justiça e Segurança Pública | 🇧🇷 pt | Dados públicos e segurança pública |  | Livre, sem cadastro | ✅ validado |
-| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | Governança, ética e riscos de IA |  | Não verificado | 🔎 revisar |
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | Governança, ética e riscos de IA |  | Livre, sem cadastro | ✅ validado |
 
 [↑ Topo](#topo)
 

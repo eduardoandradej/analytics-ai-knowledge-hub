@@ -10,7 +10,7 @@
 
 Aulas em vídeo, playlists e canais de aulas. Coleções de aulas nem sempre são playlists do YouTube: confira a página de origem.
 
-**37 referências** · ✅ 24 validadas · 🇧🇷 12 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
+**37 referências** · ✅ 27 validadas · 🇧🇷 12 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
 
 **Nesta página:** [🇧🇷 Em português](#portugues) (12) · [🌐 Outros idiomas](#outros-idiomas) (25)
 
@@ -51,14 +51,14 @@ Aulas em vídeo, playlists e canais de aulas. Coleções de aulas nem sempre sã
 | [The Science and Implications of Generative AI - Class 4](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4) <sub>`r086`</sub> | Harvard Kennedy School | 🇬🇧 en | IA generativa |  | Livre, sem cadastro | ✅ validado |
 | [The Science and Implications of Generative AI - Class 5](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5) <sub>`r087`</sub> | Harvard Kennedy School | 🇬🇧 en | IA generativa |  | Livre, sem cadastro | ✅ validado |
 | [The Basics of Generative AI](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai) <sub>`r090`</sub> | Harvard Kennedy School | 🇬🇧 en | IA generativa |  | Livre, sem cadastro | ✅ validado |
+| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | Matemática para dados e IA |  | Livre, sem cadastro | ✅ validado |
+| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | Matemática para dados e IA |  | Livre, sem cadastro | ✅ validado |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | IA e redes neurais |  | Livre, sem cadastro | ✅ validado |
 | [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | Estatística e inferência |  | Livre, sem cadastro | ✅ validado |
 | [Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | Estatística e inferência |  | Livre, sem cadastro | ✅ validado |
 | [Machine Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) <sub>`r146`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | Machine Learning |  | Livre, sem cadastro | ✅ validado |
 | [Statistics and Machine Learning in R](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | Estatística e inferência |  | Livre, sem cadastro | ✅ validado |
 | [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | Estatística e inferência |  | Livre, sem cadastro | ✅ validado |
-| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson | 🇬🇧 en | Matemática para dados e IA |  | Não verificado | 🔎 revisar |
-| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson | 🇬🇧 en | Matemática para dados e IA |  | Não verificado | 🔎 revisar |
-| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | IA e redes neurais |  | Não verificado | 🔎 revisar |
 | [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | Estatística e inferência |  | Não verificado | 🔎 revisar |
 | [StatQuest](https://www.youtube.com/@statquest) <sub>`r045`</sub> |  | 🇬🇧 en | Estatística e inferência, Machine Learning |  | Não verificado | ⏳ pendente |
 | [3Blue1Brown](https://www.youtube.com/@3blue1brown) <sub>`r046`</sub> |  | 🇬🇧 en | Matemática para dados e IA, IA e redes neurais |  | Não verificado | ⏳ pendente |

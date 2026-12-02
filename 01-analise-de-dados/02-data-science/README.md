@@ -17,7 +17,7 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_58 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_58 referências no catálogo · ✅ 25 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
@@ -44,6 +44,8 @@ _58 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente;
 | [Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Statistics and Machine Learning in R](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites2.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Francisco A. Rodrigues Website](https://sites2.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Kaggle Learn](https://www.kaggle.com/learn) <sub>`r027`</sub> | Kaggle (Google) | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
 | [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> |  | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
@@ -51,8 +53,6 @@ _58 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente;
 | [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Soluções Preditivas Baseadas em Dados com o Uso do R e do Python](https://www4.escolavirtual.gov.br/curso/1049/governoms) <sub>`r129`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
-| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
-| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Materiais de Estatística](https://www.est.ufpr.br/materiais.html) <sub>`r154`</sub> | UFPR | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Estatística: materiais didáticos](https://edisciplinas.usp.br/course/index.php?categoryid=6023&lang=pt_br) <sub>`r156`</sub> | USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |

@@ -10,7 +10,7 @@
 
 Cursos abertos de universidades e escolas de governo. Verifique cadastro e oferta vigente em cada fonte.
 
-**41 referências** · ✅ 14 validadas · 🇧🇷 13 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
+**41 referências** · ✅ 15 validadas · 🇧🇷 13 em português. Validados aparecem primeiro; 🔎 indica referência ainda em revisão, que deve ser conferida antes do uso. Para filtrar por tema, nível ou status, use a busca do navegador (Ctrl+F) ou a [planilha CSV](../catalogo/recursos.csv).
 
 **Nesta página:** [🇧🇷 Em português](#portugues) (13) · [🌐 Outros idiomas](#outros-idiomas) (28)
 
@@ -24,9 +24,9 @@ Cursos abertos de universidades e escolas de governo. Verifique cadastro e ofert
 | [Curso de Introdução à análise de dados no R (POLEN)](https://sites.usp.br/pen/curso-polen/) <sub>`r010`</sub> | POLEN (Política Externa em Números) · USP | Programação e computação | iniciante | Livre, sem cadastro | ✅ validado |
 | [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR (NEDUR) | Programação e computação, Ciência de dados | iniciante | Livre, sem cadastro | ✅ validado |
 | [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR (LEG) | Estatística e inferência, Ferramentas e reprodutibilidade |  | Livre, sem cadastro | ✅ validado |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites2.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco A. Rodrigues · ICMC-USP | Estatística e inferência, Matemática para dados e IA |  | Livre, sem cadastro | ✅ validado |
 | [Aprendendo com Python](https://www.escolavirtual.gov.br/curso/629/governoto) <sub>`r128`</sub> | Enap | Programação e computação |  | Não verificado | 🔎 revisar |
 | [Soluções Preditivas Baseadas em Dados com o Uso do R e do Python](https://www4.escolavirtual.gov.br/curso/1049/governoms) <sub>`r129`</sub> | EV.G | Machine Learning |  | Não verificado | 🔎 revisar |
-| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | Estatística e inferência, Matemática para dados e IA |  | Não verificado | 🔎 revisar |
 | [Inteligência Artificial Generativa](https://www.escolavirtual.gov.br/curso/1091) <sub>`r157`</sub> | EV.G | IA generativa |  | Não verificado | 🔎 revisar |
 | [Introdução à Ciência de Dados: Tratamento de Dados](https://www.escolavirtual.gov.br/curso/1257) <sub>`r158`</sub> | EV.G | Ciência de dados |  | Não verificado | 🔎 revisar |
 | [Análise e Ciência de Dados](https://www.escolavirtual.gov.br/curso/1433/) <sub>`r159`</sub> | ENAP | Ciência de dados |  | Não verificado | 🔎 revisar |

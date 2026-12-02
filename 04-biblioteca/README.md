@@ -44,22 +44,22 @@ _167 referências em 19 temas. Índice gerado a partir do catálogo único; um r
 |---|:-:|:-:|
 | 💻 [Programação e computação](#fundamentos-computacao) | 21 | 19 |
 | 🛠️ [Ferramentas e reprodutibilidade](#ferramentas) | 5 | 3 |
-| 📐 [Matemática para dados e IA](#matematica) | 9 | 1 |
-| 📊 [Estatística e inferência](#estatistica) | 25 | 9 |
+| 📐 [Matemática para dados e IA](#matematica) | 9 | 4 |
+| 📊 [Estatística e inferência](#estatistica) | 25 | 11 |
 | 🔎 [Ciência de dados](#ciencia-de-dados) | 20 | 10 |
 | 🗄️ [Bancos de dados](#bancos-de-dados) | 5 | 0 |
 | 🤖 [Machine Learning](#machine-learning) | 19 | 6 |
-| 🧠 [IA e redes neurais](#deep-learning) | 13 | 1 |
+| 🧠 [IA e redes neurais](#deep-learning) | 13 | 2 |
 | 💬 [NLP e modelos de linguagem](#nlp-llms) | 4 | 1 |
 | ✨ [IA generativa](#ia-generativa) | 21 | 14 |
 | 🏗️ [Engenharia de dados e Big Data](#engenharia-dados) | 6 | 1 |
 | 🚀 [MLOps e produção](#mlops) | 5 | 0 |
 | 🗺️ [Análise espacial](#geoanalytics) | 2 | 0 |
-| 🕸️ [Redes e grafos](#redes) | 5 | 2 |
+| 🕸️ [Redes e grafos](#redes) | 5 | 3 |
 | 📈 [Visualização de dados](#visualizacao) | 3 | 2 |
-| ⚖️ [Governança, ética e riscos de IA](#governanca-etica) | 5 | 0 |
-| 🏛️ [Dados públicos e segurança pública](#dados-publicos) | 10 | 2 |
-| 🔬 [Pesquisa científica e metodologia](#pesquisa-cientifica) | 8 | 0 |
+| ⚖️ [Governança, ética e riscos de IA](#governanca-etica) | 5 | 2 |
+| 🏛️ [Dados públicos e segurança pública](#dados-publicos) | 10 | 3 |
+| 🔬 [Pesquisa científica e metodologia](#pesquisa-cientifica) | 8 | 1 |
 | 🎓 [Plataformas e canais de aprendizagem](#plataformas) | 13 | 2 |
 
 <a id="fundamentos-computacao"></a>
@@ -118,10 +118,10 @@ _Álgebra linear, cálculo, otimização e grafos._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |
 |---|---|---|---|---|---|---|
+| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 05, 09 |
+| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 05, 09 |
 | [Linear Algebra (18.06SC, Fall 2011)](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) <sub>`r118`</sub> | Gilbert Strang · MIT OpenCourseWare | 🇬🇧 en | curso | Livre, sem cadastro | ✅ validado | 05, 09 |
-| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | 🔎 revisar | 05, 09 |
-| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | 🔎 revisar | 05, 09 |
-| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | 🔎 revisar | 02, 05, 06 |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites2.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Livre, sem cadastro | ✅ validado | 02, 05, 06 |
 | [Probabilidade e Estatística: Teoria, Simulação e Dados](https://jornal.usp.br/ciencias/para-entender-estatistica-e-probabilidade-do-basico-a-construcao-das-inteligencias-artificiais/) <sub>`r166`</sub> | Francisco Rodrigues · Jornal da USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | 🔎 revisar | 02, 05 |
 | [IMPA](https://impa.br/) <sub>`r013`</sub> |  | 🇧🇷 pt | instituicao | Não verificado | ⏳ pendente | 02, 09 |
 | [Mathematics for Machine Learning](https://mml-book.github.io/) <sub>`r033`</sub> |  | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 02, 09 |
@@ -147,12 +147,12 @@ _Probabilidade, inferência, regressão, Bayes e séries temporais._
 | [Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 02, 05 |
 | [Statistics and Machine Learning in R](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 01, 02, 05 |
 | [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 02, 05 |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites2.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Livre, sem cadastro | ✅ validado | 02, 05, 06 |
+| [Francisco A. Rodrigues Website](https://sites2.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Livre, sem cadastro | ✅ validado | 02, 08 |
 | [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | 🔎 revisar | 02, 05 |
 | [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> |  | 🇬🇧 en | canal | Não verificado | 🔎 revisar | 02, 05, 15 |
 | [Statistics 110: Probability](https://stat110.hsites.harvard.edu/) <sub>`r119`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | curso | Não verificado | 🔎 revisar | 02, 05 |
 | [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | 🔎 revisar | 01, 02 |
-| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | 🔎 revisar | 02, 05, 06 |
-| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | 🔎 revisar | 02, 08 |
 | [Materiais de Estatística](https://www.est.ufpr.br/materiais.html) <sub>`r154`</sub> | UFPR | 🇧🇷 pt | plataforma | Não verificado | 🔎 revisar | 02 |
 | [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | 🔎 revisar | 02, 05, 06 |
 | [Estatística: materiais didáticos](https://edisciplinas.usp.br/course/index.php?categoryid=6023&lang=pt_br) <sub>`r156`</sub> | USP | 🇧🇷 pt | plataforma | Não verificado | 🔎 revisar | 02 |
@@ -252,7 +252,7 @@ _Fundamentos de IA, redes neurais e deep learning._
 | Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |
 |---|---|---|---|---|---|---|
 | [Artificial Intelligence - CS50x 2026](https://cs50.harvard.edu/x/weeks/ai/) <sub>`r091`</sub> | David J. Malan · Harvard University | 🇬🇧 en | aula | Livre, sem cadastro | ✅ validado | 09 |
-| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | 🔎 revisar | 09, 11 |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson · 3Blue1Brown | 🇬🇧 en | playlist | Livre, sem cadastro | ✅ validado | 09, 11 |
 | [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | 🔎 revisar | 05, 06, 09, 10 |
 | [CS50 AI](https://cs50.harvard.edu/ai/) <sub>`r004`</sub> |  | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 09 |
 | [Stanford CS231N](https://cs231n.stanford.edu/) <sub>`r020`</sub> |  | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 09 |
@@ -370,7 +370,7 @@ _Ciência de redes e análise de redes sociais._
 |---|---|---|---|---|---|---|
 | [Prof. Francisco Rodrigues](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Livre, sem cadastro | ✅ validado | 02, 05, 06, 08 |
 | [CS224W: Machine Learning with Graphs](https://web.stanford.edu/class/cs224w/) <sub>`r124`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | ✅ validado | 08, 05 |
-| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | 🔎 revisar | 02, 08 |
+| [Francisco A. Rodrigues Website](https://sites2.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco A. Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Livre, sem cadastro | ✅ validado | 02, 08 |
 | [Network Science](https://networksciencebook.com/) <sub>`r043`</sub> |  | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 08 |
 | [NetworkX](https://networkx.org/documentation/stable/) <sub>`r061`</sub> |  | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 08 |
 
@@ -398,10 +398,10 @@ _Gestão de riscos, transparência, viés e regulação._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |
 |---|---|---|---|---|---|---|
-| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | relatorio | Não verificado | 🔎 revisar | 16, 17, 20 |
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | relatorio | Livre, sem cadastro | ✅ validado | 16, 17, 20 |
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Luciano Rocha de Oliveira; Américo Bedê Jr. · Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Livre, sem cadastro | ✅ validado | 16, 18 |
 | [Eixo de inteligência artificial e aprendizado de máquina](https://www.escolavirtual.gov.br/curso/1436/) <sub>`r161`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | 🔎 revisar | 05, 09, 16 |
 | [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | 🔎 revisar | 16, 17, 18 |
-| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | 🔎 revisar | 16, 18 |
 | [NIST AI Resource Center](https://airc.nist.gov/) <sub>`r074`</sub> |  | 🇬🇧 en | governanca | Não verificado | ⏳ pendente | 16, 20 |
 
 [↑ Temas](#temas) · [🏠 Início](../README.md)
@@ -416,7 +416,7 @@ _Fontes oficiais, indicadores agregados e pesquisas aplicadas._
 |---|---|---|---|---|---|---|
 | [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | relatorio | Livre, sem cadastro | ✅ validado | 02, 07, 18, 20 |
 | [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | Ministério da Justiça e Segurança Pública | 🇧🇷 pt | relatorio | Livre, sem cadastro | ✅ validado | 02, 07, 18, 20 |
-| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | 🔎 revisar | 16, 18 |
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Luciano Rocha de Oliveira; Américo Bedê Jr. · Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Livre, sem cadastro | ✅ validado | 16, 18 |
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> |  | 🇧🇷 pt | dataset | Não verificado | ⏳ pendente | 02, 07, 18 |
 | [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> |  | 🇧🇷 pt | dataset | Não verificado | ⏳ pendente | 07, 18 |
 | [Dados Abertos](https://dados.gov.br/) <sub>`r069`</sub> |  | 🇧🇷 pt | dataset | Não verificado | ⏳ pendente | 12, 18 |
@@ -435,8 +435,8 @@ _Bases acadêmicas, preprints, revisão e ciência aberta._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |
 |---|---|---|---|---|---|---|
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Luciano Rocha de Oliveira; Américo Bedê Jr. · Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Livre, sem cadastro | ✅ validado | 16, 18 |
 | [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | 🔎 revisar | 16, 17, 18 |
-| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | 🔎 revisar | 16, 18 |
 | [SciELO](https://www.scielo.br/) <sub>`r015`</sub> |  | 🌐 multi | pesquisa | Não verificado | ⏳ pendente | 19, 20 |
 | [CAPES](https://www.periodicos.capes.gov.br/) <sub>`r016`</sub> |  | 🌐 multi | pesquisa | Não verificado | ⏳ pendente | 19, 20 |
 | [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> |  | 🌐 multi | pesquisa | Não verificado | ⏳ pendente | 19, 20 |

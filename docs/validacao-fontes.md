@@ -82,3 +82,22 @@ Ajustes feitos na verificação, sempre registrados em `verificacao`:
 - relações registradas entre os três registros do Stat 110 e entre os três de Francisco Rodrigues.
 
 **Pendências da rodada 1 agora alcançáveis:** r085, r086 e r087 validados ("The Science and Implications of Generative AI", Harvard Kennedy School, CC BY 4.0); r090 validado ("The Basics of Generative AI"); r089 continua em revisão (conteúdo por JavaScript).
+
+### Rodada 2b: 2026-12-02 (sites liberados para concluir)
+
+Com `sites2.icmc.usp.br` e `revista.ibraspp.com.br` liberados:
+- **Validados (7):**
+  - o artigo da RBDPP (publicado, CC BY 4.0);
+  - o roteiro e a página de ensino de Francisco Rodrigues, com a URL canônica atualizada para `sites2.icmc.usp.br` e a anterior mantida em `url_original`;
+  - o AI Index 2026, com link direto para o PDF sem cadastro;
+  - as três coleções do 3Blue1Brown, cujo endereço `/topics/<tema>` redireciona para a coleção listada no site.
+
+**Situação final do AAI-0002:** 39 validados e 24 em revisão. Os 24 restantes dependem de **conferência manual no navegador**. Duas tentativas automáticas foram recusadas pela política do ambiente e não foram contornadas: o acesso com identificação de navegador às páginas que bloqueiam robôs e a consulta direta à API da Escola Virtual.
+
+| Conferência manual | Registros |
+|---|---|
+| Páginas que bloqueiam acesso automatizado | Stat 110 (r110, r119), O'Reilly (r130 a r132), SciELO (r163) |
+| Cursos da Escola Virtual (abrir a página e anotar título, carga horária e cadastro) | r128, r129, r157 a r162 |
+| Servidores sem resposta (repetir) | r126, r154 |
+| Ficha bibliográfica e editora dos livros noticiados | r165 (registro bibliográfico indica LTC, 3ª ed., 2025), r166, r167 |
+| Acesso às aulas ou licença não confirmados; pertinência | r117, r121, r122, r155, r156 |

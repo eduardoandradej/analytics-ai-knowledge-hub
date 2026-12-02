@@ -2373,6 +2373,7 @@
     "titulo": "3Blue1Brown: Linear Algebra",
     "url": "https://www.3blue1brown.com/?topic=linear-algebra",
     "autor": "Grant Sanderson",
+    "instituicao": "3Blue1Brown",
     "idioma": "en",
     "tipo": "playlist",
     "disciplinas": [
@@ -2384,11 +2385,12 @@
     ],
     "descricao": "Coleção temática visual no site do autor.",
     "justificativa": "Coleção temática visual no site do autor.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
+    "verificacao": "Site oficial acessado em 2026-12-02: /topics/linear-algebra redireciona para esta coleção, listada entre os tópicos de lições; acesso livre, sem login; © Grant Sanderson (sem licença aberta declarada).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2396,6 +2398,7 @@
     "titulo": "3Blue1Brown: Calculus",
     "url": "https://www.3blue1brown.com/?topic=calculus",
     "autor": "Grant Sanderson",
+    "instituicao": "3Blue1Brown",
     "idioma": "en",
     "tipo": "playlist",
     "disciplinas": [
@@ -2407,11 +2410,12 @@
     ],
     "descricao": "Coleção temática visual no site do autor.",
     "justificativa": "Coleção temática visual no site do autor.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
+    "verificacao": "Site oficial acessado em 2026-12-02: /topics/calculus redireciona para esta coleção, listada entre os tópicos de lições; acesso livre, sem login; © Grant Sanderson (sem licença aberta declarada).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2419,6 +2423,7 @@
     "titulo": "3Blue1Brown: Neural Networks",
     "url": "https://www.3blue1brown.com/?topic=neural-networks",
     "autor": "Grant Sanderson",
+    "instituicao": "3Blue1Brown",
     "idioma": "en",
     "tipo": "playlist",
     "disciplinas": [
@@ -2430,11 +2435,12 @@
     ],
     "descricao": "Coleção temática visual no site do autor.",
     "justificativa": "Coleção temática visual no site do autor.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
+    "verificacao": "Site oficial acessado em 2026-12-02: /topics/neural-networks redireciona para esta coleção, listada entre os tópicos de lições; acesso livre, sem login; © Grant Sanderson (sem licença aberta declarada).",
     "procedencia": "AAI-0002"
   },
   {
@@ -3304,12 +3310,13 @@
     ],
     "descricao": "Relatório institucional de tendências, desempenho e IA responsável.",
     "justificativa": "Relatório institucional de tendências, desempenho e IA responsável.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
     "edicao": "2026",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: página acessada; licença e acesso ao PDF não confirmados na página. Tipo ajustado para relatório.",
+    "verificacao": "Página acessada em 2026-12-02: link direto para o PDF do relatório (sem cadastro) e versão oficial em chinês; licença não declarada na página. Tipo ajustado para relatório.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3478,8 +3485,9 @@
   {
     "id": "r149",
     "titulo": "Probabilidade e Estatística: roteiro de aulas",
-    "url": "https://sites.icmc.usp.br/francisco/roteiro.html",
-    "autor": "Francisco Rodrigues",
+    "url": "https://sites2.icmc.usp.br/francisco/roteiro.html",
+    "url_original": "https://sites.icmc.usp.br/francisco/roteiro.html",
+    "autor": "Francisco A. Rodrigues",
     "instituicao": "ICMC-USP",
     "idioma": "pt",
     "tipo": "curso",
@@ -3494,11 +3502,12 @@
     ],
     "descricao": "Roteiro com videoaulas e notebooks de simulação.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: endereço redireciona para sites2.icmc.usp.br, fora da rede liberada; conferir e atualizar a URL canônica.",
+    "verificacao": "Página acessada no destino do redirecionamento (sites2.icmc.usp.br): roteiro de Probabilidades e Estatística do Prof. Francisco A. Rodrigues (ICMC-USP), com livros abertos e videoaulas indicados; licença não declarada. Documento de 2021.",
     "relacionados": [
       "r150",
       "r151"
@@ -3542,9 +3551,11 @@
   },
   {
     "id": "r151",
-    "titulo": "Materiais de ensino de Francisco Rodrigues",
-    "url": "https://sites.icmc.usp.br/francisco/teaching.html",
-    "autor": "Francisco Rodrigues",
+    "titulo": "Francisco A. Rodrigues Website",
+    "titulo_pt": "Materiais de ensino de Francisco Rodrigues",
+    "url": "https://sites2.icmc.usp.br/francisco/teaching.html",
+    "url_original": "https://sites.icmc.usp.br/francisco/teaching.html",
+    "autor": "Francisco A. Rodrigues",
     "instituicao": "ICMC-USP",
     "idioma": "pt",
     "tipo": "plataforma",
@@ -3558,11 +3569,12 @@
     ],
     "descricao": "Índice de disciplinas e materiais do professor.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: endereço redireciona para sites2.icmc.usp.br, fora da rede liberada; conferir e atualizar a URL canônica.",
+    "verificacao": "Página acessada no destino do redirecionamento (sites2.icmc.usp.br): índice de disciplinas e materiais do professor; licença não declarada.",
     "relacionados": [
       "r149",
       "r150"
@@ -3866,6 +3878,7 @@
     "id": "r164",
     "titulo": "Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário",
     "url": "https://doi.org/10.22197/rbdpp.v12i2.1400",
+    "autor": "Luciano Rocha de Oliveira; Américo Bedê Jr.",
     "instituicao": "Revista Brasileira de Direito Processual Penal",
     "idioma": "pt",
     "tipo": "artigo",
@@ -3880,11 +3893,13 @@
     ],
     "descricao": "Artigo de 2026 sobre governança, direitos fundamentais e transparência.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "edicao": "v. 12, n. 2 (2026)",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: DOI redireciona para revista.ibraspp.com.br, ainda fora da rede liberada; conferir.",
+    "verificacao": "Página do artigo acessada em 2026-12-02 (DOI resolve para revista.ibraspp.com.br): artigo publicado em periódico, autores, data e licença CC BY 4.0 conferidos.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3910,7 +3925,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
+    "verificacao": "Revisão 2026-12-02: registro bibliográfico encontrado em busca indica LTC, 3ª edição, 2025 (Katti Faceli et al.), mas a página oficial da editora não foi localizada. Manter como sugestão de aquisição só após confirmar a editora.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3935,7 +3950,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
+    "verificacao": "Revisão 2026-12-02: busca não localizou ficha bibliográfica nem editora do livro. Manter como sugestão de aquisição só após confirmar a editora.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3957,7 +3972,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
+    "verificacao": "Revisão 2026-12-02: notícia confirma autores (Carolina Barcellos, Gabrielly Xavier Santos e Matheus Soares); editora e ISBN não localizados. Manter como sugestão de aquisição só após confirmar a editora.",
     "procedencia": "AAI-0002"
   }
 ]

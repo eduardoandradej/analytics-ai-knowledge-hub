@@ -7,6 +7,5 @@ Experimentos reproduzíveis com dados sintéticos ou públicos agregados. Priori
 | # | Laboratório | Disciplina | Linguagens | Dados |
 |:-:|---|---|---|---|
 | 01 | [Fundamentos em Python e R](01-fundamentos-python-r/README.md) | 01 | Python · R | Sintéticos |
-| 00 | [Estatística sintética](estatistica-sintetica.py) (exemplo mínimo) | Preparatória | Python | Sintéticos |
 
 [Contribuir](../CONTRIBUTING.md)

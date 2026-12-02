@@ -47,6 +47,14 @@ Revise o diff antes do commit. Não edite à mão os arquivos derivados (`recurs
 
 Lotes de referências entram pelo [inbox](inbox/README.md), com `scripts/import_package.py`.
 
+## Modelos
+
+[Laboratório](templates/laboratorio.md) · [Projeto](templates/projeto.md) · [Resumo de artigo](templates/artigo.md) · [Página de disciplina](templates/disciplina.md) · [Acompanhamento de disciplina](templates/acompanhamento/) · [Pacote de curadoria](inbox/modelo/pacote.json)
+
+## Planilhas (Google Drive/Sheets)
+
+O GitHub é a fonte única de verdade. Para filtrar o acervo em planilha, importe `catalogo/recursos.csv` no Google Sheets. Sugestões recebidas por Drive são revisadas e incorporadas ao catálogo via Git; não há sincronização automática, e material restrito não é enviado.
+
 ## Fluxo
 
 Contribuições por PR são bem-vindas; a manutenção autorizada do proprietário pode usar a `main` diretamente ([fluxo Git](docs/fluxo-git.md)). Revisores devem recusar conteúdo que pareça transcrição de material institucional ou solução de avaliação em andamento. Nunca contorne proteções de branch.

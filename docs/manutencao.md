@@ -21,3 +21,11 @@ Registro das atualizações **documentais e de experiência do usuário**, integ
 - **Catálogo:** sem alterações de dados (`recursos.yaml`, `recursos.json`, `recursos.csv`, `schema.json` e `temas.json` inalterados).
 - **Verificação em tela de celular:** o README e o guia foram renderizados com um conversor Markdown local (a API de Markdown do GitHub não está disponível neste ambiente) e capturados em viewport de 390 px. Resultado: chamada visível logo após o menu e nenhuma rolagem horizontal da página. O diagrama da jornada foi movido para a seção 4 do guia, porque no topo ficava pequeno e empurrava o sumário.
 - **Limitações declaradas:** essa verificação aproxima, mas não reproduz exatamente, a renderização do GitHub. Não substitui testes em dispositivos reais nem no aplicativo do GitHub. Discussions não está habilitado no repositório, por isso o guia não o menciona.
+
+## Higiene do repositório (0.4.1)
+
+- **Método:** inventário dos arquivos versionados, busca de referências com `git grep`, comparação de conteúdo (hash) e leitura dos arquivos candidatos.
+- **Removidos:** `assets/organograma.svg`, `templates/recurso.md`, `docs/google-drive.md` (conteúdo mesclado ao CONTRIBUTING), `06-laboratorios/estatistica-sintetica.py`, `tests/__init__.py` e a seção "Contribuição" repetida em 19 páginas. Motivos no [CHANGELOG](../CHANGELOG.md).
+- **Corrigidos:** `assets/roadmap.svg` (datas especulativas trocadas por fases) e `assets/mapa-conceitual.svg` (órfão, agora na biblioteca).
+- **Preservados:** registros de auditoria do inbox, relatórios de validação, procedência do catálogo, dados e testes do Laboratório 01 e as áreas de acompanhamento.
+- **Mantido por decisão de arquitetura:** `catalogo/recursos.json` é hoje idêntico a `catalogo/recursos.yaml`, porque a fonte é YAML escrito em sintaxe JSON. Ele continua como exportação prevista no PROMPT MASTER. Se o proprietário preferir, a fonte pode passar a ser o próprio JSON, eliminando a duplicidade.

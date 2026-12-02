@@ -18,8 +18,6 @@ Paleta: navy `#0F172A`, azul `#38BDF8`, teal `#14B8A6`, violeta `#A78BFA`, branc
 
 ![Organização](../assets/organizacao.svg)
 
-![Organograma](../assets/organograma.svg)
-
 ![Arquitetura de colaboração](../assets/arquitetura.svg)
 
-Os SVG são originais e editáveis. Use banner.svg e organizacao.svg no README, logo.svg como avatar e os cabeçalhos nos módulos.
+Os SVG são originais e editáveis. Use banner.svg e organizacao.svg no README, mapa-conceitual.svg na biblioteca temática, jornada-aai.svg no guia, roadmap.svg no roadmap, logo.svg como avatar e os cabeçalhos nos módulos.

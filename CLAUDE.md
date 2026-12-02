@@ -20,6 +20,18 @@ Frente de **engenharia, integração, testes e manutenção**. A frente de pesqu
 - Prioridade: qualidade acadêmica, não quantidade de links.
 - Arquivos derivados (`recursos.json`, `recursos.csv`, `catalogo/README.md` e os blocos `<!-- catalogo -->`, `<!-- disciplinas -->`, `<!-- temas -->`, `<!-- biblioteca -->` e `<!-- contagem -->` dos README) são gerados: não edite à mão.
 
+## Higiene e manutenção do repositório
+
+O AAI HUB deve crescer em conhecimento, não em complexidade desnecessária. Leveza, clareza e organização vêm antes de qualquer acréscimo. Em **toda** atualização:
+
+1. Avalie a organização e procure arquivos temporários, duplicados, obsoletos, redundantes ou sem finalidade definida.
+2. Antes de remover, verifique dependências e referências (`git grep`), relevância histórica e uso por scripts e testes. Remova apenas o que for comprovadamente desnecessário. O histórico do Git preserva o conteúdo removido.
+3. **Preserve** os registros de auditoria (`inbox/historico-importacoes.json`, `inbox/relatorios/`, `inbox/processados/`, `docs/manutencao.md`, `docs/validacao-fontes.md`, CHANGELOG), a procedência das referências (`procedencia`, `url_original`), os arquivos de reprodutibilidade (dados sintéticos, scripts e testes de laboratórios) e as contribuições autorais.
+4. Prefira mesclar a criar: um parágrafo útil vai para um documento existente, em vez de ganhar arquivo próprio. Crie estruturas sob demanda, não por antecipação.
+5. Mantenha o `.gitignore` atualizado para impedir o versionamento de temporários, caches, segredos e documentos restritos.
+6. Registre as remoções relevantes no CHANGELOG (seção "Removido") e em `docs/manutencao.md`.
+7. Execute todos os testes antes do commit e do push. `tests/test_repositorio.py` falha se houver temporários versionados ou assets, modelos e documentos sem nenhuma referência.
+
 ## Git
 
 Trabalhe na `main` conforme `docs/fluxo-git.md`. Antes de alterar, verifique o estado local e remoto e preserve alterações de outros colaboradores. Valide, revise o diff, faça commits descritivos por conjunto de alterações e atualize o `CHANGELOG.md` quando apropriado. Faça push para `origin main` apenas quando o remoto **privado** correto e a permissão de escrita estiverem confirmados. Nunca use force push, contorne proteções, envie segredos, documentos restritos ou dados sensíveis, ou altere a visibilidade sem autorização. Informe arquivos alterados, testes executados, commits e o resultado real do push. Se algo bloquear, registre a causa.

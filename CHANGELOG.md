@@ -2,6 +2,32 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.4.1 (2026-12-02): higiene e manutenção do repositório
+
+O AAI HUB deve crescer em conhecimento, não em complexidade desnecessária.
+
+### Adicionado
+
+- Diretriz permanente de **higiene e manutenção** em CLAUDE.md e AGENTS.md.
+- Testes de higiene em `tests/test_repositorio.py`: nenhum arquivo temporário versionado e nenhum asset, modelo ou documento órfão, com autoteste do detector. Total: 45 testes.
+- `.gitignore` ampliado: caches Python, R/Quarto, arquivos de sistema e editores, temporários e logs, organizados por categoria.
+
+### Alterado
+
+- `assets/roadmap.svg` sem datas especulativas (fases 1–6), alinhado ao roadmap por fases.
+- `assets/mapa-conceitual.svg`, órfão desde a 0.3.0, volta a ser usado como abertura da biblioteca temática.
+- Modelos `laboratorio`, `projeto`, `artigo` e `disciplina` passam a ser referenciados no CONTRIBUTING (seção "Modelos"). O modelo de projeto é referenciado também em Projetos colaborativos.
+- Disciplinas 02–20: "Prática sugerida" antes das referências, para que o rodapé de navegação feche a página.
+
+### Removido
+
+- `assets/organograma.svg`: substituído por `assets/organizacao.svg`, que cumpre o mesmo papel ("Organização").
+- `templates/recurso.md`: duplicava o modelo de Issue "Indicar recurso" e `inbox/modelo/pacote.json`.
+- `docs/google-drive.md`: sem referências; o conteúdo foi incorporado ao CONTRIBUTING ("Planilhas").
+- `06-laboratorios/estatistica-sintetica.py`: exemplo mínimo sem documentação, coberto pelo Laboratório 01 (média, desvio-padrão e dados sintéticos com semente).
+- `tests/__init__.py`: arquivo vazio, desnecessário para `unittest discover`.
+- Seção "Contribuição" repetida nas disciplinas 02–20, já coberta pelo rodapé gerado ("Sugerir material").
+
 ## 0.4.0 (2026-12-02): AAI-0001, guia de navegação e integração dos participantes
 
 Primeira atualização de experiência do usuário: o colega deve conseguir entrar no AAI HUB sem conhecer Git, encontrar conhecimento de qualidade e, aos poucos, sentir-se confortável para contribuir. *Do visitante ao pesquisador. Do pesquisador ao colaborador. Do colaborador ao inovador.*

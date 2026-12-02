@@ -1,10 +1,44 @@
+# Segredos e credenciais: nunca versionar
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-__pycache__/
-.venv/
-.ipynb_checkpoints/
+
+# Documentos restritos e materiais institucionais (ex.: cronogramas, apostilas)
 private/
 *.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Jupyter e R
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+
+# Sistemas operacionais e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporários e logs
+*.tmp
+*.bak
+*.log
+tmp/

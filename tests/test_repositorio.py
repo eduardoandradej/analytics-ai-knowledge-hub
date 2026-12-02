@@ -48,3 +48,31 @@ class TestRepositorio(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestHigiene(unittest.TestCase):
+    """O AAI HUB deve crescer em conhecimento, não em complexidade desnecessária."""
+
+    def rastreados(self):
+        r = subprocess.run(["git", "ls-files"], cwd=RAIZ, capture_output=True, text=True, check=True)
+        return r.stdout.split()
+
+    def test_sem_temporarios_versionados(self):
+        proibidos = re.compile(r"(\.DS_Store|Thumbs\.db|\.swp|~|\.pyc|\.log|\.tmp|\.bak|\.Rhistory|\.RData|\.ipynb_checkpoints/|__pycache__/)$|"
+                               r"(^|/)(\.venv|venv|\.idea|\.vscode|tmp)/")
+        self.assertEqual([f for f in self.rastreados() if proibidos.search(f)], [])
+
+    def test_sem_arquivos_orfaos(self):
+        """Assets, modelos e documentos precisam ser referenciados por alguma página."""
+        orfaos = arquivos_orfaos(self.rastreados())
+        self.assertEqual(orfaos, [])
+
+    def test_detector_de_orfaos(self):
+        self.assertEqual(arquivos_orfaos(["README.md", "assets/inexistente-xyz.svg"]), ["assets/inexistente-xyz.svg"])
+
+
+def arquivos_orfaos(arquivos):
+    textos = {f: (RAIZ / f).read_text(encoding="utf-8", errors="ignore") for f in arquivos
+              if Path(f).suffix in {".md", ".py", ".yml", ".json"} and not f.startswith("tests/") and (RAIZ / f).exists()}
+    candidatos = [f for f in arquivos if re.match(r"^(assets/[^/]+\.svg|templates/[^/]+\.md|docs/[^/]+\.md)$", f)]
+    return [f for f in candidatos if not any(Path(f).name in t for g, t in textos.items() if g != f)]

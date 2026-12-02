@@ -169,4 +169,4 @@ Detalhes em [AGENTS.md](AGENTS.md) (modelo operacional), [docs/fluxo-git.md](doc
 
 ---
 
-<div align="center"><sub>AAI HUB · iniciativa independente de estudantes, sem vínculo oficial com a FGV · conteúdo externo pertence aos respectivos titulares · acesso gratuito não implica direito de redistribuição</sub></div>
+<div align="center"><sub>AAI HUB · iniciativa independente de estudantes, sem vínculo oficial com a FGV · conteúdo externo pertence aos respectivos titulares · acesso gratuito não implica direito de redistribuição<br><a href="docs/mantenedor.md">Idealizador e mantenedor</a></sub></div>

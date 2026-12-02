@@ -7,6 +7,7 @@ Siga [CLAUDE.md](CLAUDE.md) e [PROMPT_MASTER.md](PROMPT_MASTER.md). Este arquivo
 - **AAI Hub** (Analytics & AI Knowledge Hub) é a única identidade externa do projeto: em arquivos, commits, branches, documentação e pacotes.
 - O GitHub privado é a **fonte central e versionada** do conhecimento. O catálogo único é `catalogo/recursos.yaml`.
 - A prioridade é **qualidade acadêmica, não quantidade de links**. Procure especialmente materiais de excelência que não aparecem nas listas convencionais.
+- **Identidade coletiva:** o protagonismo é do conhecimento e da comunidade, não do idealizador. A identificação do mantenedor é apenas informativa: fica em `docs/mantenedor.md`, com um único link discreto no rodapé do README. Não use banners, badges, fotografias ou destaques pessoais na página principal, nem cargos, vínculos profissionais ou redes sociais.
 
 ## Posicionamento acadêmico
 

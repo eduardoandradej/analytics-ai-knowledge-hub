@@ -7,7 +7,7 @@ Todos os testes usam somente a biblioteca padrão do Python. O teste de equival�
 ```bash
 python scripts/validate_catalog.py        # schema + regras semânticas do catálogo
 python scripts/generate_catalog.py --check  # derivados (JSON, CSV, índices) em dia
-python scripts/check_links.py             # links, imagens e âncoras locais em todos os .md
+python scripts/check_links.py             # links, imagens (Markdown e HTML) e âncoras locais em todos os .md
 python -m unittest discover -s tests -v   # suíte completa
 ```
 

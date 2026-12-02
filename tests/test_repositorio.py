@@ -74,5 +74,5 @@ class TestHigiene(unittest.TestCase):
 def arquivos_orfaos(arquivos):
     textos = {f: (RAIZ / f).read_text(encoding="utf-8", errors="ignore") for f in arquivos
               if Path(f).suffix in {".md", ".py", ".yml", ".json"} and not f.startswith("tests/") and (RAIZ / f).exists()}
-    candidatos = [f for f in arquivos if re.match(r"^(assets/[^/]+\.svg|templates/[^/]+\.md|docs/[^/]+\.md)$", f)]
+    candidatos = [f for f in arquivos if re.match(r"^(assets/[^/]+\.(?:svg|png)|templates/[^/]+\.md|docs/[^/]+\.md)$", f)]
     return [f for f in candidatos if not any(Path(f).name in t for g, t in textos.items() if g != f)]

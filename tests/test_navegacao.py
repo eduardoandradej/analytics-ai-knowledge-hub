@@ -66,6 +66,17 @@ class TestNavegacao(unittest.TestCase):
         r = subprocess.run([sys.executable, "scripts/check_links.py"], cwd=RAIZ, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout)
 
+    def test_mantenedor_discreto(self):
+        """Identidade coletiva: só um link no rodapé; nada pessoal no corpo do README."""
+        t = (RAIZ / "README.md").read_text(encoding="utf-8")
+        self.assertNotIn("autor.png", t)
+        self.assertEqual(t.count("docs/mantenedor.md"), 1)
+        self.assertGreater(t.index("docs/mantenedor.md"), t.rindex("---"), "o link deve ficar no rodapé")
+        pagina = (RAIZ / "docs/mantenedor.md").read_text(encoding="utf-8")
+        self.assertIn("](../README.md)", pagina)
+        self.assertNotIn("—", pagina)
+        self.assertNotRegex(pagina.lower(), r"linkedin|credly|instagram|twitter|github\.com/")
+
     def test_slug_github(self):
         sys.path.insert(0, str(RAIZ / "scripts"))
         from check_links import slug_github

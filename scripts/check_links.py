@@ -27,7 +27,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalogo_lib import RAIZ, carregar_catalogo, normalizar_url  # noqa: E402
 
-LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|<(?:a|img)\b[^>]*?\b(?:href|src)=\"([^\"]+)\"")
 IGNORAR_DIRS = {".git", "node_modules", ".venv", "inbox/processados", "inbox/pendentes"}
 
 
@@ -65,7 +65,8 @@ def links_locais_quebrados() -> list[str]:
     cache: dict[Path, set[str]] = {}
     for md in arquivos_md():
         texto = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
-        for alvo in LINK.findall(texto):
+        for md_alvo, html_alvo in LINK.findall(texto):
+            alvo = md_alvo or html_alvo
             if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or "{{" in alvo:
                 continue
             caminho, _, frag = alvo.partition("#")

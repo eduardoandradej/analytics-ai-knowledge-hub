@@ -2,6 +2,15 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.4.2 (2026-12-02): idealizador e mantenedor
+
+### Adicionado
+
+- `docs/mantenedor.md`: página informativa com a fotografia (`assets/autor.png`, reutilizada do repositório do autor) e a mini-bio aprovada de Eduardo Andrade, com link de retorno à página principal.
+- Link discreto "Idealizador e mantenedor" no rodapé do README principal, sem fotografia, banner, badge ou destaque.
+- Diretriz de identidade coletiva em CLAUDE.md e AGENTS.md: o protagonismo é do conhecimento e da comunidade. Teste correspondente em `tests/test_navegacao.py`.
+- `check_links.py` passa a verificar também links e imagens em HTML (`<a href>`, `<img src>`). O teste de arquivos órfãos agora cobre também imagens PNG.
+
 ## 0.4.1 (2026-12-02): higiene e manutenção do repositório
 
 O AAI HUB deve crescer em conhecimento, não em complexidade desnecessária.

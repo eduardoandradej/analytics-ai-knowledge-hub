@@ -8,12 +8,18 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [DSA Blog](https://blog.dsacademy.com.br/) — pt, blog (r007)
-- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) — en, curso (r030)
-- [Apache Spark](https://spark.apache.org/docs/latest/) — en, documentacao (r059)
-- [Base dos Dados](https://basedosdados.org/) — pt, dataset (r070)
+<!-- catalogo:inicio -->
+_4 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | nao-verificado | ⏳ pendente |
+| [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) <sub>`r030`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [Apache Spark](https://spark.apache.org/docs/latest/) <sub>`r059`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+| [Base dos Dados](https://basedosdados.org/) <sub>`r070`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

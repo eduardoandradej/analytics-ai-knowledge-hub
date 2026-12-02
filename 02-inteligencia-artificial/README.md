@@ -1,5 +1,9 @@
 # Inteligência Artificial e Algoritmos
 
+![Módulo 02](../assets/modulo-2.svg)
+
+[Início](../README.md) · [Catálogo](../catalogo/README.md)
+
 - [09. Fundamentos de IA e redes neurais](09-fundamentos-ia-redes-neurais/README.md)
 - [10. Processamento de Linguagem Natural](10-nlp/README.md)
 - [11. IA generativa e reconstruções criminais](11-ia-generativa/README.md)

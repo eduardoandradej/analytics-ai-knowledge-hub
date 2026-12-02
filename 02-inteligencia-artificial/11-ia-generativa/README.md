@@ -8,22 +8,28 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Hugging Face Learn](https://huggingface.co/learn) — multi, curso (r025)
-- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) — en, canal (r047)
-- [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) — en, canal (r056)
-- [OpenAI Cookbook](https://cookbook.openai.com/) — en, documentacao (r065)
-- [Anthropic Docs](https://docs.anthropic.com/) — en, documentacao (r066)
-- [Introdução à IA Generativa](https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1) — en, aula (r085)
-- [Engenharia de Prompts](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4) — en, aula (r086)
-- [System Prompts e RAG](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5) — en, aula (r087)
-- [IA Generativa no Ensino](https://www.youtube.com/playlist?list=PL_kRkvxqHjkqjnhAdSdejAkyQf1TnPkNM) — en, playlist (r088)
-- [Ensino com IA](https://www.hbsp.harvard.edu/educator-training/teaching-with-ai) — en, curso (r089)
-- [Fundamentos de IA Generativa](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai) — en, aula (r090)
-- [CS50 Extension IA](https://cs50.harvard.edu/extension/2025/spring/weeks/10/) — en, aula (r092)
-- [GPT-4 (título a confirmar)](https://www.youtube.com/watch?v=vw-KWfKwvTQ) — en, video (r093)
-- [LLMs and the End of Programming](https://www.youtube.com/watch?v=JhCl-GeT4jw) — en, video (r094)
+<!-- catalogo:inicio -->
+_14 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Generative AI in Teaching & Learning](https://www.youtube.com/playlist?list=PL_kRkvxqHjkqjnhAdSdejAkyQf1TnPkNM) <sub>`r088`</sub> | Harvard – Office of the VPAL · Harvard University | 🇬🇧 en | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Week 10 - CS50 (Harvard Extension School, Spring 2025)](https://cs50.harvard.edu/extension/2025/spring/weeks/10/) <sub>`r092`</sub> | Harvard Extension School | 🇬🇧 en | aula | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [GPT-4 - How does it work, and how do I build apps with it? - CS50 Tech Talk](https://www.youtube.com/watch?v=vw-KWfKwvTQ) <sub>`r093`</sub> | CS50 · Harvard University | 🇬🇧 en | video | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [Large Language Models and The End of Programming - CS50 Tech Talk with Dr. Matt Welsh](https://www.youtube.com/watch?v=JhCl-GeT4jw) <sub>`r094`</sub> | Matt Welsh (palestrante); CS50 · Harvard University | 🇬🇧 en | video | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [Introdução à IA Generativa](https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1) <sub>`r085`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [Engenharia de Prompts](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4) <sub>`r086`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [System Prompts e RAG](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5) <sub>`r087`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [Ensino com IA](https://www.hbsp.harvard.edu/educator-training/teaching-with-ai) <sub>`r089`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Fundamentos de IA Generativa](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai) <sub>`r090`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [Hugging Face Learn](https://huggingface.co/learn) <sub>`r025`</sub> | — | 🌐 multi | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) <sub>`r047`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
+| [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
+| [OpenAI Cookbook](https://cookbook.openai.com/) <sub>`r065`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+| [Anthropic Docs](https://docs.anthropic.com/) <sub>`r066`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

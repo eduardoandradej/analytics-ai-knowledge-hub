@@ -1,31 +1,67 @@
 [
   {
     "id": "r001",
-    "titulo": "CS50 Python",
+    "titulo": "CS50's Introduction to Programming with Python",
     "url": "https://cs50.harvard.edu/python/",
+    "autor": "David J. Malan",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "curso",
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "python",
+      "funções",
+      "testes",
+      "expressões regulares",
+      "POO"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Introdução à programação em Python com aulas, notas, exercícios (problem sets) e projeto final.",
+    "justificativa": "Curso universitário aberto, didática reconhecida, material completo e licenciado; porta de entrada recomendada para Python.",
+    "classificacao": "essencial",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "opcional",
+    "certificado": "CS50 Certificate e certificado verificado via edX (opcionais)",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página do curso e página /license/ acessadas; licença CC BY-NC-SA 4.0 declarada; materiais sem login.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r002",
-    "titulo": "CS50 R",
+    "titulo": "CS50's Introduction to Programming with R",
     "url": "https://cs50.harvard.edu/r/",
+    "autor": "Carter Zenke; David J. Malan",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "curso",
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "R",
+      "vetores",
+      "tidyverse",
+      "funções",
+      "testes"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Introdução à programação em R: representação de dados, transformação, funções, pacotes, testes e visualização.",
+    "justificativa": "Equivalente do CS50P para R, com a mesma estrutura de aulas e exercícios; cobre o segundo idioma da disciplina.",
+    "classificacao": "essencial",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "opcional",
+    "certificado": "certificado verificado opcional (ver página do curso)",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página do curso e página /license/ acessadas; instrutores e licença conferidos.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r003",
@@ -36,10 +72,11 @@
     "disciplinas": [
       3
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r004",
@@ -50,10 +87,11 @@
     "disciplinas": [
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r005",
@@ -66,10 +104,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r006",
@@ -80,10 +119,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r007",
@@ -96,10 +136,11 @@
       12,
       13
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r008",
@@ -110,39 +151,73 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r009",
-    "titulo": "ICMC DATA Python",
+    "titulo": "Curso de Python para Ciência de Dados (2024)",
     "url": "https://github.com/icmc-data/Curso-de-Python-2024",
+    "autor": "Grupo DATA",
+    "instituicao": "ICMC-USP",
     "idioma": "pt",
     "tipo": "curso",
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "python",
+      "pandas",
+      "scikit-learn"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Curso gratuito do grupo de extensão DATA (ICMC-USP): fundamentos de Python, pandas e introdução a ML, com materiais no GitHub e aulas gravadas.",
+    "justificativa": "Material universitário brasileiro em português, com sequência de aulas aplicada a dados.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "edicao": "2024",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Repositório GitHub acessado; README declara curso gratuito; repositório sem licença declarada.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r010",
-    "titulo": "Curso POLEN USP",
+    "titulo": "Curso de Introdução à análise de dados no R (POLEN)",
     "url": "https://sites.usp.br/pen/curso-polen/",
+    "autor": "POLEN – Política Externa em Números",
+    "instituicao": "USP",
     "idioma": "pt",
     "tipo": "curso",
     "disciplinas": [
       1,
       2
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "R",
+      "RStudio",
+      "gráficos",
+      "análise de texto",
+      "raspagem"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Curso 100% assíncrono e gratuito de introdução ao R e RStudio: comandos básicos, gráficos, análise de texto e raspagem de websites.",
+    "justificativa": "Introdução ao R em português, de grupo universitário, com foco em dados públicos.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada; título original corrigido (o registro antigo não indicava que o curso é de R); gratuidade declarada na página.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r011",
@@ -153,15 +228,17 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r012",
-    "titulo": "UNIVESP TV",
+    "titulo": "UNIVESP",
     "url": "https://www.youtube.com/@univesptv",
+    "instituicao": "Universidade Virtual do Estado de São Paulo",
     "idioma": "pt",
     "tipo": "canal",
     "disciplinas": [
@@ -169,10 +246,17 @@
       2,
       9
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "descricao": "Canal oficial da UNIVESP com disciplinas gravadas de computação, matemática e estatística.",
+    "justificativa": "Fonte pública brasileira; recomenda-se indicar playlists específicas em vez do canal.",
+    "classificacao": "complementar",
+    "prioridade": 4,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Canal acessado; playlists específicas ainda a selecionar.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r013",
@@ -184,10 +268,11 @@
       2,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r014",
@@ -199,10 +284,11 @@
       16,
       17
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r015",
@@ -214,10 +300,11 @@
       19,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r016",
@@ -229,10 +316,11 @@
       19,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r017",
@@ -244,10 +332,11 @@
       2,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r018",
@@ -259,10 +348,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r019",
@@ -273,10 +363,11 @@
     "disciplinas": [
       10
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r020",
@@ -287,10 +378,11 @@
     "disciplinas": [
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r021",
@@ -301,10 +393,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r022",
@@ -315,10 +408,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r023",
@@ -329,10 +423,11 @@
     "disciplinas": [
       5
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r024",
@@ -343,10 +438,11 @@
     "disciplinas": [
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r025",
@@ -358,10 +454,11 @@
       10,
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r026",
@@ -372,25 +469,31 @@
     "disciplinas": [
       14
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r027",
     "titulo": "Kaggle Learn",
     "url": "https://www.kaggle.com/learn",
+    "instituicao": "Kaggle (Google)",
     "idioma": "en",
     "tipo": "plataforma",
     "disciplinas": [
       1,
       2
     ],
-    "status": "pendente",
+    "classificacao": "complementar",
+    "prioridade": 3,
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Página responde 200, mas o conteúdo é renderizado por JavaScript; condições de cadastro dos exercícios não conferidas.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r028",
@@ -402,10 +505,11 @@
       12,
       16
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r029",
@@ -416,10 +520,11 @@
     "disciplinas": [
       5
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r030",
@@ -431,10 +536,11 @@
       12,
       13
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r031",
@@ -445,10 +551,11 @@
     "disciplinas": [
       14
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r032",
@@ -461,10 +568,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r033",
@@ -476,15 +584,17 @@
       2,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r034",
-    "titulo": "R for Data Science",
+    "titulo": "R for Data Science (2e)",
     "url": "https://r4ds.hadley.nz/",
+    "autor": "Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund",
     "idioma": "en",
     "tipo": "livro",
     "disciplinas": [
@@ -492,25 +602,59 @@
       2,
       15
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "tidyverse",
+      "ggplot2",
+      "dplyr",
+      "Quarto"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Livro aberto sobre o ciclo de ciência de dados em R: importar, arrumar, transformar, visualizar e comunicar.",
+    "justificativa": "Referência central do ecossistema tidyverse, escrita pelos autores das ferramentas.",
+    "classificacao": "essencial",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-ND 3.0",
+    "edicao": "2ª edição",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site acessado; autoria e licença CC BY-NC-ND 3.0 declaradas no prefácio.",
+    "relacionados": [
+      "r103"
+    ],
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r035",
-    "titulo": "Python for Data Analysis",
+    "titulo": "Python for Data Analysis, 3E",
     "url": "https://wesmckinney.com/book/",
+    "autor": "Wes McKinney",
     "idioma": "en",
     "tipo": "livro",
     "disciplinas": [
       1,
       2
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "pandas",
+      "NumPy",
+      "limpeza de dados",
+      "séries temporais"
+    ],
+    "nivel": "intermediario",
+    "descricao": "Versão HTML Open Access da 3ª edição do livro do criador do pandas.",
+    "justificativa": "Obra de referência para manipulação de dados em Python, do próprio autor do pandas.",
+    "classificacao": "essencial",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Texto com direitos reservados (Open Access HTML); código MIT",
+    "edicao": "3ª edição (2022)",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site acessado; nota \"About the Open Edition\" declara leitura gratuita, proibição de reprodução do texto e código MIT.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r036",
@@ -521,10 +665,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r037",
@@ -536,10 +681,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r038",
@@ -550,10 +696,11 @@
     "disciplinas": [
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r039",
@@ -565,10 +712,11 @@
       9,
       10
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r040",
@@ -579,10 +727,11 @@
     "disciplinas": [
       10
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r041",
@@ -593,10 +742,11 @@
     "disciplinas": [
       18
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r042",
@@ -607,10 +757,11 @@
     "disciplinas": [
       7
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r043",
@@ -621,24 +772,42 @@
     "disciplinas": [
       8
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r044",
-    "titulo": "Think Python",
+    "titulo": "Think Python (3rd edition)",
     "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
+    "autor": "Allen B. Downey",
+    "instituicao": "Green Tea Press",
     "idioma": "en",
     "tipo": "livro",
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "topicos": [
+      "python",
+      "algoritmos",
+      "depuração",
+      "testes"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Introdução à programação e ao pensamento computacional com Python; versão online com notebooks em allendowney.github.io/ThinkPython.",
+    "justificativa": "Livro livre consagrado; a 3ª edição inclui testes automatizados e exercícios novos.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "edicao": "3ª edição",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página da editora e versão online acessadas; licença CC BY-NC-SA 4.0 declarada.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r045",
@@ -651,10 +820,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r046",
@@ -666,10 +836,11 @@
       2,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r047",
@@ -681,10 +852,11 @@
       9,
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r048",
@@ -695,10 +867,16 @@
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "descricao": "Canal brasileiro com cursos em vídeo de Python para iniciantes absolutos.",
+    "classificacao": "complementar",
+    "prioridade": 4,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Canal acessado; selecionar playlists/vídeos específicos antes de recomendar.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r049",
@@ -710,10 +888,15 @@
       1,
       2
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "prioridade": 4,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Canal acessado; selecionar playlists/vídeos específicos antes de recomendar.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r050",
@@ -725,10 +908,11 @@
       5,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r051",
@@ -739,10 +923,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r052",
@@ -753,10 +938,15 @@
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "prioridade": 4,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Canal acessado; selecionar playlists/vídeos específicos antes de recomendar.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r053",
@@ -768,25 +958,33 @@
       2,
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r054",
-    "titulo": "Harvard CS50 YouTube",
+    "titulo": "CS50 (YouTube)",
     "url": "https://www.youtube.com/@cs50",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "canal",
     "disciplinas": [
       1,
       9
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "descricao": "Canal oficial do CS50 com aulas completas dos cursos e palestras (Tech Talks).",
+    "classificacao": "complementar",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Canal acessado; descrição declara licença CC BY-NC-SA 4.0.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r055",
@@ -798,10 +996,11 @@
       9,
       10
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r056",
@@ -813,10 +1012,11 @@
       9,
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r057",
@@ -827,10 +1027,11 @@
     "disciplinas": [
       3
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r058",
@@ -841,10 +1042,11 @@
     "disciplinas": [
       4
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r059",
@@ -855,10 +1057,11 @@
     "disciplinas": [
       13
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r060",
@@ -869,10 +1072,11 @@
     "disciplinas": [
       7
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r061",
@@ -883,10 +1087,11 @@
     "disciplinas": [
       8
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r062",
@@ -898,10 +1103,11 @@
       5,
       6
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r063",
@@ -912,10 +1118,11 @@
     "disciplinas": [
       9
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r064",
@@ -926,10 +1133,11 @@
     "disciplinas": [
       14
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r065",
@@ -940,10 +1148,11 @@
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r066",
@@ -954,10 +1163,11 @@
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r067",
@@ -970,10 +1180,11 @@
       7,
       18
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r068",
@@ -985,10 +1196,11 @@
       7,
       18
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r069",
@@ -1000,10 +1212,11 @@
       12,
       18
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r070",
@@ -1015,10 +1228,11 @@
       12,
       13
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r071",
@@ -1030,10 +1244,11 @@
       18,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r072",
@@ -1045,10 +1260,11 @@
       18,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r073",
@@ -1059,10 +1275,11 @@
     "disciplinas": [
       18
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r074",
@@ -1074,10 +1291,11 @@
       16,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r075",
@@ -1089,10 +1307,11 @@
       19,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r076",
@@ -1103,10 +1322,11 @@
     "disciplinas": [
       19
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r077",
@@ -1117,10 +1337,11 @@
     "disciplinas": [
       17
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r078",
@@ -1131,24 +1352,32 @@
     "disciplinas": [
       5
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r079",
-    "titulo": "OSSU Computer Science",
+    "titulo": "Open Source Society University — Computer Science",
     "url": "https://github.com/ossu/computer-science",
+    "instituicao": "OSSU (projeto comunitário)",
     "idioma": "en",
     "tipo": "repositorio",
     "disciplinas": [
       1
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "descricao": "Currículo autodidata que encadeia cursos abertos de ciência da computação equivalentes a uma graduação.",
+    "classificacao": "aprofundamento",
+    "prioridade": 5,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "MIT",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Repositório GitHub acessado; licença MIT; README informa que quase todo o material é gratuito.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r080",
@@ -1159,10 +1388,11 @@
     "disciplinas": [
       2
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r081",
@@ -1174,10 +1404,11 @@
       14,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r082",
@@ -1190,10 +1421,11 @@
       19,
       20
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r083",
@@ -1205,10 +1437,14 @@
       1,
       12
     ],
-    "status": "pendente",
+    "classificacao": "complementar",
+    "prioridade": 5,
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Página inicial acessível; não verificado se todos os roteiros dispensam cadastro.",
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r084",
@@ -1219,149 +1455,525 @@
     "disciplinas": [
       19
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "pendente",
+    "data_verificacao": null,
+    "procedencia": "curadoria inicial (pacote 0.1.0)"
   },
   {
     "id": "r085",
     "titulo": "Introdução à IA Generativa",
+    "titulo_pt": "Introdução à IA Generativa",
     "url": "https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1",
+    "url_original": "https://lnkd.in/e9rWNjBE",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r086",
     "titulo": "Engenharia de Prompts",
+    "titulo_pt": "Engenharia de Prompts",
     "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4",
+    "url_original": "https://lnkd.in/e5nekvS2",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r087",
     "titulo": "System Prompts e RAG",
+    "titulo_pt": "System Prompts e RAG",
     "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5",
+    "url_original": "https://lnkd.in/exsX5tP7",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r088",
-    "titulo": "IA Generativa no Ensino",
+    "titulo": "Generative AI in Teaching & Learning",
+    "titulo_pt": "IA Generativa no Ensino",
     "url": "https://www.youtube.com/playlist?list=PL_kRkvxqHjkqjnhAdSdejAkyQf1TnPkNM",
+    "url_original": "https://lnkd.in/erdwPRvu",
+    "autor": "Harvard – Office of the VPAL",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "playlist",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Encurtador resolvido; título e canal conferidos via oEmbed do YouTube.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r089",
     "titulo": "Ensino com IA",
+    "titulo_pt": "Ensino com IA",
     "url": "https://www.hbsp.harvard.edu/educator-training/teaching-with-ai",
+    "url_original": "https://lnkd.in/eWXskwWG",
     "idioma": "en",
     "tipo": "curso",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r090",
     "titulo": "Fundamentos de IA Generativa",
+    "titulo_pt": "Fundamentos de IA Generativa",
     "url": "https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai",
+    "url_original": "https://lnkd.in/eSCJ62Bi",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
-    "data_verificacao": null
+    "status": "revisar",
+    "data_verificacao": null,
+    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r091",
-    "titulo": "CS50x IA",
+    "titulo": "Artificial Intelligence - CS50x 2026",
+    "titulo_pt": "CS50x — aula de IA",
     "url": "https://cs50.harvard.edu/x/weeks/ai/",
+    "url_original": "https://lnkd.in/eYg6vdCr",
+    "autor": "David J. Malan",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       9
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "descricao": "Aula de IA do CS50x 2026 (prompt engineering, aprendizado, redes neurais); aulas dubladas em português.",
+    "classificacao": "altamente-recomendado",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Encurtador resolvido; página acessada; licença do CS50 (CC BY-NC-SA 4.0); página informa dublagem em português.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r092",
-    "titulo": "CS50 Extension IA",
+    "titulo": "Week 10 - CS50 (Harvard Extension School, Spring 2025)",
+    "titulo_pt": "CS50 Extension — semana 10: IA",
     "url": "https://cs50.harvard.edu/extension/2025/spring/weeks/10/",
+    "url_original": "https://lnkd.in/eJH4DWQR",
+    "instituicao": "Harvard Extension School",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Encurtador resolvido; página acessada (semana \"Artificial Intelligence\": prompt engineering, system/user prompt).",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r093",
-    "titulo": "GPT-4 (título a confirmar)",
+    "titulo": "GPT-4 - How does it work, and how do I build apps with it? - CS50 Tech Talk",
+    "titulo_pt": "GPT-4: como funciona e como criar aplicações",
     "url": "https://www.youtube.com/watch?v=vw-KWfKwvTQ",
+    "url_original": "https://lnkd.in/eeh7QXUM",
+    "autor": "CS50",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "video",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Encurtador resolvido; título e canal conferidos via oEmbed do YouTube; licença do canal CS50.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r094",
-    "titulo": "LLMs and the End of Programming",
+    "titulo": "Large Language Models and The End of Programming - CS50 Tech Talk with Dr. Matt Welsh",
+    "titulo_pt": "LLMs e o fim da programação",
     "url": "https://www.youtube.com/watch?v=JhCl-GeT4jw",
+    "url_original": "https://lnkd.in/e3JbSFi7",
+    "autor": "Matt Welsh (palestrante); CS50",
+    "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "video",
     "disciplinas": [
       11
     ],
-    "status": "pendente",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "data_verificacao": null
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Encurtador resolvido; título e canal conferidos via oEmbed do YouTube; licença do canal CS50.",
+    "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
+  },
+  {
+    "id": "r095",
+    "titulo": "O tutorial do Python",
+    "url": "https://docs.python.org/pt-br/3/tutorial/",
+    "autor": "Python Software Foundation",
+    "idioma": "pt",
+    "tipo": "documentacao",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "python",
+      "sintaxe",
+      "estruturas de dados",
+      "módulos"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Tutorial oficial da linguagem, traduzido para o português pela comunidade.",
+    "justificativa": "Fonte primária e oficial, em português, sempre alinhada à versão atual da linguagem.",
+    "classificacao": "essencial",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "PSF License v2 (exemplos de código: BSD Zero Clause)",
+    "edicao": "Python 3.15",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada; rodapé declara licença PSF v2 e BSD0 para exemplos.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r096",
+    "titulo": "An Introduction to R",
+    "url": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html",
+    "autor": "W. N. Venables; D. M. Smith; R Core Team",
+    "instituicao": "The R Project (CRAN)",
+    "idioma": "en",
+    "tipo": "documentacao",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "R base",
+      "tipos de dados",
+      "modelos estatísticos",
+      "gráficos"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Manual oficial de introdução ao R base: tipos, programação, modelos estatísticos e gráficos.",
+    "justificativa": "Documentação primária do R, útil para entender o R base por trás do tidyverse.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Cópias literais permitidas conforme aviso de copyright do manual",
+    "edicao": "R 4.6.2",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada; versão e aviso de permissão conferidos.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r097",
+    "titulo": "Hands-On Programming with R",
+    "url": "https://rstudio-education.github.io/hopr/",
+    "autor": "Garrett Grolemund",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "R",
+      "funções",
+      "objetos",
+      "loops",
+      "S3"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Introdução à programação em R para não programadores, por meio de projetos práticos.",
+    "justificativa": "Complementa o R4DS ensinando programação (e não só análise) em R.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-ND 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site acessado; autoria e licença CC BY-NC-ND 4.0 conferidas.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r098",
+    "titulo": "Advanced R (2nd edition)",
+    "url": "https://adv-r.hadley.nz/",
+    "autor": "Hadley Wickham",
+    "instituicao": "Chapman & Hall/CRC (R Series)",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "R",
+      "ambientes",
+      "programação funcional",
+      "POO",
+      "metaprogramação",
+      "desempenho"
+    ],
+    "nivel": "avancado",
+    "descricao": "Funcionamento interno do R: ambientes, funções, OO (S3, S4, R6), metaprogramação e desempenho.",
+    "justificativa": "Referência para quem vai escrever pacotes ou código R robusto.",
+    "classificacao": "aprofundamento",
+    "prioridade": 4,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "edicao": "2ª edição",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site acessado; edição e licença CC BY-NC-SA 4.0 declaradas.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r099",
+    "titulo": "Python Data Science Handbook",
+    "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+    "autor": "Jake VanderPlas",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2,
+      5
+    ],
+    "topicos": [
+      "IPython",
+      "NumPy",
+      "pandas",
+      "Matplotlib",
+      "scikit-learn"
+    ],
+    "nivel": "intermediario",
+    "descricao": "Livro completo em notebooks Jupyter sobre o ecossistema científico do Python.",
+    "justificativa": "Ponte entre programação (disciplina 01) e ciência de dados/ML (02 e 05).",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Texto CC BY-NC-ND 3.0 US; código MIT",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site e README do repositório acessados; licenças de texto e código conferidas.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r100",
+    "titulo": "Introduction to CS and Programming using Python (6.100L, Fall 2022)",
+    "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
+    "autor": "Ana Bell",
+    "instituicao": "MIT OpenCourseWare",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "python",
+      "algoritmos",
+      "recursão",
+      "POO",
+      "complexidade"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Curso de graduação do MIT com vídeos, notas, código, finger exercises e problem sets.",
+    "justificativa": "Rigor conceitual de ciência da computação (algoritmos, complexidade) além da sintaxe.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "edicao": "Fall 2022",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página do curso acessada; instrutora, semestre e licença CC BY-NC-SA 4.0 conferidos.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r101",
+    "titulo": "Programming with Python",
+    "url": "https://swcarpentry.github.io/python-novice-inflammation/",
+    "instituicao": "The Carpentries (Software Carpentry)",
+    "idioma": "en",
+    "tipo": "laboratorio",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "python",
+      "NumPy",
+      "loops",
+      "funções",
+      "depuração"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Lição prática em que se analisa um conjunto de dados com Python, construindo funções e testes progressivamente.",
+    "justificativa": "Formato de laboratório guiado, testado em oficinas no mundo todo; licença permissiva.",
+    "classificacao": "complementar",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada; materiais CC BY 4.0 declarados no rodapé.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r102",
+    "titulo": "R for Reproducible Scientific Analysis",
+    "url": "https://swcarpentry.github.io/r-novice-gapminder/",
+    "instituicao": "The Carpentries (Software Carpentry)",
+    "idioma": "en",
+    "tipo": "laboratorio",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "R",
+      "RStudio",
+      "dplyr",
+      "ggplot2",
+      "reprodutibilidade"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Lição prática de R com o conjunto Gapminder: projetos, estruturas de dados, dplyr, ggplot2 e relatórios.",
+    "justificativa": "Laboratório guiado com ênfase em reprodutibilidade; licença permissiva.",
+    "classificacao": "complementar",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada; materiais CC BY 4.0 declarados.",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r103",
+    "titulo": "R para Ciência de Dados (2ª edição)",
+    "url": "https://pt.r4ds.hadley.nz/",
+    "autor": "Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil)",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2,
+      15
+    ],
+    "topicos": [
+      "tidyverse",
+      "ggplot2",
+      "dplyr",
+      "Quarto"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Tradução colaborativa para o português da 2ª edição de R for Data Science.",
+    "justificativa": "Mesma obra de r034, em português: reduz a barreira de idioma sem perder qualidade.",
+    "classificacao": "essencial",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-ND 3.0",
+    "edicao": "2ª edição (tradução)",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Site acessado; página informa tradução colaborativa da comunidade R brasileira; licença do site CC BY-NC-ND 3.0.",
+    "relacionados": [
+      "r034"
+    ],
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r104",
+    "titulo": "The Missing Semester of Your CS Education",
+    "url": "https://missing.csail.mit.edu/",
+    "autor": "Anish Athalye; Jon Gjengset; Jose Javier Gonzalez Ortiz",
+    "instituicao": "MIT CSAIL",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "topicos": [
+      "shell",
+      "Git",
+      "editores",
+      "depuração",
+      "automação"
+    ],
+    "nivel": "iniciante",
+    "descricao": "Aulas sobre as ferramentas que os cursos não ensinam: terminal, Git, editores, depuração e automação.",
+    "justificativa": "Cobre Git e Linux da trilha preparatória com material curto, aberto e atualizado.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA",
+    "edicao": "2026",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página inicial e /about/ acessadas; autores e licença CC BY-NC-SA declarados (versão da licença não informada).",
+    "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
   }
 ]

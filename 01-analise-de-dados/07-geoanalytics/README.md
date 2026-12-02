@@ -8,12 +8,18 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Geocomputation with R](https://r.geocompx.org/) — en, livro (r042)
-- [QGIS](https://docs.qgis.org/) — multi, documentacao (r060)
-- [ISP Dados](https://www.ispdados.rj.gov.br/) — pt, dataset (r067)
-- [IBGE](https://www.ibge.gov.br/) — pt, dataset (r068)
+<!-- catalogo:inicio -->
+_4 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Geocomputation with R](https://r.geocompx.org/) <sub>`r042`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [QGIS](https://docs.qgis.org/) <sub>`r060`</sub> | — | 🌐 multi | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+| [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+| [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

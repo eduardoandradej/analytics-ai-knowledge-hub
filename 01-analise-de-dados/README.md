@@ -1,5 +1,9 @@
 # Análise de Dados em Segurança Pública
 
+![Módulo 01](../assets/modulo-1.svg)
+
+[Início](../README.md) · [Catálogo](../catalogo/README.md)
+
 - [01. Programação (Python e R)](01-programacao-python-r/README.md)
 - [02. Data Science aplicada à segurança](02-data-science/README.md)
 - [03. Bancos de dados relacionais](03-bancos-relacionais/README.md)

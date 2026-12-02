@@ -8,14 +8,20 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) — pt, canal (r005)
-- [Stanford CS229](https://cs229.stanford.edu/) — en, curso (r018)
-- [Introduction to Statistical Learning](https://www.statlearning.com/) — en, livro (r032)
-- [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — en, livro (r037)
-- [StatQuest](https://www.youtube.com/@statquest) — en, canal (r045)
-- [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) — en, documentacao (r062)
+<!-- catalogo:inicio -->
+_6 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
+| [Stanford CS229](https://cs229.stanford.edu/) <sub>`r018`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [Introduction to Statistical Learning](https://www.statlearning.com/) <sub>`r032`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) <sub>`r037`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [StatQuest](https://www.youtube.com/@statquest) <sub>`r045`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
+| [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) <sub>`r062`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

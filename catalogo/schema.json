@@ -1,42 +1,43 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catálogo de referências do AAI Hub",
+  "description": "Fonte única de verdade: catalogo/recursos.yaml (subconjunto JSON de YAML). Campos opcionais desconhecidos devem ser omitidos, nunca inventados.",
   "type": "array",
   "items": {
     "type": "object",
-    "required": [
-      "id",
-      "titulo",
-      "url",
-      "idioma",
-      "tipo",
-      "disciplinas",
-      "status",
-      "acesso",
-      "licenca"
-    ],
+    "additionalProperties": false,
+    "required": ["id", "titulo", "url", "idioma", "tipo", "disciplinas", "status", "acesso", "licenca"],
     "properties": {
-      "id": {
-        "type": "string"
-      },
-      "url": {
-        "type": "string",
-        "pattern": "^https://"
-      },
-      "disciplinas": {
-        "type": "array",
-        "items": {
-          "type": "integer",
-          "minimum": 1,
-          "maximum": 20
-        }
-      },
-      "status": {
-        "enum": [
-          "pendente",
-          "validado",
-          "indisponivel",
-          "revisar"
-        ]
-      }
+      "id": {"type": "string", "pattern": "^r[0-9]{3,4}$"},
+      "titulo": {"type": "string", "minLength": 2},
+      "titulo_pt": {"type": "string", "description": "Tradução livre do título, quando útil; o título original permanece em 'titulo'."},
+      "url": {"type": "string", "pattern": "^https://", "description": "URL canônica, sem encurtadores nem parâmetros de rastreamento."},
+      "url_original": {"type": "string", "description": "URL recebida originalmente (ex.: encurtador), mantida para procedência."},
+      "autor": {"type": "string"},
+      "instituicao": {"type": "string"},
+      "idioma": {"enum": ["pt", "en", "es", "multi"]},
+      "tipo": {"enum": ["curso", "aula", "livro", "artigo", "video", "playlist", "canal", "documentacao", "plataforma", "repositorio", "laboratorio", "dataset", "pesquisa", "governanca", "blog", "instituicao"]},
+      "disciplinas": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1, "maximum": 20}},
+      "topicos": {"type": "array", "items": {"type": "string"}},
+      "nivel": {"enum": ["iniciante", "intermediario", "avancado", "todos"]},
+      "prerequisitos": {"type": "string"},
+      "duracao": {"type": "string"},
+      "descricao": {"type": "string"},
+      "justificativa": {"type": "string"},
+      "classificacao": {"enum": ["essencial", "altamente-recomendado", "complementar", "aprofundamento", "em-avaliacao", "historico"]},
+      "prioridade": {"type": "integer", "minimum": 1, "maximum": 5, "description": "1 = estudar primeiro."},
+      "acesso": {"enum": ["nao-verificado", "integral-sem-cadastro", "cadastro-opcional", "integral-com-cadastro", "certificado-pago-opcional", "parcial", "auxilio-financeiro", "pago"]},
+      "cadastro": {"enum": ["nao-exigido", "opcional", "exigido", "nao-verificado"]},
+      "certificado": {"type": "string"},
+      "custo": {"type": "string"},
+      "licenca": {"type": "string", "minLength": 2, "description": "Licença declarada pela fonte; 'nao-informada' quando a fonte não declara; 'nao-verificado' quando ainda não conferida."},
+      "edicao": {"type": "string"},
+      "status": {"enum": ["pendente", "validado", "indisponivel", "revisar"]},
+      "data_verificacao": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+      "verificacao": {"type": "string", "description": "Evidência resumida da verificação (o que foi conferido e como)."},
+      "relacionados": {"type": "array", "items": {"type": "string", "pattern": "^r[0-9]{3,4}$"}},
+      "procedencia": {"type": "string", "description": "Origem do registro: pacote de importação, contribuição ou curadoria."},
+      "contribuidor": {"type": "string"}
     }
   }
 }

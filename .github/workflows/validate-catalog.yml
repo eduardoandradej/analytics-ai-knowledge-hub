@@ -7,6 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/validate_catalog.py
-      - run: python3 scripts/generate_catalog.py
-      - run: git diff --exit-code -- catalogo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Schema e regras do catálogo
+        run: python scripts/validate_catalog.py
+      - name: Derivados em dia
+        run: python scripts/generate_catalog.py --check
+      - name: Links locais
+        run: python scripts/check_links.py
+      - name: Testes (o teste Python × R é pulado se o R não estiver instalado)
+        run: python -m unittest discover -s tests -v

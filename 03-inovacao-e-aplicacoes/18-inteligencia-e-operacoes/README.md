@@ -8,15 +8,21 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Forecasting Principles and Practice](https://otexts.com/fpp3/) — en, livro (r041)
-- [ISP Dados](https://www.ispdados.rj.gov.br/) — pt, dataset (r067)
-- [IBGE](https://www.ibge.gov.br/) — pt, dataset (r068)
-- [Dados Abertos](https://dados.gov.br/) — pt, dataset (r069)
-- [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/) — pt, pesquisa (r071)
-- [IPEA](https://www.ipea.gov.br/) — pt, pesquisa (r072)
-- [UNODC Data](https://dataunodc.un.org/) — en, dataset (r073)
+<!-- catalogo:inicio -->
+_7 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Forecasting Principles and Practice](https://otexts.com/fpp3/) <sub>`r041`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+| [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+| [Dados Abertos](https://dados.gov.br/) <sub>`r069`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+| [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/) <sub>`r071`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [IPEA](https://www.ipea.gov.br/) <sub>`r072`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [UNODC Data](https://dataunodc.un.org/) <sub>`r073`</sub> | — | 🇬🇧 en | dataset | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

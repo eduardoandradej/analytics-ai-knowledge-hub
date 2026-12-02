@@ -8,12 +8,18 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Full Stack Deep Learning](https://fullstackdeeplearning.com/) — en, curso (r026)
-- [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) — en, curso (r031)
-- [MLflow](https://mlflow.org/docs/latest/) — en, documentacao (r064)
-- [Made With ML](https://madewithml.com/) — en, curso (r081)
+<!-- catalogo:inicio -->
+_4 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Full Stack Deep Learning](https://fullstackdeeplearning.com/) <sub>`r026`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) <sub>`r031`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [MLflow](https://mlflow.org/docs/latest/) <sub>`r064`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+| [Made With ML](https://madewithml.com/) <sub>`r081`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

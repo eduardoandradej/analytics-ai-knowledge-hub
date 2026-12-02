@@ -8,11 +8,17 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) — pt, plataforma (r014)
-- [Awesome](https://github.com/sindresorhus/awesome) — en, repositorio (r077)
-- [The Turing Way](https://the-turing-way.netlify.app/) — en, livro (r082)
+<!-- catalogo:inicio -->
+_3 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> | — | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
+| [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
+| [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

@@ -1,0 +1,29 @@
+{
+  "modulos": [
+    {"numero": 1, "titulo": "Análise de Dados em Segurança Pública", "caminho": "01-analise-de-dados", "cabecalho": "assets/modulo-1.svg"},
+    {"numero": 2, "titulo": "Inteligência Artificial e Algoritmos", "caminho": "02-inteligencia-artificial", "cabecalho": "assets/modulo-2.svg"},
+    {"numero": 3, "titulo": "Inovação e Aplicações Analíticas", "caminho": "03-inovacao-e-aplicacoes", "cabecalho": "assets/modulo-3.svg"}
+  ],
+  "disciplinas": [
+    {"numero": 1, "modulo": 1, "titulo": "Programação (Python e R)", "caminho": "01-analise-de-dados/01-programacao-python-r"},
+    {"numero": 2, "modulo": 1, "titulo": "Data Science aplicada à segurança", "caminho": "01-analise-de-dados/02-data-science"},
+    {"numero": 3, "modulo": 1, "titulo": "Bancos de dados relacionais", "caminho": "01-analise-de-dados/03-bancos-relacionais"},
+    {"numero": 4, "modulo": 1, "titulo": "Bancos de dados não relacionais", "caminho": "01-analise-de-dados/04-bancos-nao-relacionais"},
+    {"numero": 5, "modulo": 1, "titulo": "Machine Learning supervisionado", "caminho": "01-analise-de-dados/05-ml-supervisionado"},
+    {"numero": 6, "modulo": 1, "titulo": "Machine Learning não supervisionado", "caminho": "01-analise-de-dados/06-ml-nao-supervisionado"},
+    {"numero": 7, "modulo": 1, "titulo": "Inteligência espacial e GeoAnalytics", "caminho": "01-analise-de-dados/07-geoanalytics"},
+    {"numero": 8, "modulo": 1, "titulo": "Análise de Redes Sociais (SNA)", "caminho": "01-analise-de-dados/08-analise-redes-sociais"},
+    {"numero": 9, "modulo": 2, "titulo": "Fundamentos de IA e redes neurais", "caminho": "02-inteligencia-artificial/09-fundamentos-ia-redes-neurais"},
+    {"numero": 10, "modulo": 2, "titulo": "Processamento de Linguagem Natural", "caminho": "02-inteligencia-artificial/10-nlp"},
+    {"numero": 11, "modulo": 2, "titulo": "IA generativa e reconstruções criminais", "caminho": "02-inteligencia-artificial/11-ia-generativa"},
+    {"numero": 12, "modulo": 2, "titulo": "Engenharia de dados", "caminho": "02-inteligencia-artificial/12-engenharia-de-dados"},
+    {"numero": 13, "modulo": 2, "titulo": "Big Data Analytics para segurança", "caminho": "02-inteligencia-artificial/13-big-data-analytics"},
+    {"numero": 14, "modulo": 2, "titulo": "ML-Ops e soluções inteligentes", "caminho": "02-inteligencia-artificial/14-mlops"},
+    {"numero": 15, "modulo": 3, "titulo": "Visualização de dados", "caminho": "03-inovacao-e-aplicacoes/15-visualizacao-de-dados"},
+    {"numero": 16, "modulo": 3, "titulo": "Aplicações de IA em diferentes mercados", "caminho": "03-inovacao-e-aplicacoes/16-aplicacoes-de-ia"},
+    {"numero": 17, "modulo": 3, "titulo": "Gestão do conhecimento e informação", "caminho": "03-inovacao-e-aplicacoes/17-gestao-do-conhecimento"},
+    {"numero": 18, "modulo": 3, "titulo": "Análises para inteligência e operações", "caminho": "03-inovacao-e-aplicacoes/18-inteligencia-e-operacoes"},
+    {"numero": 19, "modulo": 3, "titulo": "Projeto Aplicado I: modelagem", "caminho": "03-inovacao-e-aplicacoes/19-projeto-aplicado-i"},
+    {"numero": 20, "modulo": 3, "titulo": "Projeto Aplicado II: impacto operacional", "caminho": "03-inovacao-e-aplicacoes/20-projeto-aplicado-ii"}
+  ]
+}

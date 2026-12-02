@@ -8,10 +8,16 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [CS50 SQL](https://cs50.harvard.edu/sql/) — en, curso (r003)
-- [PostgreSQL](https://www.postgresql.org/docs/) — en, documentacao (r057)
+<!-- catalogo:inicio -->
+_2 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [CS50 SQL](https://cs50.harvard.edu/sql/) <sub>`r003`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+| [PostgreSQL](https://www.postgresql.org/docs/) <sub>`r057`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

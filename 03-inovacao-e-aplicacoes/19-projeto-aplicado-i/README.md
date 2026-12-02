@@ -8,14 +8,20 @@
 
 Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e praticar. Depois: elaborar resumo próprio e exercício reproduzível.
 
-## Referências iniciais (pendentes de validação)
+## Referências
 
-- [SciELO](https://www.scielo.br/) — multi, pesquisa (r015)
-- [CAPES](https://www.periodicos.capes.gov.br/) — multi, pesquisa (r016)
-- [Google Scholar](https://scholar.google.com/) — multi, pesquisa (r075)
-- [arXiv](https://arxiv.org/) — en, pesquisa (r076)
-- [The Turing Way](https://the-turing-way.netlify.app/) — en, livro (r082)
-- [Papers With Code](https://github.com/paperswithcode) — en, repositorio (r084)
+<!-- catalogo:inicio -->
+_6 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+
+| Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
+|---|---|---|---|---|---|---|
+| [SciELO](https://www.scielo.br/) <sub>`r015`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [CAPES](https://www.periodicos.capes.gov.br/) <sub>`r016`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [arXiv](https://arxiv.org/) <sub>`r076`</sub> | — | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
+| [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [Papers With Code](https://github.com/paperswithcode) <sub>`r084`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
+<!-- catalogo:fim -->
 
 ## Prática sugerida
 

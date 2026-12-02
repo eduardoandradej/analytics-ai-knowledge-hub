@@ -72,6 +72,9 @@ def gerar_readme_catalogo(itens: list[dict], meta: dict) -> str:
     linhas = [
         "# Catálogo de referências",
         "",
+        "[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [📚 Biblioteca temática](../04-biblioteca/README.md) · "
+        "[🎓 Disciplinas do MBA](../disciplinas-mba/README.md) · [💡 Sugerir material](../00-start-here/colaborar-sem-git.md)",
+        "",
         "> Arquivo gerado por `scripts/generate_catalog.py` a partir de `recursos.yaml`. Não edite à mão.",
         "",
         f"**{len(itens)} referências** · ✅ {validados} validadas · 🔎 {status.get('revisar', 0)} em revisão · "
@@ -81,6 +84,11 @@ def gerar_readme_catalogo(itens: list[dict], meta: dict) -> str:
         "Critérios: [validação de fontes](../docs/validacao-fontes.md). ⭐ = essencial para a disciplina.",
         "",
         "Acesso e licença são classificados separadamente: conteúdo gratuito não implica direito de redistribuição.",
+        "",
+        "Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README.md#encontrar). "
+        "Para navegar por assunto, prefira a [biblioteca temática](../04-biblioteca/README.md).",
+        "",
+        '<a id="sumario"></a>',
         "",
         "## Sumário",
         "",
@@ -94,15 +102,19 @@ def gerar_readme_catalogo(itens: list[dict], meta: dict) -> str:
         linhas += ["", f'<a id="d{n:02d}"></a>', "", f"## {n:02d}. {d['titulo']}", "",
                    f"[Página da disciplina](../{d['caminho']}/README.md)", ""]
         linhas += tabela(por_disc[n], "")
+        linhas += ["", "[↑ Sumário](#sumario) · [🏠 Início](../README.md)"]
     return "\n".join(linhas) + "\n"
 
 
 def bloco_disciplina(itens: list[dict], n: int) -> str:
     sel = [r for r in itens if n in r["disciplinas"]]
     val = sum(r["status"] == "validado" for r in sel)
-    linhas = [f"_{len(sel)} referências no catálogo · ✅ {val} validadas. Lista gerada automaticamente; "
+    linhas = ['<a id="referencias"></a>', "", f"_{len(sel)} referências no catálogo · ✅ {val} validadas. Lista gerada automaticamente; "
               "para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._", ""]
     linhas += tabela(sel, "../../catalogo/")
+    linhas += ["", "[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · "
+               "[📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · "
+               "[💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)"]
     return "\n".join(linhas)
 
 
@@ -135,6 +147,7 @@ def bloco_biblioteca(itens: list[dict], temas: list[dict]) -> str:
     por_tema = {t["slug"]: [r for r in itens if t["slug"] in r.get("temas", [])] for t in temas}
     linhas = [f"_{len(itens)} referências em {len(temas)} temas. Índice gerado a partir do catálogo único; "
               "um recurso pode aparecer em mais de um tema sem duplicar seus metadados._", "",
+              '<a id="temas"></a>', "",
               "| Tema | Referências | Validadas |", "|---|:-:|:-:|"]
     for t in temas:
         sel = por_tema[t["slug"]]
@@ -142,6 +155,7 @@ def bloco_biblioteca(itens: list[dict], temas: list[dict]) -> str:
     for t in temas:
         linhas += ["", f'<a id="{t["slug"]}"></a>', "", f"### {t['icone']} {t['titulo']}", "", f"_{t['descricao']}_", ""]
         linhas += tabela_tema(por_tema[t["slug"]]) if por_tema[t["slug"]] else ["_Nenhuma referência ainda: contribua!_"]
+        linhas += ["", "[↑ Temas](#temas) · [🏠 Início](../README.md)"]
     return "\n".join(linhas)
 
 

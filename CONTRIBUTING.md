@@ -1,6 +1,8 @@
 # Como contribuir
 
-[Início](README.md) · [Integridade acadêmica](docs/integridade-academica.md) · [Segurança](SECURITY.md)
+[🏠 Início](README.md) · [🧭 Comece aqui](00-start-here/README.md) · [Integridade acadêmica](docs/integridade-academica.md) · [Segurança](SECURITY.md)
+
+> 🧭 **Nunca usou Git ou GitHub?** Você pode sugerir materiais pelo navegador: veja [Como colaborar sem saber Git](00-start-here/colaborar-sem-git.md) e o [guia de navegação](00-start-here/README.md). Este documento detalha o fluxo completo para quem quiser ir além.
 
 O AAI HUB é um **agregador colaborativo de conhecimento complementar**. O núcleo é a [biblioteca temática](04-biblioteca/README.md) e o [catálogo central](catalogo/README.md). A [área das disciplinas do MBA](disciplinas-mba/README.md) é complementar e organizacional.
 

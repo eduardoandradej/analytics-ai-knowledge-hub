@@ -1,5 +1,7 @@
 # Identidade visual
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md)
+
 Nome: Analytics & AI Knowledge Hub. Sigla: AAI HUB. Slug: analytics-ai-knowledge-hub.
 
 Identidade: *uma comunidade independente de conhecimento complementar, pesquisa, experimentação e inovação em Big Data Analytics e Inteligência Artificial.*

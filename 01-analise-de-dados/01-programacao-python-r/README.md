@@ -2,7 +2,7 @@
 
 ![Módulo 01](../../assets/modulo-1.svg)
 
-[Início](../../README.md) · [Área das disciplinas](../../disciplinas-mba/README.md) · [Módulo](../README.md) · [✍️ Acompanhamento](acompanhamento/README.md) · [Catálogo](../../catalogo/README.md#d01) · [🧪 Laboratório](../../06-laboratorios/01-fundamentos-python-r/README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Área das disciplinas](../../disciplinas-mba/README.md) · [Módulo](../README.md) · [✍️ Acompanhamento](acompanhamento/README.md) · [Catálogo](../../catalogo/README.md#d01) · [🧪 Laboratório](../../06-laboratorios/01-fundamentos-python-r/README.md)
 
 > 📚 **Trilha complementar** construída pelos estudantes a partir de fontes externas. **Não é a ementa oficial** nem reproduz o conteúdo das aulas.
 > 🏛️ Ementa, materiais, atividades, avaliações e datas: **ambiente oficial da FGV**, que sempre prevalece.
@@ -23,7 +23,7 @@ Ao final da trilha você deve conseguir:
 
 - Lógica básica e familiaridade com planilhas. Não é preciso ter programado antes.
 - Ambiente: Python 3.11+ e R 4.3+ instalados localmente. Alternativas sem instalação: Google Colab (Python) e Posit Cloud (R), ambos com cadastro.
-- Recomendado: ler a [trilha preparatória](../../00-start-here/README.md), sobretudo terminal e Git.
+- Recomendado: ler a [trilha preparatória](../../00-start-here/trilha-preparatoria.md), sobretudo terminal e Git.
 
 ## Mapa conceitual
 
@@ -132,6 +132,8 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 ## 📚 Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _25 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -161,6 +163,8 @@ _25 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente;
 | [Advanced R (2nd edition)](https://adv-r.hadley.nz/) <sub>`r098`</sub> | Hadley Wickham · Chapman & Hall/CRC (R Series) | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Contribuição

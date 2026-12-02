@@ -1,5 +1,7 @@
 # Fluxo Git — main
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md)
+
 O proprietário deseja que o Claude Code trabalhe na branch `main` e faça push ao final de cada alteração validada, quando o remoto privado correto estiver configurado e a sessão autorizar escrita.
 
 Antes de alterar: `git status --short`, `git remote -v`, `git branch --show-current`, `git fetch origin`. Não sobrescreva alterações locais, não misture repositórios e não use force push. Se houver divergência, conflito, branch protegida ou remoto não confirmado, interrompa o push e reporte.

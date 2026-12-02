@@ -1,6 +1,6 @@
 ---
 name: Indicar recurso
-about: Sugira uma referência para o catálogo do AAI Hub
+about: Sugira uma referência para a biblioteca do AAI HUB (não precisa saber Git)
 labels: recurso
 ---
 
@@ -9,7 +9,7 @@ labels: recurso
 | Título original | |
 | Autor(es) / instituição | |
 | URL (destino final, sem encurtador) | |
-| Disciplina(s) | |
+| Tema(s) e, se houver, disciplina(s) | |
 | Idioma | pt / en / multi |
 | Tipo | curso / livro / artigo / vídeo / documentação / … |
 | Nível | iniciante / intermediário / avançado |

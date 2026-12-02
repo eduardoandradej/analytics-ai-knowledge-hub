@@ -1,12 +1,16 @@
 ---
 name: Propor projeto
-about: Contribuição para AAI Hub
+about: Sugira um projeto ou experimento colaborativo e autoral
+labels: projeto
 ---
 
-## Descrição
+| Campo | Valor |
+|---|---|
+| Título | |
+| Problema ou pergunta | |
+| Dados (públicos agregados ou sintéticos; fonte e licença) | |
+| Métodos e ferramentas | |
+| Tema(s) da biblioteca | |
+| Quem pode participar | |
 
-## Referência ou evidência
-
-## Disciplina
-
-## Acesso e licença (se aplicável)
+🧪 Projetos são experimentações independentes: não usam dados pessoais, policiais restritos ou materiais institucionais protegidos, e não substituem atividades avaliativas do MBA.

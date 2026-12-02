@@ -1,5 +1,7 @@
 # Laboratório 01: Fundamentos em Python e R
 
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md)
+
 [Laboratórios](../README.md) · [Disciplina 01](../../01-analise-de-dados/01-programacao-python-r/README.md)
 
 | Item | Detalhe |

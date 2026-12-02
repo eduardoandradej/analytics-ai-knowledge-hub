@@ -1,6 +1,6 @@
 # 18. Análises para inteligência e operações
 
-[Início](../../README.md) · [Módulo](../README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Módulo](../README.md)
 
 ## Trilha complementar proposta
 
@@ -11,6 +11,8 @@ Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e prat
 ## Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _7 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -22,6 +24,8 @@ _7 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; p
 | [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/) <sub>`r071`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [IPEA](https://www.ipea.gov.br/) <sub>`r072`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [UNODC Data](https://dataunodc.un.org/) <sub>`r073`</sub> | — | 🇬🇧 en | dataset | Não verificado | nao-verificado | ⏳ pendente |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Prática sugerida

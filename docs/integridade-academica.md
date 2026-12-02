@@ -1,6 +1,6 @@
 # Integridade acadêmica e respeito institucional
 
-[Início](../README.md) · [Aviso de independência](../DISCLAIMER.md) · [Contribuir](../CONTRIBUTING.md) · [Disciplinas do MBA](../disciplinas-mba/README.md)
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Aviso de independência](../DISCLAIMER.md) · [Contribuir](../CONTRIBUTING.md) · [Disciplinas do MBA](../disciplinas-mba/README.md)
 
 > O AAI HUB nasce de uma experiência acadêmica, mas não pretende reproduzi-la. Pretende ampliá-la por meio da colaboração, da pesquisa, da experimentação e do compartilhamento responsável do conhecimento.
 

@@ -41,19 +41,43 @@ def arquivos_md() -> list[Path]:
     return sorted(saida)
 
 
+def slug_github(titulo: str) -> str:
+    """Aproxima o identificador que o GitHub gera para um título Markdown."""
+    titulo = re.sub(r"<[^>]+>", "", titulo).strip().lower()
+    titulo = re.sub(r"[^\w\- ]", "", titulo, flags=re.UNICODE)
+    return titulo.replace(" ", "-")
+
+
+def ancoras(md: Path) -> set[str]:
+    texto = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
+    ids = set(re.findall(r'<a id="([^"]+)"', texto))
+    vistos: dict[str, int] = {}
+    for titulo in re.findall(r"^#{1,6}\s+(.+?)\s*#*$", texto, flags=re.M):
+        s = slug_github(titulo)
+        n = vistos.get(s, 0)
+        ids.add(s if n == 0 else f"{s}-{n}")
+        vistos[s] = n + 1
+    return ids
+
+
 def links_locais_quebrados() -> list[str]:
     erros = []
+    cache: dict[Path, set[str]] = {}
     for md in arquivos_md():
         texto = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
         for alvo in LINK.findall(texto):
-            if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or alvo.startswith("#") or "{{" in alvo:
+            if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or "{{" in alvo:
                 continue
-            caminho = unquote(alvo.split("#", 1)[0])
-            if not caminho:
-                continue
-            destino = (md.parent / caminho).resolve()
+            caminho, _, frag = alvo.partition("#")
+            destino = (md.parent / unquote(caminho)).resolve() if caminho else md
             if not destino.exists():
                 erros.append(f"{md.relative_to(RAIZ)} → {alvo}")
+                continue
+            if frag and destino.suffix == ".md":
+                if destino not in cache:
+                    cache[destino] = ancoras(destino)
+                if unquote(frag).lower() not in cache[destino]:
+                    erros.append(f"{md.relative_to(RAIZ)} → {alvo} (âncora inexistente)")
     return erros
 
 

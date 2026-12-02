@@ -1,0 +1,23 @@
+# Relatório de manutenção
+
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Histórico de versões](../CHANGELOG.md) · [Inbox](../inbox/README.md)
+
+Registro das atualizações **documentais e de experiência do usuário**, integradas diretamente nos diretórios. Os lotes de referências do catálogo têm registro próprio em [`inbox/historico-importacoes.json`](../inbox/historico-importacoes.json) e [`inbox/relatorios/`](../inbox/relatorios/).
+
+## AAI-0001: Guia de navegação e integração dos participantes
+
+- **Tipo:** pacote documental (não é lote de catálogo; o importador **não** foi usado).
+- **Recebido como:** `aai-hub-0001-guia-de-navegacao.zip` (`INSTRUCOES_CLAUDE.md`, `CHAMADA-README.md`, `00-start-here/` e `assets/jornada-aai.svg`).
+- **Integrado em:** versão 0.4.0 (ver [CHANGELOG](../CHANGELOG.md)).
+- **Arquivos do pacote integrados:** `00-start-here/README.md` (guia), `00-start-here/colaborar-sem-git.md`, `00-start-here/trilha-preparatoria.md` (trilha original preservada integralmente) e `assets/jornada-aai.svg`. A chamada foi inserida no README principal, logo após o menu. Os arquivos de instruções do pacote não foram copiados para o repositório.
+- **Ajustes em relação ao pacote:**
+  - o guia ganhou sumário com âncoras, seções "Usando pelo celular" e "Glossário rápido", links de retorno e linhas para integridade acadêmica e histórico de versões;
+  - o guia de colaboração passou a citar os modelos de Issue existentes.
+- **Melhorias adicionais:**
+  - navegação padronizada (🏠 Início · 🧭 Comece aqui) nas páginas principais;
+  - links "↑ Sumário/Temas" nas páginas geradas;
+  - verificação de âncoras no `check_links.py`, que encontrou e corrigiu um link quebrado;
+  - modelos de Issue voltados a iniciantes e `config.yml` com atalhos para o guia.
+- **Catálogo:** sem alterações de dados (`recursos.yaml`, `recursos.json`, `recursos.csv`, `schema.json` e `temas.json` inalterados).
+- **Verificação em tela de celular:** o README e o guia foram renderizados com um conversor Markdown local (a API de Markdown do GitHub não está disponível neste ambiente) e capturados em viewport de 390 px. Resultado: chamada visível logo após o menu e nenhuma rolagem horizontal da página. O diagrama da jornada foi movido para a seção 4 do guia, porque no topo ficava pequeno e empurrava o sumário.
+- **Limitações declaradas:** essa verificação aproxima, mas não reproduz exatamente, a renderização do GitHub. Não substitui testes em dispositivos reais nem no aplicativo do GitHub. Discussions não está habilitado no repositório, por isso o guia não o menciona.

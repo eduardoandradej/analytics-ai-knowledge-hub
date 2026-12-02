@@ -1,6 +1,6 @@
 # 📚 Biblioteca temática
 
-[Início](../README.md) · [Catálogo completo](../catalogo/README.md) · [Disciplinas do MBA](../disciplinas-mba/README.md) · [Contribuir](../CONTRIBUTING.md)
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Catálogo completo](../catalogo/README.md) · [Disciplinas do MBA](../disciplinas-mba/README.md) · [Contribuir](../CONTRIBUTING.md)
 
 **Núcleo do AAI HUB.** Conhecimento complementar organizado por **tema**, independente da grade do MBA: livros, cursos, videoaulas, artigos, documentação e dados públicos selecionados por qualidade acadêmica. Os mesmos recursos aparecem nas páginas das disciplinas como índices contextualizados, sempre a partir do [catálogo central](../catalogo/README.md), sem duplicar metadados.
 
@@ -8,6 +8,8 @@
 
 <!-- biblioteca:inicio -->
 _104 referências em 19 temas. Índice gerado a partir do catálogo único; um recurso pode aparecer em mais de um tema sem duplicar seus metadados._
+
+<a id="temas"></a>
 
 | Tema | Referências | Validadas |
 |---|:-:|:-:|
@@ -57,6 +59,8 @@ _Python, R, algoritmos e pensamento computacional._
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | 🔎 revisar | 01, 12 |
 | [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | ✅ validado | 01 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="ferramentas"></a>
 
 ### 🛠️ Ferramentas e reprodutibilidade
@@ -68,6 +72,8 @@ _Terminal, Git, ambientes, notebooks e boas práticas de pesquisa reprodutível.
 | [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) <sub>`r104`</sub> | Anish Athalye; Jon Gjengset; Jose Javier Gonzalez Ortiz · MIT CSAIL | 🇬🇧 en | curso | Livre, sem cadastro | ✅ validado | 01 |
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | 🔎 revisar | 01, 12 |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 17, 19, 20 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="matematica"></a>
 
@@ -81,6 +87,8 @@ _Álgebra linear, cálculo, otimização e grafos._
 | [Mathematics for Machine Learning](https://mml-book.github.io/) <sub>`r033`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 02, 09 |
 | [3Blue1Brown](https://www.youtube.com/@3blue1brown) <sub>`r046`</sub> | — | 🇬🇧 en | canal | Não verificado | ⏳ pendente | 02, 09 |
 | [Universo Discreto](https://www.youtube.com/@UniversoDiscreto) <sub>`r051`</sub> | — | 🇧🇷 pt | canal | Não verificado | ⏳ pendente | 02 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="estatistica"></a>
 
@@ -96,6 +104,8 @@ _Probabilidade, inferência, regressão, Bayes e séries temporais._
 | [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) <sub>`r037`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 05, 06 |
 | [Forecasting Principles and Practice](https://otexts.com/fpp3/) <sub>`r041`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 18 |
 | [StatQuest](https://www.youtube.com/@statquest) <sub>`r045`</sub> | — | 🇬🇧 en | canal | Não verificado | ⏳ pendente | 02, 05, 06 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="ciencia-de-dados"></a>
 
@@ -115,6 +125,8 @@ _Ciclo de análise: importar, limpar, transformar, explorar e comunicar._
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | ⏳ pendente | 02, 12, 13 |
 | [OSSU Data Science](https://github.com/ossu/data-science) <sub>`r080`</sub> | — | 🇬🇧 en | repositorio | Não verificado | ⏳ pendente | 02 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="bancos-de-dados"></a>
 
 ### 🗄️ Bancos de dados
@@ -126,6 +138,8 @@ _SQL, modelagem relacional e bancos não relacionais._
 | [CS50 SQL](https://cs50.harvard.edu/sql/) <sub>`r003`</sub> | — | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 03 |
 | [PostgreSQL](https://www.postgresql.org/docs/) <sub>`r057`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 03 |
 | [MongoDB University](https://learn.mongodb.com/) <sub>`r058`</sub> | — | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 04 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="machine-learning"></a>
 
@@ -148,6 +162,8 @@ _Aprendizado supervisionado e não supervisionado, validação e métricas._
 | [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) <sub>`r062`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 05, 06 |
 | [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) <sub>`r078`</sub> | — | 🇬🇧 en | repositorio | Não verificado | ⏳ pendente | 05 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="deep-learning"></a>
 
 ### 🧠 IA e redes neurais
@@ -168,6 +184,8 @@ _Fundamentos de IA, redes neurais e deep learning._
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | ⏳ pendente | 09, 11 |
 | [PyTorch](https://pytorch.org/tutorials/) <sub>`r063`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 09 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="nlp-llms"></a>
 
 ### 💬 NLP e modelos de linguagem
@@ -179,6 +197,8 @@ _Processamento de linguagem natural, embeddings e transformers._
 | [Stanford CS224N](https://web.stanford.edu/class/cs224n/) <sub>`r019`</sub> | — | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 10 |
 | [Hugging Face Learn](https://huggingface.co/learn) <sub>`r025`</sub> | — | 🌐 multi | curso | Não verificado | ⏳ pendente | 10, 11 |
 | [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) <sub>`r040`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 10 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="ia-generativa"></a>
 
@@ -203,6 +223,8 @@ _LLMs, prompts, RAG, agentes e avaliação._
 | [OpenAI Cookbook](https://cookbook.openai.com/) <sub>`r065`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 11 |
 | [Anthropic Docs](https://docs.anthropic.com/) <sub>`r066`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 11 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="engenharia-dados"></a>
 
 ### 🏗️ Engenharia de dados e Big Data
@@ -214,6 +236,8 @@ _Pipelines, processamento distribuído, lakehouse e qualidade de dados._
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | ⏳ pendente | 02, 12, 13 |
 | [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) <sub>`r030`</sub> | — | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 12, 13 |
 | [Apache Spark](https://spark.apache.org/docs/latest/) <sub>`r059`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 13 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="mlops"></a>
 
@@ -228,6 +252,8 @@ _Versionamento, implantação, monitoramento e operação de modelos._
 | [MLflow](https://mlflow.org/docs/latest/) <sub>`r064`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 14 |
 | [Made With ML](https://madewithml.com/) <sub>`r081`</sub> | — | 🇬🇧 en | curso | Não verificado | ⏳ pendente | 14, 20 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="geoanalytics"></a>
 
 ### 🗺️ Análise espacial
@@ -238,6 +264,8 @@ _GIS, geocomputação e estatística espacial._
 |---|---|---|---|---|---|---|
 | [Geocomputation with R](https://r.geocompx.org/) <sub>`r042`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 07 |
 | [QGIS](https://docs.qgis.org/) <sub>`r060`</sub> | — | 🌐 multi | documentacao | Não verificado | ⏳ pendente | 07 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="redes"></a>
 
@@ -250,6 +278,8 @@ _Ciência de redes e análise de redes sociais._
 | [Network Science](https://networksciencebook.com/) <sub>`r043`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 08 |
 | [NetworkX](https://networkx.org/documentation/stable/) <sub>`r061`</sub> | — | 🇬🇧 en | documentacao | Não verificado | ⏳ pendente | 08 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="visualizacao"></a>
 
 ### 📈 Visualização de dados
@@ -261,6 +291,8 @@ _Gráficos, comunicação e acessibilidade._
 | ⭐ [R for Data Science (2e)](https://r4ds.hadley.nz/) <sub>`r034`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | ✅ validado | 01, 02, 15 |
 | ⭐ [R para Ciência de Dados (2ª edição)](https://pt.r4ds.hadley.nz/) <sub>`r103`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil) | 🇧🇷 pt | livro | Livre, sem cadastro | ✅ validado | 01, 02, 15 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="governanca-etica"></a>
 
 ### ⚖️ Governança, ética e riscos de IA
@@ -270,6 +302,8 @@ _Gestão de riscos, transparência, viés e regulação._
 | Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |
 |---|---|---|---|---|---|---|
 | [NIST AI Resource Center](https://airc.nist.gov/) <sub>`r074`</sub> | — | 🇬🇧 en | governanca | Não verificado | ⏳ pendente | 16, 20 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="dados-publicos"></a>
 
@@ -287,6 +321,8 @@ _Fontes oficiais, indicadores agregados e pesquisas aplicadas._
 | [IPEA](https://www.ipea.gov.br/) <sub>`r072`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | ⏳ pendente | 18, 20 |
 | [UNODC Data](https://dataunodc.un.org/) <sub>`r073`</sub> | — | 🇬🇧 en | dataset | Não verificado | ⏳ pendente | 18 |
 
+[↑ Temas](#temas) · [🏠 Início](../README.md)
+
 <a id="pesquisa-cientifica"></a>
 
 ### 🔬 Pesquisa científica e metodologia
@@ -301,6 +337,8 @@ _Bases acadêmicas, preprints, revisão e ciência aberta._
 | [arXiv](https://arxiv.org/) <sub>`r076`</sub> | — | 🇬🇧 en | pesquisa | Não verificado | ⏳ pendente | 19 |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | ⏳ pendente | 17, 19, 20 |
 | [Papers With Code](https://github.com/paperswithcode) <sub>`r084`</sub> | — | 🇬🇧 en | repositorio | Não verificado | ⏳ pendente | 19 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 
 <a id="plataformas"></a>
 
@@ -323,6 +361,8 @@ _Portais de cursos e canais amplos; prefira itens específicos quando disponíve
 | [MIT OCW YouTube](https://www.youtube.com/@mitocw) <sub>`r053`</sub> | — | 🇬🇧 en | canal | Não verificado | ⏳ pendente | 02, 09 |
 | [Stanford Online](https://www.youtube.com/@stanfordonline) <sub>`r055`</sub> | — | 🇬🇧 en | canal | Não verificado | ⏳ pendente | 09, 10 |
 | [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> | — | 🇬🇧 en | repositorio | Não verificado | ⏳ pendente | 17 |
+
+[↑ Temas](#temas) · [🏠 Início](../README.md)
 <!-- biblioteca:fim -->
 
 ---

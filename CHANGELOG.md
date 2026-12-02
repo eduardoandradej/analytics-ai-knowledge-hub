@@ -2,6 +2,37 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.4.0 (2026-12-02): AAI-0001, guia de navegação e integração dos participantes
+
+Primeira atualização de experiência do usuário: o colega deve conseguir entrar no AAI HUB sem conhecer Git, encontrar conhecimento de qualidade e, aos poucos, sentir-se confortável para contribuir. *Do visitante ao pesquisador. Do pesquisador ao colaborador. Do colaborador ao inovador.*
+
+### Adicionado
+
+- Chamada **"🧭 Primeira vez por aqui?"** em destaque no README, logo após o menu, com atalhos "Quero… / Vá direto para", e link **🧭 Comece aqui** no menu.
+- `00-start-here/README.md`: **Como utilizar este repositório**, com primeiro acesso, "o que deseja fazer hoje", como ler os registros do catálogo, jornada em sete etapas, exemplo de primeira semana, MBA e FGV, laboratórios, colaboração, **uso pelo celular**, **glossário rápido** e dúvidas frequentes. Tem sumário com âncoras.
+- `00-start-here/colaborar-sem-git.md`: como sugerir materiais pelo navegador, com os modelos de Issue.
+- `assets/jornada-aai.svg`: jornada de aprendizagem.
+- `.github/ISSUE_TEMPLATE/config.yml` com atalhos para o guia e a integridade acadêmica. Modelos de link quebrado, correção e projeto reescritos para iniciantes.
+- `docs/manutencao.md`: relatório de manutenção para atualizações documentais (registra a AAI-0001).
+- `check_links.py` passa a validar **âncoras** (`#...`) com a regra de identificadores do GitHub.
+- `tests/test_navegacao.py`: chamada no topo, guia sem comandos Git, caminhos para todas as áreas, trilha original preservada, links de retorno e âncoras. Total: 42 testes.
+
+### Alterado
+
+- A trilha preparatória original foi preservada integralmente em `00-start-here/trilha-preparatoria.md`. Os links (README/Explore e Disciplina 01) agora distinguem o guia geral da trilha.
+- Navegação padronizada **🏠 Início · 🧭 Comece aqui** no topo de 45 páginas, incluindo módulos, disciplinas, seções, documentos e o painel de acompanhamento.
+- Páginas geradas (catálogo, biblioteca e referências das disciplinas) com links **↑ Sumário / ↑ Temas** e rodapé de navegação. As mudanças foram feitas no gerador.
+- AGENTS.md: protocolo para pacotes documentais (integração direta, sem o importador do catálogo). CONTRIBUTING aponta para a colaboração sem Git.
+
+### Corrigido
+
+- Link quebrado `#referências` na área de acompanhamento (títulos com emoji geram âncora diferente no GitHub). Agora há a âncora explícita `#referencias` no bloco gerado.
+- O painel de acompanhamento não tinha link de volta ao início.
+
+### Catálogo
+
+- Nenhuma alteração de dados (104 referências, mesmos registros).
+
 ## 0.3.0 (2026-12-02)
 
 Posicionamento acadêmico: o AAI HUB como agregador colaborativo de conhecimento complementar, com a biblioteca temática como núcleo e uma área exclusiva e complementar para as disciplinas do MBA.

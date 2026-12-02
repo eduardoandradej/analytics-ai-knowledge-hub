@@ -1,6 +1,6 @@
 # 05. Machine Learning supervisionado
 
-[Início](../../README.md) · [Módulo](../README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Módulo](../README.md)
 
 ## Trilha complementar proposta
 
@@ -11,6 +11,8 @@ Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e prat
 ## Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _11 referências no catálogo · ✅ 1 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -26,6 +28,8 @@ _11 referências no catálogo · ✅ 1 validadas. Lista gerada automaticamente; 
 | [Didática Tech](https://www.youtube.com/@didaticatech) <sub>`r050`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) <sub>`r062`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) <sub>`r078`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Prática sugerida

@@ -1,6 +1,6 @@
 # Aviso de independência
 
-[Início](README.md) · [Integridade acadêmica](docs/integridade-academica.md)
+[🏠 Início](README.md) · [🧭 Comece aqui](00-start-here/README.md) · [Integridade acadêmica](docs/integridade-academica.md)
 
 O **AAI HUB (Analytics & AI Knowledge Hub)** é uma iniciativa **privada, independente e colaborativa de estudantes**, sem representação, patrocínio ou aprovação institucional da Fundação Getulio Vargas (FGV) ou de qualquer outra instituição.
 

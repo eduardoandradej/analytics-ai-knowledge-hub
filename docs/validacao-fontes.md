@@ -1,5 +1,7 @@
 # Validação de fontes
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md)
+
 ## Critérios
 
 Uma referência só recebe `status: validado` quando **todos** os itens abaixo foram conferidos na própria fonte (página oficial, repositório ou documento do autor):

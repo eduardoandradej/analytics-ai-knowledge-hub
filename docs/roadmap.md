@@ -1,5 +1,7 @@
 # Roadmap
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md)
+
 Fases do projeto, sem datas: o calendário acadêmico oficial está no ambiente da FGV e não é reproduzido aqui.
 
 1. **Fundação (concluída).** Identidade, arquitetura, catálogo, biblioteca temática, área das disciplinas, integridade acadêmica e automação.

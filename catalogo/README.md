@@ -1,5 +1,7 @@
 # Catálogo de referências
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [📚 Biblioteca temática](../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../disciplinas-mba/README.md) · [💡 Sugerir material](../00-start-here/colaborar-sem-git.md)
+
 > Arquivo gerado por `scripts/generate_catalog.py` a partir de `recursos.yaml`. Não edite à mão.
 
 **104 referências** · ✅ 28 validadas · 🔎 7 em revisão · ⏳ 69 pendentes · ⛔ 0 indisponíveis
@@ -7,6 +9,10 @@
 Exportações: [JSON](recursos.json) · [CSV](recursos.csv) · [Schema](schema.json). Critérios: [validação de fontes](../docs/validacao-fontes.md). ⭐ = essencial para a disciplina.
 
 Acesso e licença são classificados separadamente: conteúdo gratuito não implica direito de redistribuição.
+
+Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README.md#encontrar). Para navegar por assunto, prefira a [biblioteca temática](../04-biblioteca/README.md).
+
+<a id="sumario"></a>
 
 ## Sumário
 
@@ -65,6 +71,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d02"></a>
 
 ## 02. Data Science aplicada à segurança
@@ -100,6 +108,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 | [OSSU Data Science](https://github.com/ossu/data-science) <sub>`r080`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d03"></a>
 
 ## 03. Bancos de dados relacionais
@@ -111,6 +121,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [CS50 SQL](https://cs50.harvard.edu/sql/) <sub>`r003`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [PostgreSQL](https://www.postgresql.org/docs/) <sub>`r057`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d04"></a>
 
 ## 04. Bancos de dados não relacionais
@@ -120,6 +132,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
 | [MongoDB University](https://learn.mongodb.com/) <sub>`r058`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d05"></a>
 
@@ -141,6 +155,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) <sub>`r062`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) <sub>`r078`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d06"></a>
 
 ## 06. Machine Learning não supervisionado
@@ -156,6 +172,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [StatQuest](https://www.youtube.com/@statquest) <sub>`r045`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) <sub>`r062`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d07"></a>
 
 ## 07. Inteligência espacial e GeoAnalytics
@@ -169,6 +187,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 | [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d08"></a>
 
 ## 08. Análise de Redes Sociais (SNA)
@@ -179,6 +199,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 |---|---|---|---|---|---|---|
 | [Network Science](https://networksciencebook.com/) <sub>`r043`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [NetworkX](https://networkx.org/documentation/stable/) <sub>`r061`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d09"></a>
 
@@ -207,6 +229,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [PyTorch](https://pytorch.org/tutorials/) <sub>`r063`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d10"></a>
 
 ## 10. Processamento de Linguagem Natural
@@ -220,6 +244,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Dive into Deep Learning](https://d2l.ai/) <sub>`r039`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) <sub>`r040`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [Stanford Online](https://www.youtube.com/@stanfordonline) <sub>`r055`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d11"></a>
 
@@ -244,6 +270,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [OpenAI Cookbook](https://cookbook.openai.com/) <sub>`r065`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Anthropic Docs](https://docs.anthropic.com/) <sub>`r066`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d12"></a>
 
 ## 12. Engenharia de dados
@@ -259,6 +287,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Dados Abertos](https://dados.gov.br/) <sub>`r069`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 | [Base dos Dados](https://basedosdados.org/) <sub>`r070`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d13"></a>
 
 ## 13. Big Data Analytics para segurança
@@ -271,6 +301,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) <sub>`r030`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Apache Spark](https://spark.apache.org/docs/latest/) <sub>`r059`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Base dos Dados](https://basedosdados.org/) <sub>`r070`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d14"></a>
 
@@ -285,6 +317,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [MLflow](https://mlflow.org/docs/latest/) <sub>`r064`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Made With ML](https://madewithml.com/) <sub>`r081`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d15"></a>
 
 ## 15. Visualização de dados
@@ -295,6 +329,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 |---|---|---|---|---|---|---|
 | ⭐ [R for Data Science (2e)](https://r4ds.hadley.nz/) <sub>`r034`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
 | ⭐ [R para Ciência de Dados (2ª edição)](https://pt.r4ds.hadley.nz/) <sub>`r103`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil) | 🇧🇷 pt | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d16"></a>
 
@@ -308,6 +344,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Microsoft Learn](https://learn.microsoft.com/training/) <sub>`r028`</sub> | — | 🌐 multi | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [NIST AI Resource Center](https://airc.nist.gov/) <sub>`r074`</sub> | — | 🇬🇧 en | governanca | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d17"></a>
 
 ## 17. Gestão do conhecimento e informação
@@ -319,6 +357,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> | — | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d18"></a>
 
@@ -336,6 +376,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [IPEA](https://www.ipea.gov.br/) <sub>`r072`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [UNODC Data](https://dataunodc.un.org/) <sub>`r073`</sub> | — | 🇬🇧 en | dataset | Não verificado | nao-verificado | ⏳ pendente |
 
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
+
 <a id="d19"></a>
 
 ## 19. Projeto Aplicado I: modelagem
@@ -350,6 +392,8 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [arXiv](https://arxiv.org/) <sub>`r076`</sub> | — | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [Papers With Code](https://github.com/paperswithcode) <sub>`r084`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
 <a id="d20"></a>
 
@@ -367,3 +411,5 @@ Acesso e licença são classificados separadamente: conteúdo gratuito não impl
 | [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [Made With ML](https://madewithml.com/) <sub>`r081`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+
+[↑ Sumário](#sumario) · [🏠 Início](../README.md)

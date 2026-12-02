@@ -1,6 +1,6 @@
 # {{NN}}. {{TITULO}}: acompanhamento
 
-[Disciplina]({{DISC}}README.md) · [Área das disciplinas]({{RAIZ}}disciplinas-mba/README.md) · [Integridade acadêmica]({{RAIZ}}docs/integridade-academica.md)
+[🏠 Início]({{RAIZ}}README.md) · [🧭 Comece aqui]({{RAIZ}}00-start-here/README.md) · [Disciplina]({{DISC}}README.md) · [Área das disciplinas]({{RAIZ}}disciplinas-mba/README.md) · [Integridade acadêmica]({{RAIZ}}docs/integridade-academica.md)
 
 > ✍️ **Registro autoral dos estudantes.** Complementar e organizacional: não substitui o ambiente oficial da FGV, cujas informações sempre prevalecem. Escreva com as próprias palavras, assine e cite as fontes. Não reproduza slides, apostilas, gravações ou avaliações. Veja [integridade acadêmica]({{RAIZ}}docs/integridade-academica.md).
 
@@ -20,7 +20,7 @@ Ementa, materiais, atividades, critérios de avaliação e datas: **ambiente vir
 | [Dúvidas e discussões](duvidas-e-discussoes.md) | Questões conceituais para discussão coletiva |
 | 🧪 [Exercícios e notebooks](exercicios-e-notebooks.md) | Exercícios e experimentos autorais |
 
-📚 Referências complementares: na [página da disciplina]({{DISC}}README.md#referências), geradas a partir do catálogo central (sem duplicação).
+📚 Referências complementares: na [página da disciplina]({{DISC}}README.md#referencias), geradas a partir do catálogo central (sem duplicação).
 
 ## Acompanhamento dos estudos
 

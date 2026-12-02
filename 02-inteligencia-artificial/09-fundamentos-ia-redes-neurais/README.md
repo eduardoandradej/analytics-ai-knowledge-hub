@@ -1,6 +1,6 @@
 # 09. Fundamentos de IA e redes neurais
 
-[Início](../../README.md) · [Módulo](../README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Módulo](../README.md)
 
 ## Trilha complementar proposta
 
@@ -11,6 +11,8 @@ Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e prat
 ## Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _18 referências no catálogo · ✅ 3 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -33,6 +35,8 @@ _18 referências no catálogo · ✅ 3 validadas. Lista gerada automaticamente; 
 | [Stanford Online](https://www.youtube.com/@stanfordonline) <sub>`r055`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [PyTorch](https://pytorch.org/tutorials/) <sub>`r063`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Prática sugerida

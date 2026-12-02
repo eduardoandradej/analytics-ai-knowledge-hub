@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🧭 Primeira vez por aqui? Como utilizar o AAI HUB
+    url: https://github.com/eduardoandradej/analytics-ai-knowledge-hub/blob/main/00-start-here/README.md
+    about: Guia para navegar, encontrar materiais e colaborar sem conhecer Git.
+  - name: 🎓 Integridade acadêmica
+    url: https://github.com/eduardoandradej/analytics-ai-knowledge-hub/blob/main/docs/integridade-academica.md
+    about: O que pode e o que não pode ser compartilhado. As informações oficiais da FGV sempre prevalecem.

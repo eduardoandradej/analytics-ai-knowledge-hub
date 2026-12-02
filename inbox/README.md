@@ -1,6 +1,6 @@
 # Inbox: recepção de pacotes de conhecimento
 
-[Início](../README.md) · [Catálogo](../catalogo/README.md) · [Modelo operacional](../AGENTS.md)
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Catálogo](../catalogo/README.md) · [Modelo operacional](../AGENTS.md)
 
 Porta de entrada de **pacotes de curadoria** (Markdown, YAML, JSON, CSV ou ZIP) produzidos pela frente de pesquisa. A frente de engenharia integra os pacotes ao catálogo único com `scripts/import_package.py`.
 

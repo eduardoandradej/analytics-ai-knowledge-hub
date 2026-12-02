@@ -2,7 +2,7 @@
 
 ![Módulo 03](../assets/modulo-3.svg)
 
-[Início](../README.md) · [Área das disciplinas](../disciplinas-mba/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md)
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Área das disciplinas](../disciplinas-mba/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md)
 
 > 📚 Páginas de **apoio complementar** às disciplinas: não são ementas oficiais. 🏛️ Informações oficiais: ambiente da FGV, que sempre prevalece. Veja [integridade acadêmica](../docs/integridade-academica.md).
 

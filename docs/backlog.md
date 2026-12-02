@@ -1,5 +1,7 @@
 # Backlog
 
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md)
+
 ## Concluído na 0.2.0
 
 - [x] Verificar individualmente as referências e redirecionamentos Harvard (10 encurtadores resolvidos; 5 validados, 5 em revisão).
@@ -14,7 +16,14 @@
 - [x] Posicionamento acadêmico, integridade acadêmica e selos de natureza do conteúdo.
 - [x] Biblioteca temática como núcleo (19 temas) e área das disciplinas com acompanhamento sob demanda.
 
+## Concluído na 0.4.0 (AAI-0001)
+
+- [x] Guia de navegação para iniciantes, colaboração sem Git, navegação padronizada e links de retorno.
+
 ## Próximos
+
+- [ ] Testar a navegação com colegas em celulares reais e no aplicativo do GitHub; registrar ajustes.
+- [ ] Avaliar habilitar Discussions para dúvidas da comunidade (decisão do mantenedor).
 
 - [ ] Registrar o cronograma da Disciplina 01 **somente após confirmação no ambiente oficial**.
 - [ ] Ampliar a biblioteca em temas sem recursos validados (matemática, estatística, governança e ética de IA).

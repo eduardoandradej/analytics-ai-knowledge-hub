@@ -10,9 +10,25 @@
 ![Idiomas](https://img.shields.io/badge/idiomas-pt%20·%20en-A78BFA?style=flat-square&labelColor=0F172A)
 ![Licença](https://img.shields.io/badge/licença-Apache--2.0-F8FAFC?style=flat-square&labelColor=0F172A)
 
-[**📚 Biblioteca**](04-biblioteca/README.md) · [**Catálogo**](catalogo/README.md) · [**🎓 Disciplinas do MBA**](disciplinas-mba/README.md) · [**🧪 Laboratórios**](06-laboratorios/README.md) · [**Contribuir**](CONTRIBUTING.md) · [**Integridade acadêmica**](docs/integridade-academica.md)
+[**🧭 Comece aqui**](00-start-here/README.md) · [**📚 Biblioteca**](04-biblioteca/README.md) · [**Catálogo**](catalogo/README.md) · [**🎓 Disciplinas do MBA**](disciplinas-mba/README.md) · [**🧪 Laboratórios**](06-laboratorios/README.md) · [**Contribuir**](CONTRIBUTING.md) · [**Integridade acadêmica**](docs/integridade-academica.md)
 
 </div>
+
+## 🧭 Primeira vez por aqui?
+
+Não conhece Git ou GitHub? Não se preocupe. Você não precisa saber programar, instalar ferramentas ou utilizar comandos para explorar o AAI HUB.
+
+**[📖 Como utilizar este repositório — Comece aqui](00-start-here/README.md)**
+
+Descubra como navegar pela biblioteca, encontrar conteúdos por disciplina, organizar seus estudos, experimentar e colaborar no seu próprio ritmo.
+
+| Quero… | Vá direto para |
+|---|---|
+| 📚 Encontrar livros, cursos e videoaulas | [Biblioteca temática](04-biblioteca/README.md) |
+| 🎓 Acompanhar uma disciplina do MBA | [Disciplinas do MBA](disciplinas-mba/README.md) |
+| 💡 Sugerir um material sem usar Git | [Colaborar sem Git](00-start-here/colaborar-sem-git.md) |
+
+*Do visitante ao pesquisador. Do pesquisador ao colaborador. Do colaborador ao inovador.*
 
 ---
 
@@ -121,7 +137,8 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 
 | | Seção | Para quê |
 |:-:|---|---|
-| 🧱 | [Trilha preparatória](00-start-here/README.md) | Git, Linux, Python, R, matemática e estatística de base |
+| 🧭 | [Como utilizar este repositório](00-start-here/README.md) | Guia para iniciantes: navegar, encontrar materiais, organizar estudos e colaborar sem Git |
+| 🧱 | [Trilha preparatória](00-start-here/trilha-preparatoria.md) | Fundamentos opcionais: Git, Linux, Python, R, matemática e estatística de base |
 | 🧩 | [Trilhas complementares](05-trilhas-complementares/README.md) | LLMs, RAG, agentes, cloud, governança e ética de IA |
 | 🧪 | [Laboratórios](06-laboratorios/README.md) | Experimentos reproduzíveis com dados sintéticos ou públicos |
 | 🗃️ | [Datasets](07-datasets/README.md) | Fontes públicas com documentação, licença e limitações |

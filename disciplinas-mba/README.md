@@ -1,6 +1,6 @@
 # Disciplinas do MBA: área de acompanhamento
 
-[Início](../README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md) · [Integridade acadêmica](../docs/integridade-academica.md)
+[🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md) · [Integridade acadêmica](../docs/integridade-academica.md)
 
 > **🏛️ As informações oficiais da FGV e de seus professores sempre prevalecem.** Ementas, aulas, materiais, avaliações, critérios e cronogramas estão no **ambiente oficial da instituição**. Esta área não os substitui, reproduz, replica nem concorre com eles.
 

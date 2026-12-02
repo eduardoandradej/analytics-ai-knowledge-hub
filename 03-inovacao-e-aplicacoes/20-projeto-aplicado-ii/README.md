@@ -1,6 +1,6 @@
 # 20. Projeto Aplicado II: impacto operacional
 
-[Início](../../README.md) · [Módulo](../README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Módulo](../README.md)
 
 ## Trilha complementar proposta
 
@@ -11,6 +11,8 @@ Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e prat
 ## Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _8 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -23,6 +25,8 @@ _8 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; p
 | [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [Made With ML](https://madewithml.com/) <sub>`r081`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Prática sugerida

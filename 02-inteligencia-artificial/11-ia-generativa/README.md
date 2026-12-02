@@ -1,6 +1,6 @@
 # 11. IA generativa e reconstruções criminais
 
-[Início](../../README.md) · [Módulo](../README.md)
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [Módulo](../README.md)
 
 ## Trilha complementar proposta
 
@@ -11,6 +11,8 @@ Antes: revisar conceitos e pré-requisitos. Durante: estudar referências e prat
 ## Referências
 
 <!-- catalogo:inicio -->
+<a id="referencias"></a>
+
 _14 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
@@ -29,6 +31,8 @@ _14 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; 
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [OpenAI Cookbook](https://cookbook.openai.com/) <sub>`r065`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [Anthropic Docs](https://docs.anthropic.com/) <sub>`r066`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
+
+[🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->
 
 ## Prática sugerida

@@ -15,6 +15,10 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 - O destaque da Disciplina 01 no README ficou em uma linha.
 - Diretriz: usar seções recolhíveis em áreas extensas.
 
+### Corrigido
+
+- O teste de marcadores passa a ignorar exemplos em código; a diretriz que cita os marcadores entre crases causou uma falha no CI do commit anterior.
+
 ## 0.5.2 (2026-12-02): seção da biblioteca no README mais limpa
 
 ### Alterado

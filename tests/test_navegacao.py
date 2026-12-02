@@ -147,6 +147,7 @@ class TestFormatos(unittest.TestCase):
             if ".git" in md.parts:
                 continue
             for n, linha in enumerate(md.read_text(encoding="utf-8").split("\n"), 1):
+                linha = re.sub(r"`[^`]+`", "", linha)  # exemplos em código não são marcadores
                 if re.search(r"<!-- [a-z-]+:(inicio|fim) -->", linha) and not re.fullmatch(r"<!-- [a-z-]+:(inicio|fim) -->", linha.strip()):
                     problemas.append(f"{md.relative_to(RAIZ)}:{n}")
         self.assertEqual(problemas, [])

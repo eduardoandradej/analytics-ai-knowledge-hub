@@ -19,7 +19,28 @@ Frente de **engenharia, integração, testes e manutenção**. A frente de pesqu
 - AAI Hub é a única identidade externa. Não use nomes internos de metodologia em arquivos, commits, branches, documentação ou pacotes.
 - Prioridade: qualidade acadêmica, não quantidade de links.
 - **Identidade coletiva:** o protagonismo é do conhecimento e da comunidade, não do idealizador. A identificação do mantenedor é apenas informativa: um cartão sóbrio no rodapé do README (ícone neutro, sem fotografia, nome "Eduardo Andrade", "Idealizador e mantenedor do AAI HUB" e o ícone do Credly), levando a `docs/mantenedor.md`. Não use banners, badges, fotografias ou destaques pessoais no corpo da página principal, nem cargos ou vínculos profissionais. O único perfil externo é o Credly.
-- Arquivos derivados (`recursos.json`, `recursos.csv`, `catalogo/README.md` e os blocos `<!-- catalogo -->`, `<!-- disciplinas -->`, `<!-- temas -->`, `<!-- biblioteca -->` e `<!-- contagem -->` dos README) são gerados: não edite à mão.
+- Arquivos derivados (`recursos.json`, `recursos.csv`, `catalogo/README.md` e os blocos `<!-- catalogo -->`, `<!-- disciplinas -->`, `<!-- temas -->`, `<!-- biblioteca -->`, `<!-- portugues -->`, `<!-- formatos -->` e `<!-- contagem -->` dos README, e as páginas por formato em `04-biblioteca/`) são gerados: não edite à mão.
+
+## Organização: riqueza de conteúdo, simplicidade de navegação
+
+O acervo pode chegar a 500 ou 1.000 referências; a navegação deve continuar simples. O README principal é a **porta de entrada** da biblioteca, não a biblioteca inteira.
+
+| Camada | Papel |
+|---|---|
+| README principal | Apresentação, identidade visual e navegação intuitiva. Preserve a aparência aprovada; acréscimos só como chamadas compactas. |
+| Biblioteca temática (`04-biblioteca/README.md`) | Organização do conhecimento por assunto e "Comece em português". |
+| Páginas por formato (`04-biblioteca/videoaulas.md`, `podcasts.md`, `cursos.md`, `livros.md`, `artigos-e-relatorios.md`) | Índices especializados, **gerados** do catálogo, com validados primeiro e português antes. |
+| Disciplinas | Acompanhamento acadêmico e referências complementares. |
+| Catálogo central | Fonte única de informações, sem duplicidades. |
+
+- Cada novo elemento precisa de finalidade clara: nada de pastas ou páginas sem conteúdo relevante. Novos índices são **gerados** pelo `generate_catalog.py`, nunca mantidos à mão.
+- Consistência visual em cabeçalhos, diagramas e elementos gráficos; navegação amigável para quem nunca usou o GitHub.
+- Curadoria responsável: fontes legítimas, respeito à autoria, nenhum material pirata. Livros comerciais entram só como sugestão de leitura ou aquisição por link legítimo, sem cópias. Distinga artigos publicados, preprints e relatórios institucionais.
+- Sem travessões na redação dos textos novos.
+
+## Acessibilidade linguística
+
+Para reduzir a barreira do idioma, priorize nesta ordem: (1) materiais originais em português e fontes brasileiras; (2) traduções autorizadas ou legendas em português; (3) referências internacionais essenciais, com contextualização autoral em português. Não presuma legendas nem traduções; registre o que foi verificado. Mantenha o índice **Comece em português** (validados primeiro) na biblioteca e no guia. Não imponha cotas que reduzam a qualidade. Para notícias sobre livros, confirme a ficha bibliográfica e a página oficial da editora antes de validar.
 
 ## Higiene e manutenção do repositório
 

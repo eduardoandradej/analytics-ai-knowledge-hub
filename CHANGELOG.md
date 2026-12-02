@@ -2,6 +2,31 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.5.0 (2026-12-02): AAI-0002, Academic Essentials
+
+Preparação para a apresentação aos colegas: **riqueza de conteúdo, simplicidade de navegação**. O README continua sendo a porta de entrada; o acervo cresce na biblioteca.
+
+### Adicionado
+
+- **63 referências** do pacote AAI-0002 (r105 a r167), importadas e verificadas uma a uma: 32 validadas e 31 em revisão, com o motivo registrado. Ver [validação de fontes](docs/validacao-fontes.md#rodada-2-2026-12-02-pacote-aai-0002-e-pendências-da-rodada-1).
+- **Navegação por formato**, gerada do catálogo: [videoaulas](04-biblioteca/videoaulas.md), [podcasts](04-biblioteca/podcasts.md), [cursos](04-biblioteca/cursos.md), [livros](04-biblioteca/livros.md) e [artigos e relatórios](04-biblioteca/artigos-e-relatorios.md). Validados aparecem primeiro e o português vem antes; artigos são separados entre publicados, preprints e relatórios institucionais.
+- **🇧🇷 Comece em português** na biblioteca (gerado: validados, em português e recomendados) e **Primeira visita** no guia (Python, R, estatística e leitura ou podcast).
+- Chamada compacta "Por formato" na seção da biblioteca do README, preservando a aparência aprovada.
+- Tipo `relatorio` no schema.
+- Diretrizes permanentes em CLAUDE.md e AGENTS.md: "Organização: riqueza de conteúdo, simplicidade de navegação" e "Acessibilidade linguística".
+- Testes da navegação por formato (51 testes).
+
+### Alterado
+
+- Todas as tabelas geradas mostram primeiro os recursos validados.
+- r085, r086, r087 e r090 (Harvard) validados com título original e licença; o r089 continua em revisão.
+- Importador: campos nulos ou vazios passam a ser tratados como ausentes.
+- Autoria sem repetições ("UNIVESP · UNIVESP") e tipos com rótulos legíveis nas tabelas geradas.
+
+### Corrigido
+
+- Travessões removidos de campos do catálogo e dos textos gerados.
+
 ## 0.4.3 (2026-12-02): cartão do mantenedor no rodapé
 
 ### Alterado

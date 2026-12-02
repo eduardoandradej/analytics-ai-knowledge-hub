@@ -29,3 +29,14 @@ Registro das atualizações **documentais e de experiência do usuário**, integ
 - **Corrigidos:** `assets/roadmap.svg` (datas especulativas trocadas por fases) e `assets/mapa-conceitual.svg` (órfão, agora na biblioteca).
 - **Preservados:** registros de auditoria do inbox, relatórios de validação, procedência do catálogo, dados e testes do Laboratório 01 e as áreas de acompanhamento.
 - **Mantido por decisão de arquitetura:** `catalogo/recursos.json` é hoje idêntico a `catalogo/recursos.yaml`, porque a fonte é YAML escrito em sintaxe JSON. Ele continua como exportação prevista no PROMPT MASTER. Se o proprietário preferir, a fonte pode passar a ser o próprio JSON, eliminando a duplicidade.
+
+## AAI-0002: Academic Essentials (0.5.0)
+
+- **Tipo:** lote de catálogo (importado com `import_package.py`) mais evolução da navegação.
+- **Integração:** simulação sem duplicatas, conflitos ou erros; aplicação com 63 novos registros, preservados em `inbox/processados/AAI-0002` (`pacote.json` e as notas `SELECAO.md`). O arquivo de instruções do pacote não foi copiado.
+- **Avaliação de higiene:**
+  - nenhum arquivo obsoleto encontrado;
+  - redundâncias de conteúdo tratadas com `relacionados` em vez de exclusão: os 3 registros do Stat 110 e os 3 de Francisco Rodrigues;
+  - as coleções do 3Blue1Brown convivem com o canal (r046), pois têm recortes temáticos distintos;
+  - os índices novos são gerados do catálogo, sem páginas mantidas à mão.
+- **Correções de redação:** travessões removidos dos campos do catálogo escritos pela manutenção e dos textos gerados. Foram mantidos apenas em textos do proprietário reproduzidos literalmente.

@@ -16,7 +16,7 @@
       "autor": {"type": "string"},
       "instituicao": {"type": "string"},
       "idioma": {"enum": ["pt", "en", "es", "multi"]},
-      "tipo": {"enum": ["curso", "aula", "livro", "artigo", "video", "playlist", "canal", "documentacao", "plataforma", "repositorio", "laboratorio", "dataset", "pesquisa", "governanca", "blog", "instituicao"]},
+      "tipo": {"enum": ["curso", "aula", "livro", "artigo", "video", "playlist", "canal", "documentacao", "plataforma", "repositorio", "laboratorio", "dataset", "pesquisa", "relatorio", "governanca", "blog", "instituicao"]},
       "disciplinas": {"type": "array", "minItems": 0, "description": "Disciplinas do MBA às quais o recurso serve de apoio. Pode ficar vazia: o acervo não se limita ao currículo.", "uniqueItems": true, "items": {"type": "integer", "minimum": 1, "maximum": 20}},
       "temas": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9-]+$"}, "description": "Temas da biblioteca temática (núcleo do AAI Hub), definidos em catalogo/temas.json. Independem das disciplinas."},
       "topicos": {"type": "array", "items": {"type": "string"}},

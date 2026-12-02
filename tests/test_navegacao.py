@@ -88,3 +88,58 @@ class TestNavegacao(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFormatos(unittest.TestCase):
+    """Navegação por formato gerada do catálogo: validados primeiro, português antes."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(RAIZ / "scripts"))
+        import generate_catalog as g
+        import catalogo_lib as lib
+        cls.g, cls.itens = g, lib.carregar_catalogo()
+
+    def pagina(self, slug):
+        return (RAIZ / "04-biblioteca" / f"{slug}.md").read_text(encoding="utf-8")
+
+    def test_cada_recurso_na_sua_pagina(self):
+        for f in self.g.FORMATOS:
+            t = self.pagina(f["slug"])
+            self.assertIn("](../README.md)", t)
+            for r in self.itens:
+                presente = f"<sub>`{r['id']}`</sub>" in t
+                self.assertEqual(presente, self.g.formato_de(r) is f, f"{r['id']} em {f['slug']}")
+
+    def test_validados_primeiro_e_portugues_antes(self):
+        for f in self.g.FORMATOS:
+            t = self.pagina(f["slug"])
+            if f["slug"] != "artigos-e-relatorios":
+                self.assertLess(t.index('<a id="portugues">'), t.index('<a id="outros-idiomas">'))
+            for tabela in re.split(r"\n## ", t)[1:]:
+                status = [("✅" in l) for l in tabela.split("\n") if l.startswith("| [") or l.startswith("| ⭐")]
+                self.assertEqual(status, sorted(status, reverse=True), f"{f['slug']}: validados devem vir primeiro")
+
+    def test_preprints_separados(self):
+        t = self.pagina("artigos-e-relatorios")
+        pre = t[t.index('<a id="preprints">'):t.index('<a id="relatorios">')]
+        pub = t[t.index('<a id="publicados">'):t.index('<a id="preprints">')]
+        self.assertNotIn("arxiv.org", pub)
+        self.assertIn("arxiv.org", pre)
+
+    def test_comece_em_portugues(self):
+        t = (RAIZ / "04-biblioteca/README.md").read_text(encoding="utf-8")
+        bloco = t[t.index("<!-- portugues:inicio -->"):t.index("<!-- portugues:fim -->")]
+        ids = re.findall(r"<sub>`(r\d+)`</sub>", bloco)
+        self.assertGreaterEqual(len(ids), 5)
+        por_id = {r["id"]: r for r in self.itens}
+        for i in ids:
+            self.assertEqual((por_id[i]["status"], por_id[i]["idioma"]), ("validado", "pt"), i)
+        guia = GUIA.read_text(encoding="utf-8")
+        self.assertIn("04-biblioteca/README.md#comece-em-portugues", guia)
+        for i in re.findall(r"`(r\d+)`", guia[guia.index("Primeira visita: por onde começar"):]):
+            self.assertEqual(por_id[i]["status"], "validado", f"guia sugere {i} não validado")
+
+    def test_readme_com_chamada_compacta(self):
+        t = (RAIZ / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(t.count("04-biblioteca/videoaulas.md"), 1, "apenas uma chamada compacta no README")

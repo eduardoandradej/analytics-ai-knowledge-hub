@@ -4,7 +4,7 @@
 
 [🏠 Início](../README.md) · [📚 Biblioteca](../04-biblioteca/README.md) · [Disciplinas](../disciplinas-mba/README.md) · [Catálogo](../catalogo/README.md)
 
-**Nesta página:** [Primeiro acesso](#primeiro-acesso) · [O que deseja fazer?](#o-que-deseja) · [Encontrar materiais](#encontrar) · [Sua jornada](#jornada) · [MBA e FGV](#mba) · [Experimentar](#experimentar) · [Colaborar](#colaborar) · [No celular](#celular) · [Glossário](#glossario) · [Dúvidas](#duvidas)
+**Nesta página:** [Primeiro acesso](#primeiro-acesso) · [O que deseja fazer?](#o-que-deseja) · [Primeira visita](#primeira-visita) · [Encontrar materiais](#encontrar) · [Sua jornada](#jornada) · [MBA e FGV](#mba) · [Experimentar](#experimentar) · [Colaborar](#colaborar) · [No celular](#celular) · [Glossário](#glossario) · [Dúvidas](#duvidas)
 
 *Do visitante ao pesquisador. Do pesquisador ao colaborador. Do colaborador ao inovador.*
 
@@ -12,7 +12,7 @@
 
 <a id="primeiro-acesso"></a>
 
-## 1. Primeiro acesso — 5 minutos
+## 1. Primeiro acesso (5 minutos)
 
 1. Aceite o convite enviado pelo mantenedor e entre no GitHub com a conta convidada. Se não conseguir acessar, confirme a conta e solicite ajuda ao mantenedor; não peça que o repositório seja tornado público.
 2. Abra a [página inicial do AAI HUB](../README.md). A aba **Code** mostra os arquivos e o README, que funciona como página inicial. No celular, a disposição pode variar.
@@ -27,6 +27,11 @@
 | Quero... | Onde começar |
 |---|---|
 | Encontrar livros, aulas, artigos e cursos | [Biblioteca temática](../04-biblioteca/README.md) |
+| Começar por materiais em português | [🇧🇷 Comece em português](../04-biblioteca/README.md#comece-em-portugues) |
+| Assistir a videoaulas e playlists | [🎬 Videoaulas](../04-biblioteca/videoaulas.md) |
+| Ouvir podcasts | [🎙️ Podcasts](../04-biblioteca/podcasts.md) |
+| Fazer um curso aberto | [🎓 Cursos](../04-biblioteca/cursos.md) |
+| Ler livros, artigos ou relatórios | [📖 Livros](../04-biblioteca/livros.md) · [📄 Artigos e relatórios](../04-biblioteca/artigos-e-relatorios.md) |
 | Buscar todas as referências e conferir suas condições de acesso | [Catálogo](../catalogo/README.md) |
 | Acompanhar uma disciplina do MBA | [Disciplinas do MBA](../disciplinas-mba/README.md) |
 | Revisar conhecimentos básicos | [Trilha preparatória](trilha-preparatoria.md) |
@@ -41,6 +46,21 @@
 | Sugerir ou corrigir um material | [Como contribuir sem Git](colaborar-sem-git.md) |
 
 Algumas áreas estão em construção. Se uma página ainda tiver pouco conteúdo, isso não significa que você perdeu algum material.
+
+<a id="primeira-visita"></a>
+
+### Primeira visita: por onde começar
+
+Quatro sugestões em português, todas validadas no catálogo. Escolha uma e dedique 20 minutos; não é preciso instalar nada para assistir ou ler.
+
+| Para | Sugestão |
+|---|---|
+| 🐍 Python básico | [Curso de Python 3 - Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6) (Curso em Vídeo, `r105`) ou o [tutorial oficial do Python](https://docs.python.org/pt-br/3/tutorial/) (`r095`) |
+| 📊 R | [R para Ciência de Dados, 2ª edição](https://pt.r4ds.hadley.nz/) (`r103`) ou o curso [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) (UFPR, `r153`) |
+| 📈 Estatística | [Estatística - Aula 01 - Introdução à estatística](https://www.youtube.com/watch?v=FDN6lXBj5Oo) (UNIVESP, `r113`) e o livro aberto [Estatística Básica com suporte computacional em R](https://cemeai.icmc.usp.br/livro-estatistica-basica/) (CeMEAI/ICMC-USP, `r127`) |
+| 🎧 Leitura ou podcast | O livro aberto [Ciência de Dados em R](https://curso-r.github.io/livro-material/) (Curso-R, `r125`) ou o [podcast Data Hackers](https://www.datahackers.news/podcasts) (`r114`) |
+
+Quer mais? Veja a lista completa em [🇧🇷 Comece em português](../04-biblioteca/README.md#comece-em-portugues).
 
 <a id="encontrar"></a>
 

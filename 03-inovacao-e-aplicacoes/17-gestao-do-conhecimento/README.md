@@ -21,11 +21,11 @@ _5 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; p
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
-| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | relatorio | Não verificado | nao-verificado | 🔎 revisar |
 | [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
-| [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> | — | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
-| [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
-| [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
+| [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> |  | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
+| [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> |  | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
+| [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> |  | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 
 [🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->

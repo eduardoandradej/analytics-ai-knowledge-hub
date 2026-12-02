@@ -221,7 +221,7 @@
     "id": "r010",
     "titulo": "Curso de Introdução à análise de dados no R (POLEN)",
     "url": "https://sites.usp.br/pen/curso-polen/",
-    "autor": "POLEN – Política Externa em Números",
+    "autor": "POLEN (Política Externa em Números)",
     "instituicao": "USP",
     "idioma": "pt",
     "tipo": "curso",
@@ -1607,7 +1607,7 @@
   },
   {
     "id": "r079",
-    "titulo": "Open Source Society University — Computer Science",
+    "titulo": "Open Source Society University: Computer Science",
     "url": "https://github.com/ossu/computer-science",
     "instituicao": "OSSU (projeto comunitário)",
     "idioma": "en",
@@ -1730,10 +1730,11 @@
   },
   {
     "id": "r085",
-    "titulo": "Introdução à IA Generativa",
+    "titulo": "The Science and Implications of Generative AI - Class 1",
     "titulo_pt": "Introdução à IA Generativa",
     "url": "https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1",
     "url_original": "https://lnkd.in/e9rWNjBE",
+    "instituicao": "Harvard Kennedy School",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
@@ -1742,19 +1743,21 @@
     "temas": [
       "ia-generativa"
     ],
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
-    "data_verificacao": null,
-    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada em 2026-12-02: título original confirmado e licença CC BY 4.0 declarada no rodapé.",
     "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r086",
-    "titulo": "Engenharia de Prompts",
+    "titulo": "The Science and Implications of Generative AI - Class 4",
     "titulo_pt": "Engenharia de Prompts",
     "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-4",
     "url_original": "https://lnkd.in/e5nekvS2",
+    "instituicao": "Harvard Kennedy School",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
@@ -1763,19 +1766,21 @@
     "temas": [
       "ia-generativa"
     ],
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
-    "data_verificacao": null,
-    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada em 2026-12-02: título original confirmado e licença CC BY 4.0 declarada no rodapé.",
     "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r087",
-    "titulo": "System Prompts e RAG",
+    "titulo": "The Science and Implications of Generative AI - Class 5",
     "titulo_pt": "System Prompts e RAG",
     "url": "https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5",
     "url_original": "https://lnkd.in/exsX5tP7",
+    "instituicao": "Harvard Kennedy School",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
@@ -1784,11 +1789,12 @@
     "temas": [
       "ia-generativa"
     ],
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
-    "data_verificacao": null,
-    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada em 2026-12-02: título original confirmado e licença CC BY 4.0 declarada no rodapé.",
     "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
@@ -1797,7 +1803,7 @@
     "titulo_pt": "IA Generativa no Ensino",
     "url": "https://www.youtube.com/playlist?list=PL_kRkvxqHjkqjnhAdSdejAkyQf1TnPkNM",
     "url_original": "https://lnkd.in/erdwPRvu",
-    "autor": "Harvard – Office of the VPAL",
+    "autor": "Harvard Office of the VPAL",
     "instituicao": "Harvard University",
     "idioma": "en",
     "tipo": "playlist",
@@ -1834,15 +1840,16 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": null,
-    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "verificacao": "Revisão 2026-12-02: página acessada, mas o conteúdo é carregado por JavaScript; título e acesso não confirmados.",
     "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r090",
-    "titulo": "Fundamentos de IA Generativa",
+    "titulo": "The Basics of Generative AI",
     "titulo_pt": "Fundamentos de IA Generativa",
     "url": "https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai",
     "url_original": "https://lnkd.in/eSCJ62Bi",
+    "instituicao": "Harvard Kennedy School",
     "idioma": "en",
     "tipo": "aula",
     "disciplinas": [
@@ -1851,17 +1858,18 @@
     "temas": [
       "ia-generativa"
     ],
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
-    "data_verificacao": null,
-    "verificacao": "Encurtador resolvido para a URL atual em 2026-12-02; página de destino ainda não acessada (host fora da rede liberada); título original a confirmar.",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página acessada em 2026-12-02: título confirmado; reúne recursos da HKS sobre IA generativa; licença não declarada.",
     "procedencia": "links encurtados fornecidos pelo proprietário (docs/validacao-fontes.md)"
   },
   {
     "id": "r091",
     "titulo": "Artificial Intelligence - CS50x 2026",
-    "titulo_pt": "CS50x — aula de IA",
+    "titulo_pt": "CS50x: aula de IA",
     "url": "https://cs50.harvard.edu/x/weeks/ai/",
     "url_original": "https://lnkd.in/eYg6vdCr",
     "autor": "David J. Malan",
@@ -1888,7 +1896,7 @@
   {
     "id": "r092",
     "titulo": "Week 10 - CS50 (Harvard Extension School, Spring 2025)",
-    "titulo_pt": "CS50 Extension — semana 10: IA",
+    "titulo_pt": "CS50 Extension: semana 10, IA",
     "url": "https://cs50.harvard.edu/extension/2025/spring/weeks/10/",
     "url_original": "https://lnkd.in/eJH4DWQR",
     "instituicao": "Harvard Extension School",
@@ -2308,7 +2316,7 @@
   },
   {
     "id": "r105",
-    "titulo": "Curso de Python 3: Mundo 1: Fundamentos",
+    "titulo": "Curso de Python 3 - Mundo 1: Fundamentos",
     "url": "https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6",
     "autor": "Gustavo Guanabara",
     "instituicao": "Curso em Vídeo",
@@ -2320,18 +2328,22 @@
     "temas": [
       "fundamentos-computacao"
     ],
+    "nivel": "iniciante",
     "descricao": "Sequência introdutória de Python.",
     "justificativa": "Sequência introdutória de Python.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 1,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r106",
-    "titulo": "Curso de Python 3: Mundo 3: Estruturas Compostas",
+    "titulo": "Curso de Python 3 - Mundo 3: Estruturas Compostas",
     "url": "https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH",
     "autor": "Gustavo Guanabara",
     "instituicao": "Curso em Vídeo",
@@ -2343,13 +2355,17 @@
     "temas": [
       "fundamentos-computacao"
     ],
+    "nivel": "iniciante",
     "descricao": "Listas, tuplas e dicionários.",
     "justificativa": "Listas, tuplas e dicionários.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "complementar",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2372,7 +2388,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2395,7 +2411,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2418,7 +2434,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: site acessado (© Grant Sanderson), mas a coleção do tópico é carregada por JavaScript e não pôde ser confirmada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2442,7 +2458,11 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); conferir manualmente. A playlist oficial do curso já está validada.",
+    "relacionados": [
+      "r119",
+      "r148"
+    ],
     "procedencia": "AAI-0002"
   },
   {
@@ -2463,17 +2483,19 @@
     ],
     "descricao": "Índice oficial de playlists e vídeos de estatística e ML.",
     "justificativa": "Índice oficial de playlists e vídeos de estatística e ML.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; índice oficial de vídeos; © StatQuest (sem licença aberta declarada).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r112",
-    "titulo": "Estatística e Probabilidade: Aula 01: Aleatoriedade",
+    "titulo": "Estatística e Probabilidade - Aula 01 - Aleatoriedade",
     "url": "https://www.youtube.com/watch?v=VRiFnz7Di20",
+    "autor": "UNIVESP",
     "instituicao": "UNIVESP",
     "idioma": "pt",
     "tipo": "video",
@@ -2483,19 +2505,23 @@
     "temas": [
       "estatistica"
     ],
+    "nivel": "iniciante",
     "descricao": "Aula inicial de probabilidade.",
     "justificativa": "Aula inicial de probabilidade.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r113",
-    "titulo": "Estatística: Aula 01: Introdução à estatística",
+    "titulo": "Estatística - Aula 01 - Introdução à estatística",
     "url": "https://www.youtube.com/watch?v=FDN6lXBj5Oo",
+    "autor": "UNIVESP",
     "instituicao": "UNIVESP",
     "idioma": "pt",
     "tipo": "video",
@@ -2505,13 +2531,17 @@
     "temas": [
       "estatistica"
     ],
+    "nivel": "iniciante",
     "descricao": "Aula introdutória em português.",
     "justificativa": "Aula introdutória em português.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2533,11 +2563,14 @@
     ],
     "descricao": "Mercado de dados e IA no Brasil.",
     "justificativa": "Mercado de dados e IA no Brasil.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "complementar",
+    "prioridade": 3,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; episódios abertos (também no Spotify). Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2559,11 +2592,12 @@
     ],
     "descricao": "Tecnologia, infraestrutura e IA.",
     "justificativa": "Tecnologia, infraestrutura e IA.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Todos os direitos reservados",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; episódios abertos; Copyright Hipsters Ponto Tech.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2584,11 +2618,12 @@
     ],
     "descricao": "Entrevistas sobre aplicações de IA.",
     "justificativa": "Entrevistas sobre aplicações de IA.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Todos os direitos reservados",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; episódios semanais abertos; \"All rights reserved\".",
     "procedencia": "AAI-0002"
   },
   {
@@ -2614,15 +2649,15 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página acessada (título confirmado), conteúdo carregado por JavaScript; condições de acesso não confirmadas.",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r118",
-    "titulo": "Linear Algebra (18.06SC)",
+    "titulo": "Linear Algebra (18.06SC, Fall 2011)",
     "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
     "autor": "Gilbert Strang",
-    "instituicao": "MIT",
+    "instituicao": "MIT OpenCourseWare",
     "idioma": "en",
     "tipo": "curso",
     "disciplinas": [
@@ -2634,11 +2669,12 @@
     ],
     "descricao": "Álgebra linear com aulas e exercícios.",
     "justificativa": "Álgebra linear com aulas e exercícios.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página do curso acessada; licença CC BY-NC-SA 4.0 do MIT OCW.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2662,7 +2698,11 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); conferir manualmente. A playlist oficial do curso já está validada.",
+    "relacionados": [
+      "r110",
+      "r148"
+    ],
     "procedencia": "AAI-0002"
   },
   {
@@ -2681,11 +2721,12 @@
     ],
     "descricao": "Programação, inferência e análise de dados.",
     "justificativa": "Programação, inferência e análise de dados.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Materiais MIT/BSD/CC; livro-texto CC BY-NC-ND 4.0",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; materiais com licenças abertas e livro-texto CC BY-NC-ND 4.0, conforme declarado.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2710,7 +2751,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página acessada; acesso público às videoaulas e licença não confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2734,7 +2775,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página acessada; acesso público às videoaulas e licença não confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2754,10 +2795,11 @@
     "descricao": "Materiais públicos; gravações atuais restritas.",
     "justificativa": "Materiais públicos; gravações atuais restritas.",
     "acesso": "parcial",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada (uso dos slides e tarefas autorizado pela equipe)",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada: slides e tarefas públicos; vídeos das aulas só para alunos matriculados (Canvas).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2777,17 +2819,18 @@
     "descricao": "Grafos; slides e tarefas públicos, gravações atuais restritas.",
     "justificativa": "Grafos; slides e tarefas públicos, gravações atuais restritas.",
     "acesso": "parcial",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada (uso dos slides e tarefas autorizado pela equipe)",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada: slides e tarefas públicos; vídeos das aulas só para alunos matriculados (Canvas).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r125",
     "titulo": "Ciência de Dados em R",
     "url": "https://curso-r.github.io/livro-material/",
-    "autor": "Equipe Curso-R",
+    "autor": "Athos Damiani, Beatriz Milz, Caio Lente, Daniel Falbel, Fernando Correa, Julio Trecenti e outros",
     "instituicao": "Curso-R",
     "idioma": "pt",
     "tipo": "livro",
@@ -2800,11 +2843,14 @@
     ],
     "descricao": "Livro dos autores brasileiros, declarado gratuito e aberto; revisão em andamento.",
     "justificativa": "Livro dos autores brasileiros, declarado gratuito e aberto; revisão em andamento.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página acessada; \"Todo o conteúdo deste livro é gratuito e aberto\" (licença formal não informada). Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2827,7 +2873,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: sem resposta do servidor (falha possivelmente temporária); repetir.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2846,12 +2892,15 @@
     ],
     "descricao": "Livro gratuito em português e espanhol, com exercícios, exemplos em R e fundamentos de inferência.",
     "justificativa": "Fonte brasileira recente, com teoria e prática computacional; acesso gratuito declarado na página institucional.",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
-    "edicao": "1ª edição, 2026",
-    "status": "revisar",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "edicao": "1ª edição",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página institucional aberta em 02/12/2026: autores, primeira edição, download gratuito e materiais complementares identificados. Licença do arquivo ainda não conferida.",
+    "verificacao": "Página acessada; e-book gratuito para download (1ª edição, português e espanhol); licença não declarada. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -2873,7 +2922,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2896,7 +2945,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2921,7 +2970,7 @@
     "edicao": "2022",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); livro comercial: sugestão de aquisição, sem cópia.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2948,7 +2997,7 @@
     "edicao": "2ª edição",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); livro comercial: sugestão de aquisição, sem cópia.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2973,7 +3022,7 @@
     "edicao": "2022",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); livro comercial: sugestão de aquisição, sem cópia.",
     "procedencia": "AAI-0002"
   },
   {
@@ -2998,11 +3047,12 @@
     "descricao": "Trabalho seminal sobre Transformers. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Trabalho seminal sobre Transformers. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "arXiv non-exclusive distribution license 1.0",
     "edicao": "2017",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint (versão arXiv); publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3026,11 +3076,12 @@
     "descricao": "Trabalho fundamental sobre RAG. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Trabalho fundamental sobre RAG. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "arXiv non-exclusive distribution license 1.0",
     "edicao": "2020",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; comentário dos autores: \"Accepted at NeurIPS 2020\".",
     "procedencia": "AAI-0002"
   },
   {
@@ -3054,11 +3105,12 @@
     "descricao": "Revisão de métricas e benchmarks de agentes. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Revisão de métricas e benchmarks de agentes. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
     "edicao": "2025",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; comentário dos autores: \"ACL Findings\".",
     "procedencia": "AAI-0002"
   },
   {
@@ -3082,11 +3134,12 @@
     "descricao": "Taxonomia de avaliação e confiabilidade de agentes. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Taxonomia de avaliação e confiabilidade de agentes. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
     "edicao": "2025",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3111,11 +3164,12 @@
     "descricao": "Avaliação dos componentes de recuperação e geração. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Avaliação dos componentes de recuperação e geração. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
     "edicao": "2025",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3139,11 +3193,12 @@
     "descricao": "Revisão sistemática de técnicas e métricas de RAG. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Revisão sistemática de técnicas e métricas de RAG. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY 4.0",
     "edicao": "2025",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3168,11 +3223,12 @@
     "descricao": "Benchmark para agentes de ciência de dados. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Benchmark para agentes de ciência de dados. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "arXiv non-exclusive distribution license 1.0",
     "edicao": "2026",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3195,11 +3251,12 @@
     "descricao": "Modelos fundacionais para dados tabulares; conferir resultados e limitações. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Modelos fundacionais para dados tabulares; conferir resultados e limitações. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "arXiv non-exclusive distribution license 1.0",
     "edicao": "2025",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3222,11 +3279,12 @@
     "descricao": "Estabilidade e amostragem em modelos tabulares. Versão arXiv; não presumir revisão por pares.",
     "justificativa": "Estabilidade e amostragem em modelos tabulares. Versão arXiv; não presumir revisão por pares.",
     "acesso": "integral-sem-cadastro",
-    "licenca": "nao-verificado",
+    "cadastro": "nao-exigido",
+    "licenca": "CC0 1.0",
     "edicao": "2026",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página arXiv acessada: título, autores e licença conferidos; preprint; publicação editorial não verificada.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3235,7 +3293,7 @@
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
     "instituicao": "Stanford HAI",
     "idioma": "en",
-    "tipo": "pesquisa",
+    "tipo": "relatorio",
     "disciplinas": [
       16,
       17,
@@ -3251,7 +3309,7 @@
     "edicao": "2026",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Revisão 2026-12-02: página acessada; licença e acesso ao PDF não confirmados na página. Tipo ajustado para relatório.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3261,7 +3319,7 @@
     "autor": "Daniel Cerqueira; Samira Bueno (coord.)",
     "instituicao": "Ipea; FBSP",
     "idioma": "pt",
-    "tipo": "pesquisa",
+    "tipo": "relatorio",
     "disciplinas": [
       2,
       7,
@@ -3273,21 +3331,24 @@
     ],
     "descricao": "Relatório nacional para análise crítica de indicadores públicos.",
     "justificativa": "Relatório nacional para análise crítica de indicadores públicos.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "Reprodução permitida com citação da fonte; uso comercial proibido",
     "edicao": "2026",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Repositório do Ipea acessado: \"Acesso Aberto\"; reprodução permitida com citação da fonte, vedado uso comercial. Tipo ajustado para relatório. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r144",
     "titulo": "Mapa da Segurança Pública 2026",
     "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/",
-    "instituicao": "MJSP/Senasp",
+    "instituicao": "Ministério da Justiça e Segurança Pública",
     "idioma": "pt",
-    "tipo": "pesquisa",
+    "tipo": "relatorio",
     "disciplinas": [
       2,
       7,
@@ -3299,19 +3360,21 @@
     ],
     "descricao": "Fonte oficial de indicadores nacionais; ler metodologia e limitações.",
     "justificativa": "Fonte oficial de indicadores nacionais; ler metodologia e limitações.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-ND 3.0 (portal gov.br)",
     "edicao": "2026",
-    "status": "revisar",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "verificacao": "Página oficial acessada; licença do portal gov.br CC BY-ND 3.0. Tipo ajustado para relatório. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r145",
-    "titulo": "Statistics Fundamentals (playlist oficial)",
+    "titulo": "Statistics Fundamentals",
     "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9",
-    "autor": "Josh Starmer",
+    "autor": "Josh Starmer (StatQuest)",
     "instituicao": "StatQuest",
     "idioma": "en",
     "tipo": "playlist",
@@ -3324,18 +3387,19 @@
     ],
     "descricao": "Playlist direta indicada no site oficial do responsável.",
     "justificativa": "Playlist direta indicada no site oficial do responsável.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login.",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r146",
-    "titulo": "Machine Learning (playlist oficial)",
+    "titulo": "Machine Learning",
     "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF",
-    "autor": "Josh Starmer",
+    "autor": "Josh Starmer (StatQuest)",
     "instituicao": "StatQuest",
     "idioma": "en",
     "tipo": "playlist",
@@ -3348,18 +3412,19 @@
     ],
     "descricao": "Playlist direta indicada no site oficial do responsável.",
     "justificativa": "Playlist direta indicada no site oficial do responsável.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login.",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r147",
-    "titulo": "Statistics and Machine Learning in R (playlist oficial)",
+    "titulo": "Statistics and Machine Learning in R",
     "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx",
-    "autor": "Josh Starmer",
+    "autor": "Josh Starmer (StatQuest)",
     "instituicao": "StatQuest",
     "idioma": "en",
     "tipo": "playlist",
@@ -3373,16 +3438,17 @@
     ],
     "descricao": "Playlist direta indicada no site oficial do responsável.",
     "justificativa": "Playlist direta indicada no site oficial do responsável.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login.",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r148",
-    "titulo": "Statistics 110: Probability (playlist oficial)",
+    "titulo": "Statistics 110: Probability",
     "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
     "autor": "Joseph Blitzstein",
     "instituicao": "Harvard University",
@@ -3397,11 +3463,16 @@
     ],
     "descricao": "Playlist direta indicada no site oficial do responsável.",
     "justificativa": "Playlist direta indicada no site oficial do responsável.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "verificacao": "Título e canal conferidos via oEmbed do YouTube; vídeos públicos, sem login. Mesmo curso de r119 e r120.",
+    "relacionados": [
+      "r110",
+      "r119"
+    ],
     "procedencia": "AAI-0002"
   },
   {
@@ -3427,12 +3498,17 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: endereço redireciona para sites2.icmc.usp.br, fora da rede liberada; conferir e atualizar a URL canônica.",
+    "relacionados": [
+      "r150",
+      "r151"
+    ],
     "procedencia": "AAI-0002"
   },
   {
     "id": "r150",
-    "titulo": "Francisco Rodrigues: canal de aulas",
+    "titulo": "Prof. Francisco Rodrigues",
+    "titulo_pt": "Francisco Rodrigues: canal de aulas",
     "url": "https://www.youtube.com/@FranciscoRodrigues/playlists",
     "autor": "Francisco Rodrigues",
     "instituicao": "ICMC-USP",
@@ -3451,11 +3527,17 @@
     ],
     "descricao": "Coleções de aulas de probabilidade, estatística, aprendizado de máquina e redes.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "nao-informada",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Canal acessado (título \"Prof. Francisco Rodrigues\"); playlists públicas. Classificação inicial atribuída na verificação (o pacote não a informava).",
+    "relacionados": [
+      "r149",
+      "r151"
+    ],
     "procedencia": "AAI-0002"
   },
   {
@@ -3480,7 +3562,11 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: endereço redireciona para sites2.icmc.usp.br, fora da rede liberada; conferir e atualizar a URL canônica.",
+    "relacionados": [
+      "r149",
+      "r150"
+    ],
     "procedencia": "AAI-0002"
   },
   {
@@ -3488,7 +3574,7 @@
     "titulo": "CE083: Estatística Computacional I",
     "url": "https://cursos.leg.ufpr.br/ce083/index.html",
     "autor": "Fernando de Pol Mayer",
-    "instituicao": "UFPR",
+    "instituicao": "UFPR (LEG)",
     "idioma": "pt",
     "tipo": "curso",
     "disciplinas": [
@@ -3501,18 +3587,20 @@
     ],
     "descricao": "Curso com R e ciência reproduzível.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "complementar",
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Página acessada; licença CC BY-NC-SA 4.0 declarada. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
     "id": "r153",
     "titulo": "Introdução ao R",
     "url": "https://nedur.ufpr.br/cursos/introducao-r/",
-    "instituicao": "UFPR",
+    "instituicao": "UFPR (NEDUR)",
     "idioma": "pt",
     "tipo": "curso",
     "disciplinas": [
@@ -3523,13 +3611,17 @@
       "fundamentos-computacao",
       "ciencia-de-dados"
     ],
+    "nivel": "iniciante",
     "descricao": "Material do núcleo de estudos urbanos e regionais.",
     "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
-    "acesso": "nao-verificado",
-    "licenca": "nao-verificado",
-    "status": "revisar",
+    "classificacao": "altamente-recomendado",
+    "prioridade": 2,
+    "acesso": "integral-sem-cadastro",
+    "cadastro": "nao-exigido",
+    "licenca": "CC BY-NC-SA 4.0",
+    "status": "validado",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Página acessada; \"material do curso é livre\", CC BY-NC-SA 4.0. Classificação inicial atribuída na verificação (o pacote não a informava).",
     "procedencia": "AAI-0002"
   },
   {
@@ -3551,7 +3643,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: sem resposta do servidor (falha possivelmente temporária); repetir.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3576,7 +3668,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página acessada: é uma grade de horários com links para o e-Disciplinas; avaliar pertinência para a biblioteca.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3598,7 +3690,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: índice acessado; muitas disciplinas exigem login; avaliar itens específicos.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3621,7 +3713,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3644,7 +3736,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3668,7 +3760,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3693,7 +3785,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3719,7 +3811,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3742,7 +3834,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: página carregada por JavaScript; título, oferta vigente e cadastro não puderam ser confirmados.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3767,7 +3859,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: HTTP 403 (bloqueio de acesso automatizado); conferir manualmente.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3792,7 +3884,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: DOI redireciona para revista.ibraspp.com.br, ainda fora da rede liberada; conferir.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3818,7 +3910,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3843,7 +3935,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
     "procedencia": "AAI-0002"
   },
   {
@@ -3865,7 +3957,7 @@
     "licenca": "nao-verificado",
     "status": "revisar",
     "data_verificacao": "2026-12-02",
-    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "verificacao": "Revisão 2026-12-02: notícia institucional acessada; falta conferir ficha bibliográfica e página oficial da editora antes de validar.",
     "procedencia": "AAI-0002"
   }
 ]

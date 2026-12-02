@@ -20,7 +20,13 @@
 
 - [x] Guia de navegação para iniciantes, colaboração sem Git, navegação padronizada e links de retorno.
 
+## Concluído na 0.5.0 (AAI-0002)
+
+- [x] Navegação por formato, "Comece em português", primeira visita e 63 referências integradas (32 validadas).
+
 ## Próximos
+
+- [ ] Concluir as 31 referências do AAI-0002 em revisão (ver motivos em `docs/validacao-fontes.md`, rodada 2), liberando os hosts de redirecionamento (sites2.icmc.usp.br, revista.ibraspp.com.br) e conferindo manualmente as páginas com bloqueio automatizado.
 
 - [ ] Testar a navegação com colegas em celulares reais e no aplicativo do GitHub; registrar ajustes.
 - [ ] Avaliar habilitar Discussions para dúvidas da comunidade (decisão do mantenedor).

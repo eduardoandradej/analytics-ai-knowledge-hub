@@ -258,7 +258,7 @@ def relatorio_md(meta: dict, sha: str, lidos: list[str], rel: dict, aplicado: bo
     L = [f"# Importação: {meta['id']}", "",
          f"- Data do pacote: {meta.get('data', 'não informada')}",
          f"- Origem: {meta.get('origem', 'não informada')}",
-         f"- Descrição: {meta.get('descricao', '—')}",
+         f"- Descrição: {meta.get('descricao', 'não informada')}",
          f"- SHA-256: `{sha}`",
          f"- Arquivos lidos: {', '.join(lidos)}",
          f"- Resultado: {'aplicado ao catálogo' if aplicado else 'simulação (nada gravado)'}", ""]

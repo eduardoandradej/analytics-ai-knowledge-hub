@@ -134,7 +134,7 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_34 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_34 referências no catálogo · ✅ 30 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
@@ -143,35 +143,35 @@ _34 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente;
 | ⭐ [R for Data Science (2e)](https://r4ds.hadley.nz/) <sub>`r034`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
 | ⭐ [O tutorial do Python](https://docs.python.org/pt-br/3/tutorial/) <sub>`r095`</sub> | Python Software Foundation | 🇧🇷 pt | documentacao | Livre, sem cadastro | PSF License v2 (exemplos de código: BSD Zero Clause) | ✅ validado |
 | ⭐ [R para Ciência de Dados (2ª edição)](https://pt.r4ds.hadley.nz/) <sub>`r103`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil) | 🇧🇷 pt | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
+| [Curso de Python 3 - Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6) <sub>`r105`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
 | ⭐ [Python for Data Analysis, 3E](https://wesmckinney.com/book/) <sub>`r035`</sub> | Wes McKinney | 🇬🇧 en | livro | Livre, sem cadastro | Texto com direitos reservados (Open Access HTML); código MIT | ✅ validado |
 | [Curso de Python para Ciência de Dados (2024)](https://github.com/icmc-data/Curso-de-Python-2024) <sub>`r009`</sub> | Grupo DATA · ICMC-USP | 🇧🇷 pt | curso | Livre, sem cadastro | nao-informada | ✅ validado |
-| [Curso de Introdução à análise de dados no R (POLEN)](https://sites.usp.br/pen/curso-polen/) <sub>`r010`</sub> | POLEN – Política Externa em Números · USP | 🇧🇷 pt | curso | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Curso de Introdução à análise de dados no R (POLEN)](https://sites.usp.br/pen/curso-polen/) <sub>`r010`</sub> | POLEN (Política Externa em Números) · USP | 🇧🇷 pt | curso | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Think Python (3rd edition)](https://greenteapress.com/wp/think-python-3rd-edition/) <sub>`r044`</sub> | Allen B. Downey · Green Tea Press | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html) <sub>`r096`</sub> | W. N. Venables; D. M. Smith; R Core Team · The R Project (CRAN) | 🇬🇧 en | documentacao | Livre, sem cadastro | Cópias literais permitidas conforme aviso de copyright do manual | ✅ validado |
 | [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) <sub>`r097`</sub> | Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-ND 4.0 | ✅ validado |
 | [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) <sub>`r104`</sub> | Anish Athalye; Jon Gjengset; Jose Javier Gonzalez Ortiz · MIT CSAIL | 🇬🇧 en | curso | Livre, sem cadastro | CC BY-NC-SA | ✅ validado |
+| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Athos Damiani, Beatriz Milz, Caio Lente, Daniel Falbel, Fernando Correa, Julio Trecenti e outros · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR (NEDUR) | 🇧🇷 pt | curso | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [Curso de Python 3 - Mundo 3: Estruturas Compostas](https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH) <sub>`r106`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) <sub>`r099`</sub> | Jake VanderPlas | 🇬🇧 en | livro | Livre, sem cadastro | Texto CC BY-NC-ND 3.0 US; código MIT | ✅ validado |
 | [Introduction to CS and Programming using Python (6.100L, Fall 2022)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/) <sub>`r100`</sub> | Ana Bell · MIT OpenCourseWare | 🇬🇧 en | curso | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [CS50 (YouTube)](https://www.youtube.com/@cs50) <sub>`r054`</sub> | Harvard University | 🇬🇧 en | canal | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) <sub>`r101`</sub> | The Carpentries (Software Carpentry) | 🇬🇧 en | laboratorio | Livre, sem cadastro | CC BY 4.0 | ✅ validado |
 | [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/) <sub>`r102`</sub> | The Carpentries (Software Carpentry) | 🇬🇧 en | laboratorio | Livre, sem cadastro | CC BY 4.0 | ✅ validado |
-| [Kaggle Learn](https://www.kaggle.com/learn) <sub>`r027`</sub> | Kaggle (Google) | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [UNIVESP](https://www.youtube.com/@univesptv) <sub>`r012`</sub> | Universidade Virtual do Estado de São Paulo | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
-| [Curso em Vídeo](https://www.youtube.com/@CursoemVideo) <sub>`r048`</sub> | — | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
-| [Programação Dinâmica](https://www.youtube.com/@pgdinamica) <sub>`r049`</sub> | — | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
-| [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps) <sub>`r052`</sub> | — | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Curso em Vídeo](https://www.youtube.com/@CursoemVideo) <sub>`r048`</sub> |  | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Programação Dinâmica](https://www.youtube.com/@pgdinamica) <sub>`r049`</sub> |  | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps) <sub>`r052`</sub> |  | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Advanced R (2nd edition)](https://adv-r.hadley.nz/) <sub>`r098`</sub> | Hadley Wickham · Chapman & Hall/CRC (R Series) | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
-| [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
-| [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
-| [Curso de Python 3: Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6) <sub>`r105`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
-| [Curso de Python 3: Mundo 3: Estruturas Compostas](https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH) <sub>`r106`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
-| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
-| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Equipe Curso-R · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Open Source Society University: Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
+| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR (LEG) | 🇧🇷 pt | curso | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Livre, sem cadastro | Materiais MIT/BSD/CC; livro-texto CC BY-NC-ND 4.0 | ✅ validado |
+| [Statistics and Machine Learning in R](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer (StatQuest) · StatQuest | 🇬🇧 en | playlist | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Kaggle Learn](https://www.kaggle.com/learn) <sub>`r027`</sub> | Kaggle (Google) | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> |  | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Aprendendo com Python](https://www.escolavirtual.gov.br/curso/629/governoto) <sub>`r128`</sub> | Enap | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
-| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
-| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
-| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 
 [🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->

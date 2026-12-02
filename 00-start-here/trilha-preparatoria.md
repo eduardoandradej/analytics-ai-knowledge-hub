@@ -1,4 +1,4 @@
-# Trilha preparatória — fundamentos
+# Trilha preparatória: fundamentos
 
 [🏠 Início](../README.md) · [🧭 Guia de navegação](README.md) · [📚 Biblioteca](../04-biblioteca/README.md)
 

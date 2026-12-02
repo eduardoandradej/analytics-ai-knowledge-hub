@@ -23,7 +23,7 @@ _5 referências no catálogo · ✅ 2 validadas. Lista gerada automaticamente; p
 |---|---|---|---|---|---|---|
 | ⭐ [R for Data Science (2e)](https://r4ds.hadley.nz/) <sub>`r034`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
 | ⭐ [R para Ciência de Dados (2ª edição)](https://pt.r4ds.hadley.nz/) <sub>`r103`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil) | 🇧🇷 pt | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
-| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> |  | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
 | [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Visualização de Dados e Data Storytelling](https://www.escolavirtual.gov.br/curso/802) <sub>`r162`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 

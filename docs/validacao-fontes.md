@@ -58,3 +58,27 @@ Todos os dez resolveram para os destinos candidatos do catálogo, na ordem origi
 r095 Tutorial oficial do Python (pt-BR) · r096 An Introduction to R (CRAN) · r097 Hands-On Programming with R · r098 Advanced R 2e · r099 Python Data Science Handbook · r100 MIT 6.100L (Fall 2022) · r101 Software Carpentry: Programming with Python · r102 Software Carpentry: R for Reproducible Scientific Analysis · r103 R para Ciência de Dados 2ª ed. (tradução da comunidade brasileira) · r104 The Missing Semester (MIT CSAIL).
 
 Candidatas não incluídas nesta rodada: `livro.curso-r.com` (sem resposta, a repetir) e outras fontes cujos hosts ainda não estavam na rede liberada do ambiente (Python for Everybody, documentação do pandas/NumPy/Polars, tidyverse, Quarto, Happy Git with R). Ficam para a próxima rodada; ver [backlog](backlog.md).
+
+## Rodada 2: 2026-12-02 (pacote AAI-0002 e pendências da rodada 1)
+
+Método: as 63 fontes do pacote foram baixadas diretamente; títulos e canais do YouTube conferidos via oEmbed; licenças e condições de acesso lidas na própria página; artigos conferidos na página do arXiv (autores, data, licença e comentários dos autores). Nenhum código das fontes foi executado. O pacote foi importado como recebido (todos em revisão) e só depois as verificações foram aplicadas, registro a registro.
+
+**Resultado do pacote:** 32 validados e 31 em revisão.
+
+| Situação | Registros | Motivo |
+|---|---|---|
+| ✅ Validados | Playlists e vídeos (Curso em Vídeo, UNIVESP, StatQuest, Stat 110), canal Francisco Rodrigues, índice StatQuest, MIT 18.06SC, podcasts Data Hackers, Hipsters e Practical AI, Data 8, CS246 e CS224W (acesso parcial: vídeos só para matriculados), livros Ciência de Dados em R e Estatística Básica (CeMEAI), cursos CE083 e Introdução ao R (UFPR), 9 preprints do arXiv, Atlas da Violência 2026 e Mapa da Segurança Pública 2026 | Título, autoria, acesso e licença (ou ausência de licença declarada) conferidos na fonte |
+| 🔎 Bloqueio automatizado (HTTP 403) | Stat 110 (site), 3 livros O'Reilly, artigo na SciELO | Conferir manualmente; não é indisponibilidade |
+| 🔎 Conteúdo por JavaScript | 8 cursos da Escola Virtual, 3 coleções do 3Blue1Brown, Data Skeptic | Título, oferta, cadastro ou tópico não confirmados |
+| 🔎 Redirecionamento fora da rede liberada | 2 páginas do ICMC (para sites2.icmc.usp.br) e o DOI da RBDPP (para revista.ibraspp.com.br) | Conferir e atualizar a URL canônica |
+| 🔎 Sem resposta | Materiais de Estatística (UFPR) e Introdução ao Ambiente R (LEG/UFPR) | Falha possivelmente temporária; repetir |
+| 🔎 Ficha bibliográfica pendente | 3 livros apresentados por notícias (ICMC, Jornal da USP, UFMG) | Confirmar editora e ficha antes de validar |
+| 🔎 Pertinência a avaliar | Grade de disciplinas do ICMC, índice do e-Disciplinas, Data 100, CMU 15-445, AI Index 2026 | Acesso às aulas ou licença não confirmados; avaliar itens específicos |
+
+Ajustes feitos na verificação, sempre registrados em `verificacao`:
+- títulos originais restaurados (ex.: "Curso de Python 3 - Mundo 1: Fundamentos");
+- tipo `relatorio` criado e aplicado aos três relatórios institucionais, que o pacote trazia como `pesquisa`;
+- classificação inicial atribuída onde o pacote não a informava, para compor o "Comece em português";
+- relações registradas entre os três registros do Stat 110 e entre os três de Francisco Rodrigues.
+
+**Pendências da rodada 1 agora alcançáveis:** r085, r086 e r087 validados ("The Science and Implications of Generative AI", Harvard Kennedy School, CC BY 4.0); r090 validado ("The Basics of Generative AI"); r089 continua em revisão (conteúdo por JavaScript).

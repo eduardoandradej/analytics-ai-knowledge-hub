@@ -81,12 +81,16 @@ Cada conteúdo do repositório carrega o selo de sua natureza: 🏛️ oficial (
 ## 📚 Biblioteca temática: o núcleo
 
 Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **catálogo central único**: <!-- contagem:inicio -->
-167 referências · 28 validadas
+167 referências · 64 validadas
 <!-- contagem:fim -->, com autoria, acesso e licença verificados individualmente ([critérios](docs/validacao-fontes.md)).
 
 <!-- temas:inicio -->
 💻 [Programação e computação](04-biblioteca/README.md#fundamentos-computacao) <sub>21</sub> · 🛠️ [Ferramentas e reprodutibilidade](04-biblioteca/README.md#ferramentas) <sub>5</sub> · 📐 [Matemática para dados e IA](04-biblioteca/README.md#matematica) <sub>9</sub> · 📊 [Estatística e inferência](04-biblioteca/README.md#estatistica) <sub>25</sub> · 🔎 [Ciência de dados](04-biblioteca/README.md#ciencia-de-dados) <sub>20</sub> · 🗄️ [Bancos de dados](04-biblioteca/README.md#bancos-de-dados) <sub>5</sub> · 🤖 [Machine Learning](04-biblioteca/README.md#machine-learning) <sub>19</sub> · 🧠 [IA e redes neurais](04-biblioteca/README.md#deep-learning) <sub>13</sub> · 💬 [NLP e modelos de linguagem](04-biblioteca/README.md#nlp-llms) <sub>4</sub> · ✨ [IA generativa](04-biblioteca/README.md#ia-generativa) <sub>21</sub> · 🏗️ [Engenharia de dados e Big Data](04-biblioteca/README.md#engenharia-dados) <sub>6</sub> · 🚀 [MLOps e produção](04-biblioteca/README.md#mlops) <sub>5</sub> · 🗺️ [Análise espacial](04-biblioteca/README.md#geoanalytics) <sub>2</sub> · 🕸️ [Redes e grafos](04-biblioteca/README.md#redes) <sub>5</sub> · 📈 [Visualização de dados](04-biblioteca/README.md#visualizacao) <sub>3</sub> · ⚖️ [Governança, ética e riscos de IA](04-biblioteca/README.md#governanca-etica) <sub>5</sub> · 🏛️ [Dados públicos e segurança pública](04-biblioteca/README.md#dados-publicos) <sub>10</sub> · 🔬 [Pesquisa científica e metodologia](04-biblioteca/README.md#pesquisa-cientifica) <sub>8</sub> · 🎓 [Plataformas e canais de aprendizagem](04-biblioteca/README.md#plataformas) <sub>13</sub>
 <!-- temas:fim -->
+
+**Por formato:** <!-- formatos:inicio -->
+[🎬 Videoaulas e playlists](04-biblioteca/videoaulas.md) · [🎙️ Podcasts](04-biblioteca/podcasts.md) · [🎓 Cursos](04-biblioteca/cursos.md) · [📖 Livros](04-biblioteca/livros.md) · [📄 Artigos e relatórios](04-biblioteca/artigos-e-relatorios.md)
+<!-- formatos:fim --> · [🇧🇷 Comece em português](04-biblioteca/README.md#comece-em-portugues)
 
 [Abrir a biblioteca →](04-biblioteca/README.md) · [Catálogo completo (JSON/CSV) →](catalogo/README.md)
 
@@ -99,36 +103,36 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
-| 01 | [Programação (Python e R)](01-analise-de-dados/01-programacao-python-r/README.md) | 34 | 23 | [abrir](01-analise-de-dados/01-programacao-python-r/acompanhamento/README.md) |
-| 02 | [Data Science aplicada à segurança](01-analise-de-dados/02-data-science/README.md) | 58 | 7 | — |
-| 03 | [Bancos de dados relacionais](01-analise-de-dados/03-bancos-relacionais/README.md) | 4 | 0 | — |
-| 04 | [Bancos de dados não relacionais](01-analise-de-dados/04-bancos-nao-relacionais/README.md) | 3 | 0 | — |
-| 05 | [Machine Learning supervisionado](01-analise-de-dados/05-ml-supervisionado/README.md) | 33 | 1 | — |
-| 06 | [Machine Learning não supervisionado](01-analise-de-dados/06-ml-nao-supervisionado/README.md) | 14 | 0 | — |
-| 07 | [Inteligência espacial e GeoAnalytics](01-analise-de-dados/07-geoanalytics/README.md) | 6 | 0 | — |
-| 08 | [Análise de Redes Sociais (SNA)](01-analise-de-dados/08-analise-redes-sociais/README.md) | 5 | 0 | — |
+| 01 | [Programação (Python e R)](01-analise-de-dados/01-programacao-python-r/README.md) | 34 | 30 | [abrir](01-analise-de-dados/01-programacao-python-r/acompanhamento/README.md) |
+| 02 | [Data Science aplicada à segurança](01-analise-de-dados/02-data-science/README.md) | 58 | 23 |  |
+| 03 | [Bancos de dados relacionais](01-analise-de-dados/03-bancos-relacionais/README.md) | 4 | 0 |  |
+| 04 | [Bancos de dados não relacionais](01-analise-de-dados/04-bancos-nao-relacionais/README.md) | 3 | 0 |  |
+| 05 | [Machine Learning supervisionado](01-analise-de-dados/05-ml-supervisionado/README.md) | 33 | 11 |  |
+| 06 | [Machine Learning não supervisionado](01-analise-de-dados/06-ml-nao-supervisionado/README.md) | 14 | 4 |  |
+| 07 | [Inteligência espacial e GeoAnalytics](01-analise-de-dados/07-geoanalytics/README.md) | 6 | 2 |  |
+| 08 | [Análise de Redes Sociais (SNA)](01-analise-de-dados/08-analise-redes-sociais/README.md) | 5 | 2 |  |
 
 ### Módulo 2 · [Inteligência Artificial e Algoritmos](02-inteligencia-artificial/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
-| 09 | [Fundamentos de IA e redes neurais](02-inteligencia-artificial/09-fundamentos-ia-redes-neurais/README.md) | 28 | 3 | — |
-| 10 | [Processamento de Linguagem Natural](02-inteligencia-artificial/10-nlp/README.md) | 9 | 0 | — |
-| 11 | [IA generativa e reconstruções criminais](02-inteligencia-artificial/11-ia-generativa/README.md) | 24 | 4 | — |
-| 12 | [Engenharia de dados](02-inteligencia-artificial/12-engenharia-de-dados/README.md) | 12 | 0 | — |
-| 13 | [Big Data Analytics para segurança](02-inteligencia-artificial/13-big-data-analytics/README.md) | 7 | 0 | — |
-| 14 | [ML-Ops e soluções inteligentes](02-inteligencia-artificial/14-mlops/README.md) | 9 | 0 | — |
+| 09 | [Fundamentos de IA e redes neurais](02-inteligencia-artificial/09-fundamentos-ia-redes-neurais/README.md) | 28 | 8 |  |
+| 10 | [Processamento de Linguagem Natural](02-inteligencia-artificial/10-nlp/README.md) | 9 | 3 |  |
+| 11 | [IA generativa e reconstruções criminais](02-inteligencia-artificial/11-ia-generativa/README.md) | 24 | 16 |  |
+| 12 | [Engenharia de dados](02-inteligencia-artificial/12-engenharia-de-dados/README.md) | 12 | 2 |  |
+| 13 | [Big Data Analytics para segurança](02-inteligencia-artificial/13-big-data-analytics/README.md) | 7 | 1 |  |
+| 14 | [ML-Ops e soluções inteligentes](02-inteligencia-artificial/14-mlops/README.md) | 9 | 4 |  |
 
 ### Módulo 3 · [Inovação e Aplicações Analíticas](03-inovacao-e-aplicacoes/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
-| 15 | [Visualização de dados](03-inovacao-e-aplicacoes/15-visualizacao-de-dados/README.md) | 5 | 2 | — |
-| 16 | [Aplicações de IA em diferentes mercados](03-inovacao-e-aplicacoes/16-aplicacoes-de-ia/README.md) | 11 | 0 | — |
-| 17 | [Gestão do conhecimento e informação](03-inovacao-e-aplicacoes/17-gestao-do-conhecimento/README.md) | 5 | 0 | — |
-| 18 | [Análises para inteligência e operações](03-inovacao-e-aplicacoes/18-inteligencia-e-operacoes/README.md) | 12 | 0 | — |
-| 19 | [Projeto Aplicado I: modelagem](03-inovacao-e-aplicacoes/19-projeto-aplicado-i/README.md) | 7 | 0 | — |
-| 20 | [Projeto Aplicado II: impacto operacional](03-inovacao-e-aplicacoes/20-projeto-aplicado-ii/README.md) | 12 | 0 | — |
+| 15 | [Visualização de dados](03-inovacao-e-aplicacoes/15-visualizacao-de-dados/README.md) | 5 | 2 |  |
+| 16 | [Aplicações de IA em diferentes mercados](03-inovacao-e-aplicacoes/16-aplicacoes-de-ia/README.md) | 11 | 3 |  |
+| 17 | [Gestão do conhecimento e informação](03-inovacao-e-aplicacoes/17-gestao-do-conhecimento/README.md) | 5 | 0 |  |
+| 18 | [Análises para inteligência e operações](03-inovacao-e-aplicacoes/18-inteligencia-e-operacoes/README.md) | 12 | 2 |  |
+| 19 | [Projeto Aplicado I: modelagem](03-inovacao-e-aplicacoes/19-projeto-aplicado-i/README.md) | 7 | 1 |  |
+| 20 | [Projeto Aplicado II: impacto operacional](03-inovacao-e-aplicacoes/20-projeto-aplicado-ii/README.md) | 12 | 3 |  |
 <!-- disciplinas:fim -->
 
 **Em destaque: Disciplina 01, Programação (Python e R).** Trilha complementar com objetivos, mapa conceitual, comparativo Python × R, trilhas por nível com referências verificadas, glossário, área de acompanhamento e um laboratório reproduzível nas duas linguagens. [Abrir →](01-analise-de-dados/01-programacao-python-r/README.md)

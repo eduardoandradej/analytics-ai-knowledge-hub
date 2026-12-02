@@ -134,7 +134,7 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_25 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_34 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
@@ -163,6 +163,15 @@ _25 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente;
 | [Advanced R (2nd edition)](https://adv-r.hadley.nz/) <sub>`r098`</sub> | Hadley Wickham · Chapman & Hall/CRC (R Series) | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
+| [Curso de Python 3: Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6) <sub>`r105`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Curso de Python 3: Mundo 3: Estruturas Compostas](https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH) <sub>`r106`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Equipe Curso-R · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Aprendendo com Python](https://www.escolavirtual.gov.br/curso/629/governoto) <sub>`r128`</sub> | Enap | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 
 [🏠 Início](../../README.md) · [🧭 Comece aqui](../../00-start-here/README.md) · [📚 Biblioteca temática](../../04-biblioteca/README.md) · [🎓 Disciplinas do MBA](../../disciplinas-mba/README.md) · [💡 Sugerir material](../../00-start-here/colaborar-sem-git.md)
 <!-- catalogo:fim -->

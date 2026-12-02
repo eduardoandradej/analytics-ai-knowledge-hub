@@ -17,7 +17,7 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_26 referências no catálogo · ✅ 7 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_58 referências no catálogo · ✅ 7 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
@@ -29,6 +29,38 @@ _26 referências no catálogo · ✅ 7 validadas. Lista gerada automaticamente; 
 | [Kaggle Learn](https://www.kaggle.com/learn) <sub>`r027`</sub> | Kaggle (Google) | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [UNIVESP](https://www.youtube.com/@univesptv) <sub>`r012`</sub> | Universidade Virtual do Estado de São Paulo | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Programação Dinâmica](https://www.youtube.com/@pgdinamica) <sub>`r049`</sub> | — | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística e Probabilidade: Aula 01: Aleatoriedade](https://www.youtube.com/watch?v=VRiFnz7Di20) <sub>`r112`</sub> | UNIVESP | 🇧🇷 pt | video | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística: Aula 01: Introdução à estatística](https://www.youtube.com/watch?v=FDN6lXBj5Oo) <sub>`r113`</sub> | UNIVESP | 🇧🇷 pt | video | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Hackers](https://www.datahackers.news/podcasts) <sub>`r114`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability](https://stat110.hsites.harvard.edu/) <sub>`r119`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Equipe Curso-R · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística Básica com suporte computacional em R](https://cemeai.icmc.usp.br/livro-estatistica-basica/) <sub>`r127`</sub> | Francisco Louzada; Paulo Henrique Ferreira; Pedro Luiz Ramos · CeMEAI / ICMC-USP | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Soluções Preditivas Baseadas em Dados com o Uso do R e do Python](https://www4.escolavirtual.gov.br/curso/1049/governoms) <sub>`r129`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems](https://arxiv.org/abs/2601.13591) <sub>`r139`</sub> | Maojun Sun et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics Fundamentals (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability (playlist oficial)](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Materiais de Estatística](https://www.est.ufpr.br/materiais.html) <sub>`r154`</sub> | UFPR | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística: materiais didáticos](https://edisciplinas.usp.br/course/index.php?categoryid=6023&lang=pt_br) <sub>`r156`</sub> | USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução à Ciência de Dados: Tratamento de Dados](https://www.escolavirtual.gov.br/curso/1257) <sub>`r158`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Análise e Ciência de Dados](https://www.escolavirtual.gov.br/curso/1433/) <sub>`r159`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Eixo 2: Fundamentos de Ciência de Dados](https://www.escolavirtual.gov.br/curso/1434/) <sub>`r160`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: Teoria, Simulação e Dados](https://jornal.usp.br/ciencias/para-entender-estatistica-e-probabilidade-do-basico-a-construcao-das-inteligencias-artificiais/) <sub>`r166`</sub> | Francisco Rodrigues · Jornal da USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Decifrando dados: um guia prático de ciência de dados](https://www.ufmg.br/comunicacao/noticias/ensino/estudantes-do-dcc-lancam-livro-sobre-formacao-e-carreira-em-ciencia-de-dados/) <sub>`r167`</sub> | UFMG (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Ciência de Dados Cibele Russo (repositório comunitário)](https://github.com/alexander-stack1/ciencia-de-dados-cibele-russo) <sub>`r006`</sub> | — | 🇧🇷 pt | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | nao-verificado | ⏳ pendente |

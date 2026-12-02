@@ -17,10 +17,11 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_6 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_7 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges](https://arxiv.org/abs/2508.06401) <sub>`r138`</sub> | Andrew Brown; Muhammad Roman; Barry Devereux | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
 | [SciELO](https://www.scielo.br/) <sub>`r015`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [CAPES](https://www.periodicos.capes.gov.br/) <sub>`r016`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |

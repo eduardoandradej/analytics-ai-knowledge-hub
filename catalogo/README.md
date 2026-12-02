@@ -4,7 +4,7 @@
 
 > Arquivo gerado por `scripts/generate_catalog.py` a partir de `recursos.yaml`. Não edite à mão.
 
-**104 referências** · ✅ 28 validadas · 🔎 7 em revisão · ⏳ 69 pendentes · ⛔ 0 indisponíveis
+**167 referências** · ✅ 28 validadas · 🔎 70 em revisão · ⏳ 69 pendentes · ⛔ 0 indisponíveis
 
 Exportações: [JSON](recursos.json) · [CSV](recursos.csv) · [Schema](schema.json). Critérios: [validação de fontes](../docs/validacao-fontes.md). ⭐ = essencial para a disciplina.
 
@@ -16,26 +16,26 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 ## Sumário
 
-- [01. Programação (Python e R)](#d01) — 25 referências
-- [02. Data Science aplicada à segurança](#d02) — 26 referências
-- [03. Bancos de dados relacionais](#d03) — 2 referências
-- [04. Bancos de dados não relacionais](#d04) — 1 referências
-- [05. Machine Learning supervisionado](#d05) — 11 referências
-- [06. Machine Learning não supervisionado](#d06) — 6 referências
-- [07. Inteligência espacial e GeoAnalytics](#d07) — 4 referências
-- [08. Análise de Redes Sociais (SNA)](#d08) — 2 referências
-- [09. Fundamentos de IA e redes neurais](#d09) — 18 referências
-- [10. Processamento de Linguagem Natural](#d10) — 5 referências
-- [11. IA generativa e reconstruções criminais](#d11) — 14 referências
-- [12. Engenharia de dados](#d12) — 6 referências
-- [13. Big Data Analytics para segurança](#d13) — 4 referências
-- [14. ML-Ops e soluções inteligentes](#d14) — 4 referências
-- [15. Visualização de dados](#d15) — 2 referências
-- [16. Aplicações de IA em diferentes mercados](#d16) — 3 referências
-- [17. Gestão do conhecimento e informação](#d17) — 3 referências
-- [18. Análises para inteligência e operações](#d18) — 7 referências
-- [19. Projeto Aplicado I: modelagem](#d19) — 6 referências
-- [20. Projeto Aplicado II: impacto operacional](#d20) — 8 referências
+- [01. Programação (Python e R)](#d01) — 34 referências
+- [02. Data Science aplicada à segurança](#d02) — 58 referências
+- [03. Bancos de dados relacionais](#d03) — 4 referências
+- [04. Bancos de dados não relacionais](#d04) — 3 referências
+- [05. Machine Learning supervisionado](#d05) — 33 referências
+- [06. Machine Learning não supervisionado](#d06) — 14 referências
+- [07. Inteligência espacial e GeoAnalytics](#d07) — 6 referências
+- [08. Análise de Redes Sociais (SNA)](#d08) — 5 referências
+- [09. Fundamentos de IA e redes neurais](#d09) — 28 referências
+- [10. Processamento de Linguagem Natural](#d10) — 9 referências
+- [11. IA generativa e reconstruções criminais](#d11) — 24 referências
+- [12. Engenharia de dados](#d12) — 12 referências
+- [13. Big Data Analytics para segurança](#d13) — 7 referências
+- [14. ML-Ops e soluções inteligentes](#d14) — 9 referências
+- [15. Visualização de dados](#d15) — 5 referências
+- [16. Aplicações de IA em diferentes mercados](#d16) — 11 referências
+- [17. Gestão do conhecimento e informação](#d17) — 5 referências
+- [18. Análises para inteligência e operações](#d18) — 12 referências
+- [19. Projeto Aplicado I: modelagem](#d19) — 7 referências
+- [20. Projeto Aplicado II: impacto operacional](#d20) — 12 referências
 
 <a id="d01"></a>
 
@@ -70,6 +70,15 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | [Advanced R (2nd edition)](https://adv-r.hadley.nz/) <sub>`r098`</sub> | Hadley Wickham · Chapman & Hall/CRC (R Series) | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Open Source Society University — Computer Science](https://github.com/ossu/computer-science) <sub>`r079`</sub> | OSSU (projeto comunitário) | 🇬🇧 en | repositorio | Livre, sem cadastro | MIT | ✅ validado |
+| [Curso de Python 3: Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6) <sub>`r105`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Curso de Python 3: Mundo 3: Estruturas Compostas](https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH) <sub>`r106`</sub> | Gustavo Guanabara · Curso em Vídeo | 🇧🇷 pt | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Equipe Curso-R · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Aprendendo com Python](https://www.escolavirtual.gov.br/curso/629/governoto) <sub>`r128`</sub> | Enap | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 
 [↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
@@ -89,6 +98,38 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | [Kaggle Learn](https://www.kaggle.com/learn) <sub>`r027`</sub> | Kaggle (Google) | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [UNIVESP](https://www.youtube.com/@univesptv) <sub>`r012`</sub> | Universidade Virtual do Estado de São Paulo | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Programação Dinâmica](https://www.youtube.com/@pgdinamica) <sub>`r049`</sub> | — | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
+| [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística e Probabilidade: Aula 01: Aleatoriedade](https://www.youtube.com/watch?v=VRiFnz7Di20) <sub>`r112`</sub> | UNIVESP | 🇧🇷 pt | video | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística: Aula 01: Introdução à estatística](https://www.youtube.com/watch?v=FDN6lXBj5Oo) <sub>`r113`</sub> | UNIVESP | 🇧🇷 pt | video | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Hackers](https://www.datahackers.news/podcasts) <sub>`r114`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability](https://stat110.hsites.harvard.edu/) <sub>`r119`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 8: The Foundations of Data Science](https://data8.org/) <sub>`r120`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Ciência de Dados em R](https://curso-r.github.io/livro-material/) <sub>`r125`</sub> | Equipe Curso-R · Curso-R | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Uma Introdução ao Ambiente Estatístico R](https://www.leg.ufpr.br/~paulojus/Rembrapa/) <sub>`r126`</sub> | UFPR | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística Básica com suporte computacional em R](https://cemeai.icmc.usp.br/livro-estatistica-basica/) <sub>`r127`</sub> | Francisco Louzada; Paulo Henrique Ferreira; Pedro Luiz Ramos · CeMEAI / ICMC-USP | 🇧🇷 pt | livro | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Soluções Preditivas Baseadas em Dados com o Uso do R e do Python](https://www4.escolavirtual.gov.br/curso/1049/governoms) <sub>`r129`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems](https://arxiv.org/abs/2601.13591) <sub>`r139`</sub> | Maojun Sun et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics Fundamentals (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability (playlist oficial)](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [CE083: Estatística Computacional I](https://cursos.leg.ufpr.br/ce083/index.html) <sub>`r152`</sub> | Fernando de Pol Mayer · UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução ao R](https://nedur.ufpr.br/cursos/introducao-r/) <sub>`r153`</sub> | UFPR | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Materiais de Estatística](https://www.est.ufpr.br/materiais.html) <sub>`r154`</sub> | UFPR | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Estatística: materiais didáticos](https://edisciplinas.usp.br/course/index.php?categoryid=6023&lang=pt_br) <sub>`r156`</sub> | USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Introdução à Ciência de Dados: Tratamento de Dados](https://www.escolavirtual.gov.br/curso/1257) <sub>`r158`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Análise e Ciência de Dados](https://www.escolavirtual.gov.br/curso/1433/) <sub>`r159`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Eixo 2: Fundamentos de Ciência de Dados](https://www.escolavirtual.gov.br/curso/1434/) <sub>`r160`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: Teoria, Simulação e Dados](https://jornal.usp.br/ciencias/para-entender-estatistica-e-probabilidade-do-basico-a-construcao-das-inteligencias-artificiais/) <sub>`r166`</sub> | Francisco Rodrigues · Jornal da USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Decifrando dados: um guia prático de ciência de dados](https://www.ufmg.br/comunicacao/noticias/ensino/estudantes-do-dcc-lancam-livro-sobre-formacao-e-carreira-em-ciencia-de-dados/) <sub>`r167`</sub> | UFMG (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Ciência de Dados Cibele Russo (repositório comunitário)](https://github.com/alexander-stack1/ciencia-de-dados-cibele-russo) <sub>`r006`</sub> | — | 🇧🇷 pt | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | nao-verificado | ⏳ pendente |
@@ -118,6 +159,8 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [15-445/645: Intro to Database Systems (Fall 2026)](https://15445.courses.cs.cmu.edu/fall2026/) <sub>`r122`</sub> | Carnegie Mellon University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Designing Data-Intensive Applications, 2nd Edition](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/) <sub>`r131`</sub> | Martin Kleppmann; Chris Riccomini · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
 | [CS50 SQL](https://cs50.harvard.edu/sql/) <sub>`r003`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [PostgreSQL](https://www.postgresql.org/docs/) <sub>`r057`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
@@ -131,6 +174,8 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [15-445/645: Intro to Database Systems (Fall 2026)](https://15445.courses.cs.cmu.edu/fall2026/) <sub>`r122`</sub> | Carnegie Mellon University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Designing Data-Intensive Applications, 2nd Edition](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/) <sub>`r131`</sub> | Martin Kleppmann; Chris Riccomini · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
 | [MongoDB University](https://learn.mongodb.com/) <sub>`r058`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 
 [↑ Sumário](#sumario) · [🏠 Início](../README.md)
@@ -144,6 +189,28 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
 | [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) <sub>`r099`</sub> | Jake VanderPlas | 🇬🇧 en | livro | Livre, sem cadastro | Texto CC BY-NC-ND 3.0 US; código MIT | ✅ validado |
+| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability (YouTube lectures)](https://stat110.hsites.harvard.edu/youtube) <sub>`r110`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Linear Algebra (18.06SC)](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) <sub>`r118`</sub> | Gilbert Strang · MIT | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability](https://stat110.hsites.harvard.edu/) <sub>`r119`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [CS224W: Machine Learning with Graphs](https://web.stanford.edu/class/cs224w/) <sub>`r124`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | nao-verificado | 🔎 revisar |
+| [Soluções Preditivas Baseadas em Dados com o Uso do R e do Python](https://www4.escolavirtual.gov.br/curso/1049/governoms) <sub>`r129`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667) <sub>`r140`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Understanding Context Sampling in TabPFN on Small Tabular Datasets](https://arxiv.org/abs/2607.26628) <sub>`r141`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Statistics Fundamentals (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) <sub>`r145`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Machine Learning (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) <sub>`r146`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics and Machine Learning in R (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) <sub>`r147`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Statistics 110: Probability (playlist oficial)](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) <sub>`r148`</sub> | Joseph Blitzstein · Harvard University | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Eixo de inteligência artificial e aprendizado de máquina](https://www.escolavirtual.gov.br/curso/1436/) <sub>`r161`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: Teoria, Simulação e Dados](https://jornal.usp.br/ciencias/para-entender-estatistica-e-probabilidade-do-basico-a-construcao-das-inteligencias-artificiais/) <sub>`r166`</sub> | Francisco Rodrigues · Jornal da USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Stanford CS229](https://cs229.stanford.edu/) <sub>`r018`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) <sub>`r023`</sub> | — | 🌐 multi | curso | Não verificado | nao-verificado | ⏳ pendente |
@@ -165,6 +232,14 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/) <sub>`r123`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | nao-verificado | 🔎 revisar |
+| [Machine Learning (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) <sub>`r146`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Stanford CS229](https://cs229.stanford.edu/) <sub>`r018`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Introduction to Statistical Learning](https://www.statlearning.com/) <sub>`r032`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
@@ -182,6 +257,8 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
 | [Geocomputation with R](https://r.geocompx.org/) <sub>`r042`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [QGIS](https://docs.qgis.org/) <sub>`r060`</sub> | — | 🌐 multi | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
@@ -197,6 +274,9 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [CS224W: Machine Learning with Graphs](https://web.stanford.edu/class/cs224w/) <sub>`r124`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Materiais de ensino de Francisco Rodrigues](https://sites.icmc.usp.br/francisco/teaching.html) <sub>`r151`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
 | [Network Science](https://networksciencebook.com/) <sub>`r043`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [NetworkX](https://networkx.org/documentation/stable/) <sub>`r061`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
 
@@ -213,6 +293,16 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | [CS50 (YouTube)](https://www.youtube.com/@cs50) <sub>`r054`</sub> | Harvard University | 🇬🇧 en | canal | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [UNIVESP](https://www.youtube.com/@univesptv) <sub>`r012`</sub> | Universidade Virtual do Estado de São Paulo | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Artificial Intelligence - CS50x 2026](https://cs50.harvard.edu/x/weeks/ai/) <sub>`r091`</sub> | David J. Malan · Harvard University | 🇬🇧 en | aula | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Linear Algebra (18.06SC)](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) <sub>`r118`</sub> | Gilbert Strang · MIT | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) <sub>`r133`</sub> | Ashish Vaswani et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667) <sub>`r140`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Understanding Context Sampling in TabPFN on Small Tabular Datasets](https://arxiv.org/abs/2607.26628) <sub>`r141`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Eixo de inteligência artificial e aprendizado de máquina](https://www.escolavirtual.gov.br/curso/1436/) <sub>`r161`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [CS50 AI](https://cs50.harvard.edu/ai/) <sub>`r004`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [IMPA](https://impa.br/) <sub>`r013`</sub> | — | 🇧🇷 pt | instituicao | Não verificado | nao-verificado | ⏳ pendente |
 | [MIT OpenCourseWare](https://ocw.mit.edu/) <sub>`r017`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | ⏳ pendente |
@@ -239,6 +329,10 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) <sub>`r133`</sub> | Ashish Vaswani et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) <sub>`r134`</sub> | Patrick Lewis et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2504.14891) <sub>`r137`</sub> | Aoran Gan et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Stanford CS224N](https://web.stanford.edu/class/cs224n/) <sub>`r019`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Hugging Face Learn](https://huggingface.co/learn) <sub>`r025`</sub> | — | 🌐 multi | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Dive into Deep Learning](https://d2l.ai/) <sub>`r039`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
@@ -264,6 +358,16 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | [System Prompts e RAG](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5) <sub>`r087`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
 | [Ensino com IA](https://www.hbsp.harvard.edu/educator-training/teaching-with-ai) <sub>`r089`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Fundamentos de IA Generativa](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai) <sub>`r090`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Practical AI](https://practicalai.show/) <sub>`r116`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) <sub>`r133`</sub> | Ashish Vaswani et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) <sub>`r134`</sub> | Patrick Lewis et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) <sub>`r135`</sub> | Asaf Yehudai et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Evaluation and Benchmarking of LLM Agents: A Survey](https://arxiv.org/abs/2507.21504) <sub>`r136`</sub> | Mahmoud Mohammadi et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2504.14891) <sub>`r137`</sub> | Aoran Gan et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges](https://arxiv.org/abs/2508.06401) <sub>`r138`</sub> | Andrew Brown; Muhammad Roman; Barry Devereux | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems](https://arxiv.org/abs/2601.13591) <sub>`r139`</sub> | Maojun Sun et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial Generativa](https://www.escolavirtual.gov.br/curso/1091) <sub>`r157`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Hugging Face Learn](https://huggingface.co/learn) <sub>`r025`</sub> | — | 🌐 multi | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) <sub>`r047`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
@@ -281,6 +385,12 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
 | [Roadmap.sh](https://roadmap.sh/) <sub>`r083`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Data Hackers](https://www.datahackers.news/podcasts) <sub>`r114`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Hipsters Ponto Tech](https://www.hipsters.tech/) <sub>`r115`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [15-445/645: Intro to Database Systems (Fall 2026)](https://15445.courses.cs.cmu.edu/fall2026/) <sub>`r122`</sub> | Carnegie Mellon University | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/) <sub>`r130`</sub> | Joe Reis; Matt Housley · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
+| [Designing Data-Intensive Applications, 2nd Edition](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/) <sub>`r131`</sub> | Martin Kleppmann; Chris Riccomini · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
+| [Eixo 2: Fundamentos de Ciência de Dados](https://www.escolavirtual.gov.br/curso/1434/) <sub>`r160`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | nao-verificado | ⏳ pendente |
 | [Microsoft Learn](https://learn.microsoft.com/training/) <sub>`r028`</sub> | — | 🌐 multi | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) <sub>`r030`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
@@ -297,6 +407,9 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/) <sub>`r123`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | nao-verificado | 🔎 revisar |
+| [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/) <sub>`r130`</sub> | Joe Reis; Matt Housley · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
+| [Designing Data-Intensive Applications, 2nd Edition](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/) <sub>`r131`</sub> | Martin Kleppmann; Chris Riccomini · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
 | [DSA Blog](https://blog.dsacademy.com.br/) <sub>`r007`</sub> | — | 🇧🇷 pt | blog | Não verificado | nao-verificado | ⏳ pendente |
 | [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) <sub>`r030`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Apache Spark](https://spark.apache.org/docs/latest/) <sub>`r059`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
@@ -312,6 +425,11 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Hipsters Ponto Tech](https://www.hipsters.tech/) <sub>`r115`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/) <sub>`r132`</sub> | Chip Huyen · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
+| [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) <sub>`r135`</sub> | Asaf Yehudai et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Evaluation and Benchmarking of LLM Agents: A Survey](https://arxiv.org/abs/2507.21504) <sub>`r136`</sub> | Mahmoud Mohammadi et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2504.14891) <sub>`r137`</sub> | Aoran Gan et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
 | [Full Stack Deep Learning](https://fullstackdeeplearning.com/) <sub>`r026`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) <sub>`r031`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [MLflow](https://mlflow.org/docs/latest/) <sub>`r064`</sub> | — | 🇬🇧 en | documentacao | Não verificado | nao-verificado | ⏳ pendente |
@@ -329,6 +447,9 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 |---|---|---|---|---|---|---|
 | ⭐ [R for Data Science (2e)](https://r4ds.hadley.nz/) <sub>`r034`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund | 🇬🇧 en | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
 | ⭐ [R para Ciência de Dados (2ª edição)](https://pt.r4ds.hadley.nz/) <sub>`r103`</sub> | Hadley Wickham; Mine Çetinkaya-Rundel; Garrett Grolemund (tradução da comunidade R no Brasil) | 🇧🇷 pt | livro | Livre, sem cadastro | CC BY-NC-ND 3.0 | ✅ validado |
+| [Data Skeptic](https://dataskeptic.com/) <sub>`r117`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Visualização de Dados e Data Storytelling](https://www.escolavirtual.gov.br/curso/802) <sub>`r162`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 
 [↑ Sumário](#sumario) · [🏠 Início](../README.md)
 
@@ -340,6 +461,14 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Data Hackers](https://www.datahackers.news/podcasts) <sub>`r114`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Hipsters Ponto Tech](https://www.hipsters.tech/) <sub>`r115`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Practical AI](https://practicalai.show/) <sub>`r116`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/) <sub>`r132`</sub> | Chip Huyen · O’Reilly | 🇬🇧 en | livro | Pago | nao-verificado | 🔎 revisar |
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Eixo de inteligência artificial e aprendizado de máquina](https://www.escolavirtual.gov.br/curso/1436/) <sub>`r161`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
 | [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> | — | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [Microsoft Learn](https://learn.microsoft.com/training/) <sub>`r028`</sub> | — | 🌐 multi | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [NIST AI Resource Center](https://airc.nist.gov/) <sub>`r074`</sub> | — | 🇬🇧 en | governanca | Não verificado | nao-verificado | ⏳ pendente |
@@ -354,6 +483,8 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
 | [Escola Virtual de Governo](https://www.escolavirtual.gov.br/) <sub>`r014`</sub> | — | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | ⏳ pendente |
 | [Awesome](https://github.com/sindresorhus/awesome) <sub>`r077`</sub> | — | 🇬🇧 en | repositorio | Não verificado | nao-verificado | ⏳ pendente |
 | [The Turing Way](https://the-turing-way.netlify.app/) <sub>`r082`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
@@ -368,6 +499,11 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Análise e Ciência de Dados](https://www.escolavirtual.gov.br/curso/1433/) <sub>`r159`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
 | [Forecasting Principles and Practice](https://otexts.com/fpp3/) <sub>`r041`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 | [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
@@ -386,6 +522,7 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges](https://arxiv.org/abs/2508.06401) <sub>`r138`</sub> | Andrew Brown; Muhammad Roman; Barry Devereux | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
 | [SciELO](https://www.scielo.br/) <sub>`r015`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [CAPES](https://www.periodicos.capes.gov.br/) <sub>`r016`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [Google Scholar](https://scholar.google.com/) <sub>`r075`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
@@ -403,6 +540,10 @@ Novo por aqui? Veja [como ler os registros do catálogo](../00-start-here/README
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems](https://arxiv.org/abs/2601.13591) <sub>`r139`</sub> | Maojun Sun et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report) <sub>`r142`</sub> | Stanford HAI | 🇬🇧 en | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
 | [SciELO](https://www.scielo.br/) <sub>`r015`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [CAPES](https://www.periodicos.capes.gov.br/) <sub>`r016`</sub> | — | 🌐 multi | pesquisa | Não verificado | nao-verificado | ⏳ pendente |
 | [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/) <sub>`r071`</sub> | — | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | ⏳ pendente |

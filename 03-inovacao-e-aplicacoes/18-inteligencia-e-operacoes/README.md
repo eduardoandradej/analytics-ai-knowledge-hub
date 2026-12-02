@@ -17,10 +17,15 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_7 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_12 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [Atlas da Violência 2026](https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc) <sub>`r143`</sub> | Daniel Cerqueira; Samira Bueno (coord.) · Ipea; FBSP | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Mapa da Segurança Pública 2026](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/) <sub>`r144`</sub> | MJSP/Senasp | 🇧🇷 pt | pesquisa | Não verificado | nao-verificado | 🔎 revisar |
+| [Análise e Ciência de Dados](https://www.escolavirtual.gov.br/curso/1433/) <sub>`r159`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública](https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext) <sub>`r163`</sub> | Revista de Administração Pública | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
+| [Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário](https://doi.org/10.22197/rbdpp.v12i2.1400) <sub>`r164`</sub> | Revista Brasileira de Direito Processual Penal | 🇧🇷 pt | artigo | Não verificado | nao-verificado | 🔎 revisar |
 | [Forecasting Principles and Practice](https://otexts.com/fpp3/) <sub>`r041`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |
 | [ISP Dados](https://www.ispdados.rj.gov.br/) <sub>`r067`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |
 | [IBGE](https://www.ibge.gov.br/) <sub>`r068`</sub> | — | 🇧🇷 pt | dataset | Não verificado | nao-verificado | ⏳ pendente |

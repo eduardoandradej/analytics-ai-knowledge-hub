@@ -2305,5 +2305,1567 @@
     "data_verificacao": "2026-12-02",
     "verificacao": "Página inicial e /about/ acessadas; autores e licença CC BY-NC-SA declarados (versão da licença não informada).",
     "procedencia": "curadoria AAI Hub 2026-12 (Programação Python e R)"
+  },
+  {
+    "id": "r105",
+    "titulo": "Curso de Python 3: Mundo 1: Fundamentos",
+    "url": "https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6",
+    "autor": "Gustavo Guanabara",
+    "instituicao": "Curso em Vídeo",
+    "idioma": "pt",
+    "tipo": "playlist",
+    "disciplinas": [
+      1
+    ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
+    "descricao": "Sequência introdutória de Python.",
+    "justificativa": "Sequência introdutória de Python.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r106",
+    "titulo": "Curso de Python 3: Mundo 3: Estruturas Compostas",
+    "url": "https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH",
+    "autor": "Gustavo Guanabara",
+    "instituicao": "Curso em Vídeo",
+    "idioma": "pt",
+    "tipo": "playlist",
+    "disciplinas": [
+      1
+    ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
+    "descricao": "Listas, tuplas e dicionários.",
+    "justificativa": "Listas, tuplas e dicionários.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r107",
+    "titulo": "3Blue1Brown: Linear Algebra",
+    "url": "https://www.3blue1brown.com/?topic=linear-algebra",
+    "autor": "Grant Sanderson",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "temas": [
+      "matematica"
+    ],
+    "descricao": "Coleção temática visual no site do autor.",
+    "justificativa": "Coleção temática visual no site do autor.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r108",
+    "titulo": "3Blue1Brown: Calculus",
+    "url": "https://www.3blue1brown.com/?topic=calculus",
+    "autor": "Grant Sanderson",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "temas": [
+      "matematica"
+    ],
+    "descricao": "Coleção temática visual no site do autor.",
+    "justificativa": "Coleção temática visual no site do autor.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r109",
+    "titulo": "3Blue1Brown: Neural Networks",
+    "url": "https://www.3blue1brown.com/?topic=neural-networks",
+    "autor": "Grant Sanderson",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      9,
+      11
+    ],
+    "temas": [
+      "deep-learning"
+    ],
+    "descricao": "Coleção temática visual no site do autor.",
+    "justificativa": "Coleção temática visual no site do autor.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r110",
+    "titulo": "Statistics 110: Probability (YouTube lectures)",
+    "url": "https://stat110.hsites.harvard.edu/youtube",
+    "autor": "Joseph Blitzstein",
+    "instituicao": "Harvard University",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Índice oficial de aulas de probabilidade.",
+    "justificativa": "Índice oficial de aulas de probabilidade.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r111",
+    "titulo": "StatQuest Video Index",
+    "url": "https://statquest.org/video_index",
+    "autor": "Josh Starmer",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      2,
+      5,
+      6,
+      9
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Índice oficial de playlists e vídeos de estatística e ML.",
+    "justificativa": "Índice oficial de playlists e vídeos de estatística e ML.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r112",
+    "titulo": "Estatística e Probabilidade: Aula 01: Aleatoriedade",
+    "url": "https://www.youtube.com/watch?v=VRiFnz7Di20",
+    "instituicao": "UNIVESP",
+    "idioma": "pt",
+    "tipo": "video",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Aula inicial de probabilidade.",
+    "justificativa": "Aula inicial de probabilidade.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r113",
+    "titulo": "Estatística: Aula 01: Introdução à estatística",
+    "url": "https://www.youtube.com/watch?v=FDN6lXBj5Oo",
+    "instituicao": "UNIVESP",
+    "idioma": "pt",
+    "tipo": "video",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Aula introdutória em português.",
+    "justificativa": "Aula introdutória em português.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r114",
+    "titulo": "Data Hackers",
+    "url": "https://www.datahackers.news/podcasts",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      12,
+      16
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "topicos": [
+      "podcast"
+    ],
+    "descricao": "Mercado de dados e IA no Brasil.",
+    "justificativa": "Mercado de dados e IA no Brasil.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r115",
+    "titulo": "Hipsters Ponto Tech",
+    "url": "https://www.hipsters.tech/",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      12,
+      14,
+      16
+    ],
+    "temas": [
+      "ferramentas"
+    ],
+    "topicos": [
+      "podcast"
+    ],
+    "descricao": "Tecnologia, infraestrutura e IA.",
+    "justificativa": "Tecnologia, infraestrutura e IA.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r116",
+    "titulo": "Practical AI",
+    "url": "https://practicalai.show/",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      11,
+      16
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "podcast"
+    ],
+    "descricao": "Entrevistas sobre aplicações de IA.",
+    "justificativa": "Entrevistas sobre aplicações de IA.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r117",
+    "titulo": "Data Skeptic",
+    "url": "https://dataskeptic.com/",
+    "idioma": "en",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      5,
+      15
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "topicos": [
+      "podcast"
+    ],
+    "descricao": "Pesquisa, estatística e pensamento crítico.",
+    "justificativa": "Pesquisa, estatística e pensamento crítico.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r118",
+    "titulo": "Linear Algebra (18.06SC)",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "autor": "Gilbert Strang",
+    "instituicao": "MIT",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "temas": [
+      "matematica"
+    ],
+    "descricao": "Álgebra linear com aulas e exercícios.",
+    "justificativa": "Álgebra linear com aulas e exercícios.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r119",
+    "titulo": "Statistics 110: Probability",
+    "url": "https://stat110.hsites.harvard.edu/",
+    "autor": "Joseph Blitzstein",
+    "instituicao": "Harvard University",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Probabilidade com materiais de estudo.",
+    "justificativa": "Probabilidade com materiais de estudo.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r120",
+    "titulo": "Data 8: The Foundations of Data Science",
+    "url": "https://data8.org/",
+    "instituicao": "UC Berkeley",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Programação, inferência e análise de dados.",
+    "justificativa": "Programação, inferência e análise de dados.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r121",
+    "titulo": "Data 100: Principles and Techniques of Data Science",
+    "url": "https://ds100.org/",
+    "instituicao": "UC Berkeley",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      5,
+      6,
+      15
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Ciclo completo de análise de dados.",
+    "justificativa": "Ciclo completo de análise de dados.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r122",
+    "titulo": "15-445/645: Intro to Database Systems (Fall 2026)",
+    "url": "https://15445.courses.cs.cmu.edu/fall2026/",
+    "instituicao": "Carnegie Mellon University",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      3,
+      4,
+      12
+    ],
+    "temas": [
+      "bancos-de-dados"
+    ],
+    "descricao": "Arquitetura de bancos relacionais e não relacionais.",
+    "justificativa": "Arquitetura de bancos relacionais e não relacionais.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r123",
+    "titulo": "CS246: Mining Massive Data Sets",
+    "url": "https://web.stanford.edu/class/cs246/",
+    "instituicao": "Stanford University",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      6,
+      13
+    ],
+    "temas": [
+      "engenharia-dados"
+    ],
+    "descricao": "Materiais públicos; gravações atuais restritas.",
+    "justificativa": "Materiais públicos; gravações atuais restritas.",
+    "acesso": "parcial",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r124",
+    "titulo": "CS224W: Machine Learning with Graphs",
+    "url": "https://web.stanford.edu/class/cs224w/",
+    "instituicao": "Stanford University",
+    "idioma": "en",
+    "tipo": "curso",
+    "disciplinas": [
+      8,
+      5
+    ],
+    "temas": [
+      "redes"
+    ],
+    "descricao": "Grafos; slides e tarefas públicos, gravações atuais restritas.",
+    "justificativa": "Grafos; slides e tarefas públicos, gravações atuais restritas.",
+    "acesso": "parcial",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r125",
+    "titulo": "Ciência de Dados em R",
+    "url": "https://curso-r.github.io/livro-material/",
+    "autor": "Equipe Curso-R",
+    "instituicao": "Curso-R",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Livro dos autores brasileiros, declarado gratuito e aberto; revisão em andamento.",
+    "justificativa": "Livro dos autores brasileiros, declarado gratuito e aberto; revisão em andamento.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r126",
+    "titulo": "Uma Introdução ao Ambiente Estatístico R",
+    "url": "https://www.leg.ufpr.br/~paulojus/Rembrapa/",
+    "instituicao": "UFPR",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Material acadêmico de R, útil para fundamentos; conferir atualidade dos comandos.",
+    "justificativa": "Material acadêmico de R, útil para fundamentos; conferir atualidade dos comandos.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r127",
+    "titulo": "Estatística Básica com suporte computacional em R",
+    "url": "https://cemeai.icmc.usp.br/livro-estatistica-basica/",
+    "autor": "Francisco Louzada; Paulo Henrique Ferreira; Pedro Luiz Ramos",
+    "instituicao": "CeMEAI / ICMC-USP",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Livro gratuito em português e espanhol, com exercícios, exemplos em R e fundamentos de inferência.",
+    "justificativa": "Fonte brasileira recente, com teoria e prática computacional; acesso gratuito declarado na página institucional.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "1ª edição, 2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página institucional aberta em 02/12/2026: autores, primeira edição, download gratuito e materiais complementares identificados. Licença do arquivo ainda não conferida.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r128",
+    "titulo": "Aprendendo com Python",
+    "url": "https://www.escolavirtual.gov.br/curso/629/governoto",
+    "instituicao": "Enap",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      1
+    ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
+    "descricao": "Curso da Enap; conferir cadastro e oferta vigente.",
+    "justificativa": "Curso da Enap; conferir cadastro e oferta vigente.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r129",
+    "titulo": "Soluções Preditivas Baseadas em Dados com o Uso do R e do Python",
+    "url": "https://www4.escolavirtual.gov.br/curso/1049/governoms",
+    "instituicao": "EV.G",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "machine-learning"
+    ],
+    "descricao": "Modelagem preditiva no contexto de decisões públicas; confirmar inscrição.",
+    "justificativa": "Modelagem preditiva no contexto de decisões públicas; confirmar inscrição.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r130",
+    "titulo": "Fundamentals of Data Engineering",
+    "url": "https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/",
+    "autor": "Joe Reis; Matt Housley",
+    "instituicao": "O’Reilly",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      12,
+      13
+    ],
+    "temas": [
+      "engenharia-dados"
+    ],
+    "descricao": "Ciclo de vida e arquitetura de dados. Sugestão comercial, sem cópia do livro.",
+    "justificativa": "Ciclo de vida e arquitetura de dados. Sugestão comercial, sem cópia do livro.",
+    "acesso": "pago",
+    "licenca": "nao-verificado",
+    "edicao": "2022",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r131",
+    "titulo": "Designing Data-Intensive Applications, 2nd Edition",
+    "url": "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/",
+    "autor": "Martin Kleppmann; Chris Riccomini",
+    "instituicao": "O’Reilly",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      3,
+      4,
+      12,
+      13
+    ],
+    "temas": [
+      "bancos-de-dados"
+    ],
+    "descricao": "Sistemas distribuídos e arquitetura de dados. Sugestão comercial, sem cópia do livro.",
+    "justificativa": "Sistemas distribuídos e arquitetura de dados. Sugestão comercial, sem cópia do livro.",
+    "acesso": "pago",
+    "licenca": "nao-verificado",
+    "edicao": "2ª edição",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r132",
+    "titulo": "Designing Machine Learning Systems",
+    "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+    "autor": "Chip Huyen",
+    "instituicao": "O’Reilly",
+    "idioma": "en",
+    "tipo": "livro",
+    "disciplinas": [
+      14,
+      16
+    ],
+    "temas": [
+      "mlops"
+    ],
+    "descricao": "Projeto e operação de sistemas de ML. Sugestão comercial, sem cópia do livro.",
+    "justificativa": "Projeto e operação de sistemas de ML. Sugestão comercial, sem cópia do livro.",
+    "acesso": "pago",
+    "licenca": "nao-verificado",
+    "edicao": "2022",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r133",
+    "titulo": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "autor": "Ashish Vaswani et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      9,
+      10,
+      11
+    ],
+    "temas": [
+      "nlp-llms"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Trabalho seminal sobre Transformers. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Trabalho seminal sobre Transformers. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2017",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r134",
+    "titulo": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "autor": "Patrick Lewis et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      10,
+      11
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Trabalho fundamental sobre RAG. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Trabalho fundamental sobre RAG. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2020",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r135",
+    "titulo": "Survey on Evaluation of LLM-based Agents",
+    "url": "https://arxiv.org/abs/2503.16416",
+    "autor": "Asaf Yehudai et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      11,
+      14
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Revisão de métricas e benchmarks de agentes. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Revisão de métricas e benchmarks de agentes. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2025",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r136",
+    "titulo": "Evaluation and Benchmarking of LLM Agents: A Survey",
+    "url": "https://arxiv.org/abs/2507.21504",
+    "autor": "Mahmoud Mohammadi et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      11,
+      14
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Taxonomia de avaliação e confiabilidade de agentes. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Taxonomia de avaliação e confiabilidade de agentes. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2025",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r137",
+    "titulo": "Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey",
+    "url": "https://arxiv.org/abs/2504.14891",
+    "autor": "Aoran Gan et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      10,
+      11,
+      14
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Avaliação dos componentes de recuperação e geração. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Avaliação dos componentes de recuperação e geração. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2025",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r138",
+    "titulo": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+    "url": "https://arxiv.org/abs/2508.06401",
+    "autor": "Andrew Brown; Muhammad Roman; Barry Devereux",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      11,
+      19
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Revisão sistemática de técnicas e métricas de RAG. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Revisão sistemática de técnicas e métricas de RAG. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2025",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r139",
+    "titulo": "DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems",
+    "url": "https://arxiv.org/abs/2601.13591",
+    "autor": "Maojun Sun et al.",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      2,
+      11,
+      20
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Benchmark para agentes de ciência de dados. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Benchmark para agentes de ciência de dados. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r140",
+    "titulo": "TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models",
+    "url": "https://arxiv.org/abs/2511.08667",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "temas": [
+      "machine-learning"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Modelos fundacionais para dados tabulares; conferir resultados e limitações. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Modelos fundacionais para dados tabulares; conferir resultados e limitações. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2025",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r141",
+    "titulo": "Understanding Context Sampling in TabPFN on Small Tabular Datasets",
+    "url": "https://arxiv.org/abs/2607.26628",
+    "idioma": "en",
+    "tipo": "artigo",
+    "disciplinas": [
+      5,
+      9
+    ],
+    "temas": [
+      "machine-learning"
+    ],
+    "topicos": [
+      "arXiv",
+      "verificar publicação editorial"
+    ],
+    "descricao": "Estabilidade e amostragem em modelos tabulares. Versão arXiv; não presumir revisão por pares.",
+    "justificativa": "Estabilidade e amostragem em modelos tabulares. Versão arXiv; não presumir revisão por pares.",
+    "acesso": "integral-sem-cadastro",
+    "licenca": "nao-verificado",
+    "edicao": "2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r142",
+    "titulo": "The 2026 AI Index Report",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "instituicao": "Stanford HAI",
+    "idioma": "en",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      16,
+      17,
+      20
+    ],
+    "temas": [
+      "governanca-etica"
+    ],
+    "descricao": "Relatório institucional de tendências, desempenho e IA responsável.",
+    "justificativa": "Relatório institucional de tendências, desempenho e IA responsável.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "edicao": "2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r143",
+    "titulo": "Atlas da Violência 2026",
+    "url": "https://repositorio.ipea.gov.br/entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc",
+    "autor": "Daniel Cerqueira; Samira Bueno (coord.)",
+    "instituicao": "Ipea; FBSP",
+    "idioma": "pt",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      2,
+      7,
+      18,
+      20
+    ],
+    "temas": [
+      "dados-publicos"
+    ],
+    "descricao": "Relatório nacional para análise crítica de indicadores públicos.",
+    "justificativa": "Relatório nacional para análise crítica de indicadores públicos.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "edicao": "2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r144",
+    "titulo": "Mapa da Segurança Pública 2026",
+    "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/MAPA-2026/",
+    "instituicao": "MJSP/Senasp",
+    "idioma": "pt",
+    "tipo": "pesquisa",
+    "disciplinas": [
+      2,
+      7,
+      18,
+      20
+    ],
+    "temas": [
+      "dados-publicos"
+    ],
+    "descricao": "Fonte oficial de indicadores nacionais; ler metodologia e limitações.",
+    "justificativa": "Fonte oficial de indicadores nacionais; ler metodologia e limitações.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "edicao": "2026",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Página de origem localizada em pesquisa web em 02/12/2026; confirmar licença, autoria completa e condições de acesso antes de marcar validado.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r145",
+    "titulo": "Statistics Fundamentals (playlist oficial)",
+    "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9",
+    "autor": "Josh Starmer",
+    "instituicao": "StatQuest",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Playlist direta indicada no site oficial do responsável.",
+    "justificativa": "Playlist direta indicada no site oficial do responsável.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r146",
+    "titulo": "Machine Learning (playlist oficial)",
+    "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF",
+    "autor": "Josh Starmer",
+    "instituicao": "StatQuest",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      5,
+      6
+    ],
+    "temas": [
+      "machine-learning"
+    ],
+    "descricao": "Playlist direta indicada no site oficial do responsável.",
+    "justificativa": "Playlist direta indicada no site oficial do responsável.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r147",
+    "titulo": "Statistics and Machine Learning in R (playlist oficial)",
+    "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx",
+    "autor": "Josh Starmer",
+    "instituicao": "StatQuest",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      1,
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Playlist direta indicada no site oficial do responsável.",
+    "justificativa": "Playlist direta indicada no site oficial do responsável.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r148",
+    "titulo": "Statistics 110: Probability (playlist oficial)",
+    "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
+    "autor": "Joseph Blitzstein",
+    "instituicao": "Harvard University",
+    "idioma": "en",
+    "tipo": "playlist",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Playlist direta indicada no site oficial do responsável.",
+    "justificativa": "Playlist direta indicada no site oficial do responsável.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Link direto localizado no índice oficial de aulas em 02/12/2026; título do YouTube retornado. Licença e reprodução integral ainda não verificadas.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r149",
+    "titulo": "Probabilidade e Estatística: roteiro de aulas",
+    "url": "https://sites.icmc.usp.br/francisco/roteiro.html",
+    "autor": "Francisco Rodrigues",
+    "instituicao": "ICMC-USP",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      5,
+      6
+    ],
+    "temas": [
+      "estatistica",
+      "matematica"
+    ],
+    "descricao": "Roteiro com videoaulas e notebooks de simulação.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r150",
+    "titulo": "Francisco Rodrigues: canal de aulas",
+    "url": "https://www.youtube.com/@FranciscoRodrigues/playlists",
+    "autor": "Francisco Rodrigues",
+    "instituicao": "ICMC-USP",
+    "idioma": "pt",
+    "tipo": "canal",
+    "disciplinas": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "temas": [
+      "estatistica",
+      "machine-learning",
+      "redes"
+    ],
+    "descricao": "Coleções de aulas de probabilidade, estatística, aprendizado de máquina e redes.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r151",
+    "titulo": "Materiais de ensino de Francisco Rodrigues",
+    "url": "https://sites.icmc.usp.br/francisco/teaching.html",
+    "autor": "Francisco Rodrigues",
+    "instituicao": "ICMC-USP",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2,
+      8
+    ],
+    "temas": [
+      "estatistica",
+      "redes"
+    ],
+    "descricao": "Índice de disciplinas e materiais do professor.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r152",
+    "titulo": "CE083: Estatística Computacional I",
+    "url": "https://cursos.leg.ufpr.br/ce083/index.html",
+    "autor": "Fernando de Pol Mayer",
+    "instituicao": "UFPR",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "temas": [
+      "estatistica",
+      "ferramentas"
+    ],
+    "descricao": "Curso com R e ciência reproduzível.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r153",
+    "titulo": "Introdução ao R",
+    "url": "https://nedur.ufpr.br/cursos/introducao-r/",
+    "instituicao": "UFPR",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      1,
+      2
+    ],
+    "temas": [
+      "fundamentos-computacao",
+      "ciencia-de-dados"
+    ],
+    "descricao": "Material do núcleo de estudos urbanos e regionais.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r154",
+    "titulo": "Materiais de Estatística",
+    "url": "https://www.est.ufpr.br/materiais.html",
+    "instituicao": "UFPR",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Índice de materiais didáticos de estatística.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r155",
+    "titulo": "Disciplinas de Estatística e Ciência de Dados",
+    "url": "https://disciplinas.icmc.usp.br/becd",
+    "instituicao": "ICMC-USP",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2,
+      5,
+      6
+    ],
+    "temas": [
+      "ciencia-de-dados",
+      "estatistica"
+    ],
+    "descricao": "Índice institucional de disciplinas e materiais.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r156",
+    "titulo": "Estatística: materiais didáticos",
+    "url": "https://edisciplinas.usp.br/course/index.php?categoryid=6023&lang=pt_br",
+    "instituicao": "USP",
+    "idioma": "pt",
+    "tipo": "plataforma",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "estatistica"
+    ],
+    "descricao": "Índice de videoaulas e materiais; conferir acesso de cada disciplina.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r157",
+    "titulo": "Inteligência Artificial Generativa",
+    "url": "https://www.escolavirtual.gov.br/curso/1091",
+    "instituicao": "EV.G",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      11
+    ],
+    "temas": [
+      "ia-generativa"
+    ],
+    "descricao": "Capacitação em português; cadastro necessário.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r158",
+    "titulo": "Introdução à Ciência de Dados: Tratamento de Dados",
+    "url": "https://www.escolavirtual.gov.br/curso/1257",
+    "instituicao": "EV.G",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Tratamento de dados; cadastro necessário.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r159",
+    "titulo": "Análise e Ciência de Dados",
+    "url": "https://www.escolavirtual.gov.br/curso/1433/",
+    "instituicao": "ENAP",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      18
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Capacitação em análise de dados para o setor público.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r160",
+    "titulo": "Eixo 2: Fundamentos de Ciência de Dados",
+    "url": "https://www.escolavirtual.gov.br/curso/1434/",
+    "instituicao": "ENAP",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      2,
+      12
+    ],
+    "temas": [
+      "ciencia-de-dados",
+      "engenharia-dados"
+    ],
+    "descricao": "Fundamentos voltados a gestores de TIC.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r161",
+    "titulo": "Eixo de inteligência artificial e aprendizado de máquina",
+    "url": "https://www.escolavirtual.gov.br/curso/1436/",
+    "instituicao": "ENAP",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      5,
+      9,
+      16
+    ],
+    "temas": [
+      "machine-learning",
+      "governanca-etica"
+    ],
+    "descricao": "IA e aprendizado de máquina em projetos governamentais; confirmar título oficial.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r162",
+    "titulo": "Visualização de Dados e Data Storytelling",
+    "url": "https://www.escolavirtual.gov.br/curso/802",
+    "instituicao": "EV.G",
+    "idioma": "pt",
+    "tipo": "curso",
+    "disciplinas": [
+      15
+    ],
+    "temas": [
+      "visualizacao"
+    ],
+    "descricao": "Visualização, painéis e comunicação de dados; confirmar título oficial.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "cadastro": "exigido",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r163",
+    "titulo": "Inteligência artificial como problema público: proposta de agenda multidimensional para a administração pública",
+    "url": "https://www.scielo.br/scielo.php?pid=S0034-76122026000101031&script=sci_arttext",
+    "instituicao": "Revista de Administração Pública",
+    "idioma": "pt",
+    "tipo": "artigo",
+    "disciplinas": [
+      16,
+      17,
+      18
+    ],
+    "temas": [
+      "governanca-etica",
+      "pesquisa-cientifica"
+    ],
+    "descricao": "Artigo de 2026 sobre riscos e governança institucional da IA.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r164",
+    "titulo": "Confiança e opacidade: governança de sistemas integrados e IA preditiva no ciclo polícia, MP e Judiciário",
+    "url": "https://doi.org/10.22197/rbdpp.v12i2.1400",
+    "instituicao": "Revista Brasileira de Direito Processual Penal",
+    "idioma": "pt",
+    "tipo": "artigo",
+    "disciplinas": [
+      16,
+      18
+    ],
+    "temas": [
+      "governanca-etica",
+      "dados-publicos",
+      "pesquisa-cientifica"
+    ],
+    "descricao": "Artigo de 2026 sobre governança, direitos fundamentais e transparência.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r165",
+    "titulo": "Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição",
+    "url": "https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada",
+    "instituicao": "ICMC-USP (apresentação institucional)",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "temas": [
+      "machine-learning",
+      "deep-learning"
+    ],
+    "descricao": "Sugestão de aquisição; link de apresentação, não do texto integral.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r166",
+    "titulo": "Probabilidade e Estatística: Teoria, Simulação e Dados",
+    "url": "https://jornal.usp.br/ciencias/para-entender-estatistica-e-probabilidade-do-basico-a-construcao-das-inteligencias-artificiais/",
+    "autor": "Francisco Rodrigues",
+    "instituicao": "Jornal da USP (apresentação institucional)",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      2,
+      5
+    ],
+    "temas": [
+      "estatistica",
+      "matematica"
+    ],
+    "descricao": "Livro de 2026; sugestão de aquisição, sem cópia integral.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
+  },
+  {
+    "id": "r167",
+    "titulo": "Decifrando dados: um guia prático de ciência de dados",
+    "url": "https://www.ufmg.br/comunicacao/noticias/ensino/estudantes-do-dcc-lancam-livro-sobre-formacao-e-carreira-em-ciencia-de-dados/",
+    "instituicao": "UFMG (apresentação institucional)",
+    "idioma": "pt",
+    "tipo": "livro",
+    "disciplinas": [
+      2
+    ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
+    "descricao": "Livro de 2026 sobre formação e carreira; verificar forma de aquisição.",
+    "justificativa": "Amplia a oferta de materiais em português para estudo complementar.",
+    "acesso": "nao-verificado",
+    "licenca": "nao-verificado",
+    "status": "revisar",
+    "data_verificacao": "2026-12-02",
+    "verificacao": "Fonte localizada em pesquisa web em 02/12/2026; confirmar título, autoria, licença e condições de acesso antes de validar.",
+    "procedencia": "AAI-0002"
   }
 ]

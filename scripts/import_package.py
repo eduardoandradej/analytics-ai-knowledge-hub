@@ -149,7 +149,8 @@ def ler_pacote(caminho: Path, tmp: Path) -> tuple[dict, list[dict], list[str]]:
 
 def preparar(r: dict, meta: dict) -> tuple[dict | None, list[str]]:
     avisos = []
-    r = {k: v for k, v in r.items() if not k.startswith("_")}
+    # Campos nulos ou vazios equivalem a campos ausentes (não são informação nova).
+    r = {k: v for k, v in r.items() if not k.startswith("_") and v not in (None, "", [])}
     for k in [k for k in r if k not in lib.CAMPOS]:
         avisos.append(f"campo ignorado '{k}'")
         r.pop(k)

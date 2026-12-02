@@ -46,6 +46,8 @@ class TestImportacao(unittest.TestCase):
             {"titulo": kaggle["titulo"], "url": kaggle["url"], "idioma": "en", "tipo": "plataforma", "disciplinas": [1, 2],
              "acesso": "cadastro-opcional", "campo_estranho": 1},
             {"titulo": "Encurtado", "url": "https://lnkd.in/abc", "idioma": "en", "tipo": "video", "disciplinas": [11]},
+            {"titulo": "Com nulos", "url": "https://example.org/nulos", "idioma": "pt", "tipo": "curso", "disciplinas": [1],
+             "topicos": None, "autor": "", "temas": []},
         ]
         pac = self.pacote("2026-12-10-teste", recursos)
         sim = self.rodar(pac)
@@ -68,7 +70,10 @@ class TestImportacao(unittest.TestCase):
         self.assertEqual(depois["r027"]["acesso"], "cadastro-opcional")
         self.assertEqual(depois["r027"]["disciplinas"], kaggle["disciplinas"])
         self.assertNotIn("campo_estranho", depois["r027"])
-        self.assertEqual(len(depois), len(antes) + 1)
+        self.assertEqual(len(depois), len(antes) + 2)
+        nulos = [x for x in depois.values() if x["titulo"] == "Com nulos"][0]
+        self.assertNotIn("topicos", nulos)
+        self.assertNotIn("autor", nulos)
         rel = (self.repo / "inbox/relatorios/2026-12-10-teste.md").read_text(encoding="utf-8")
         self.assertIn("Conflitos", rel)
         self.assertIn("`licenca`", rel)

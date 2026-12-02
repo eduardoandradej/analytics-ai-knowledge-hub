@@ -17,13 +17,23 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_18 referências no catálogo · ✅ 3 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_28 referências no catálogo · ✅ 3 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
 | [CS50 (YouTube)](https://www.youtube.com/@cs50) <sub>`r054`</sub> | Harvard University | 🇬🇧 en | canal | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
 | [UNIVESP](https://www.youtube.com/@univesptv) <sub>`r012`</sub> | Universidade Virtual do Estado de São Paulo | 🇧🇷 pt | canal | Livre, sem cadastro | nao-informada | ✅ validado |
 | [Artificial Intelligence - CS50x 2026](https://cs50.harvard.edu/x/weeks/ai/) <sub>`r091`</sub> | David J. Malan · Harvard University | 🇬🇧 en | aula | Livre, sem cadastro | CC BY-NC-SA 4.0 | ✅ validado |
+| [3Blue1Brown: Linear Algebra](https://www.3blue1brown.com/?topic=linear-algebra) <sub>`r107`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Calculus](https://www.3blue1brown.com/?topic=calculus) <sub>`r108`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Linear Algebra (18.06SC)](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) <sub>`r118`</sub> | Gilbert Strang · MIT | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) <sub>`r133`</sub> | Ashish Vaswani et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667) <sub>`r140`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Understanding Context Sampling in TabPFN on Small Tabular Datasets](https://arxiv.org/abs/2607.26628) <sub>`r141`</sub> | — | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Eixo de inteligência artificial e aprendizado de máquina](https://www.escolavirtual.gov.br/curso/1436/) <sub>`r161`</sub> | ENAP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [CS50 AI](https://cs50.harvard.edu/ai/) <sub>`r004`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [IMPA](https://impa.br/) <sub>`r013`</sub> | — | 🇧🇷 pt | instituicao | Não verificado | nao-verificado | ⏳ pendente |
 | [MIT OpenCourseWare](https://ocw.mit.edu/) <sub>`r017`</sub> | — | 🇬🇧 en | plataforma | Não verificado | nao-verificado | ⏳ pendente |

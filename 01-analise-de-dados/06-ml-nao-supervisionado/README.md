@@ -17,10 +17,18 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_6 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_14 referências no catálogo · ✅ 0 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
+| [StatQuest Video Index](https://statquest.org/video_index) <sub>`r111`</sub> | Josh Starmer | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Data 100: Principles and Techniques of Data Science](https://ds100.org/) <sub>`r121`</sub> | UC Berkeley | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/) <sub>`r123`</sub> | Stanford University | 🇬🇧 en | curso | Parcial | nao-verificado | 🔎 revisar |
+| [Machine Learning (playlist oficial)](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) <sub>`r146`</sub> | Josh Starmer · StatQuest | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Probabilidade e Estatística: roteiro de aulas](https://sites.icmc.usp.br/francisco/roteiro.html) <sub>`r149`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
+| [Francisco Rodrigues: canal de aulas](https://www.youtube.com/@FranciscoRodrigues/playlists) <sub>`r150`</sub> | Francisco Rodrigues · ICMC-USP | 🇧🇷 pt | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Disciplinas de Estatística e Ciência de Dados](https://disciplinas.icmc.usp.br/becd) <sub>`r155`</sub> | ICMC-USP | 🇧🇷 pt | plataforma | Não verificado | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial: Uma Abordagem de Aprendizado de Máquina, 3ª edição](https://www.icmc.usp.br/noticias/7228-livro-referencia-em-inteligencia-artificial-no-pais-ganha-3a-edicao-ampliada) <sub>`r165`</sub> | ICMC-USP (apresentação institucional) | 🇧🇷 pt | livro | Não verificado | nao-verificado | 🔎 revisar |
 | [Cibele Russo USP](https://www.youtube.com/@CibeleRussoUSP) <sub>`r005`</sub> | — | 🇧🇷 pt | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [Stanford CS229](https://cs229.stanford.edu/) <sub>`r018`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Introduction to Statistical Learning](https://www.statlearning.com/) <sub>`r032`</sub> | — | 🇬🇧 en | livro | Não verificado | nao-verificado | ⏳ pendente |

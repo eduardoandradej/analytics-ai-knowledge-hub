@@ -17,7 +17,7 @@ Produzir um exercício com dados públicos agregados ou sintéticos, documentar 
 <!-- catalogo:inicio -->
 <a id="referencias"></a>
 
-_14 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
+_24 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._
 
 | Recurso | Autoria | Idioma | Tipo | Acesso | Licença | Status |
 |---|---|---|---|---|---|---|
@@ -30,6 +30,16 @@ _14 referências no catálogo · ✅ 4 validadas. Lista gerada automaticamente; 
 | [System Prompts e RAG](https://generative-ai-course.hks.harvard.edu/2-using-genai/class-5) <sub>`r087`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
 | [Ensino com IA](https://www.hbsp.harvard.edu/educator-training/teaching-with-ai) <sub>`r089`</sub> | — | 🇬🇧 en | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Fundamentos de IA Generativa](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai) <sub>`r090`</sub> | — | 🇬🇧 en | aula | Não verificado | nao-verificado | 🔎 revisar |
+| [3Blue1Brown: Neural Networks](https://www.3blue1brown.com/?topic=neural-networks) <sub>`r109`</sub> | Grant Sanderson | 🇬🇧 en | playlist | Não verificado | nao-verificado | 🔎 revisar |
+| [Practical AI](https://practicalai.show/) <sub>`r116`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | 🔎 revisar |
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) <sub>`r133`</sub> | Ashish Vaswani et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) <sub>`r134`</sub> | Patrick Lewis et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) <sub>`r135`</sub> | Asaf Yehudai et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Evaluation and Benchmarking of LLM Agents: A Survey](https://arxiv.org/abs/2507.21504) <sub>`r136`</sub> | Mahmoud Mohammadi et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2504.14891) <sub>`r137`</sub> | Aoran Gan et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges](https://arxiv.org/abs/2508.06401) <sub>`r138`</sub> | Andrew Brown; Muhammad Roman; Barry Devereux | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [DSAEval: Evaluating Data Science Agents on a Wide Range of Real-World Data Science Problems](https://arxiv.org/abs/2601.13591) <sub>`r139`</sub> | Maojun Sun et al. | 🇬🇧 en | artigo | Livre, sem cadastro | nao-verificado | 🔎 revisar |
+| [Inteligência Artificial Generativa](https://www.escolavirtual.gov.br/curso/1091) <sub>`r157`</sub> | EV.G | 🇧🇷 pt | curso | Não verificado | nao-verificado | 🔎 revisar |
 | [Hugging Face Learn](https://huggingface.co/learn) <sub>`r025`</sub> | — | 🌐 multi | curso | Não verificado | nao-verificado | ⏳ pendente |
 | [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) <sub>`r047`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |
 | [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) <sub>`r056`</sub> | — | 🇬🇧 en | canal | Não verificado | nao-verificado | ⏳ pendente |

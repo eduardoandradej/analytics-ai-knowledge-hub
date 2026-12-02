@@ -14,11 +14,12 @@ RAIZ = Path(__file__).resolve().parents[1]
 CATALOGO = RAIZ / "catalogo" / "recursos.yaml"
 SCHEMA = RAIZ / "catalogo" / "schema.json"
 DISCIPLINAS = RAIZ / "catalogo" / "disciplinas.json"
+TEMAS = RAIZ / "catalogo" / "temas.json"
 
 # Ordem canônica dos campos (também é a ordem das colunas do CSV).
 CAMPOS = [
     "id", "titulo", "titulo_pt", "url", "url_original", "autor", "instituicao",
-    "idioma", "tipo", "disciplinas", "topicos", "nivel", "prerequisitos",
+    "idioma", "tipo", "disciplinas", "temas", "topicos", "nivel", "prerequisitos",
     "duracao", "descricao", "justificativa", "classificacao", "prioridade",
     "acesso", "cadastro", "certificado", "custo", "licenca", "edicao",
     "status", "data_verificacao", "verificacao", "relacionados",
@@ -155,7 +156,13 @@ def validar_regras(itens: list[dict], exigir_cobertura: bool = True) -> list[str
                 erros.append(f"{rid}: validado com licença não verificada (use 'nao-informada' se a fonte não declarar)")
             if not r.get("verificacao"):
                 erros.append(f"{rid}: validado sem evidência em 'verificacao'")
+    temas = {t["slug"] for t in carregar_json(TEMAS)["temas"]}
     for r in itens:
+        if not r.get("disciplinas") and not r.get("temas"):
+            erros.append(f"{r['id']}: sem disciplina nem tema (o recurso ficaria fora de todos os índices)")
+        for tema in r.get("temas", []):
+            if tema not in temas:
+                erros.append(f"{r['id']}: tema desconhecido '{tema}' (ver catalogo/temas.json)")
         for rel in r.get("relacionados", []):
             if rel not in ids:
                 erros.append(f"{r['id']}: relacionado inexistente {rel}")

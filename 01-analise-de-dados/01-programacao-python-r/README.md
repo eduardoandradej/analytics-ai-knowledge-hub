@@ -2,11 +2,14 @@
 
 ![Módulo 01](../../assets/modulo-1.svg)
 
-[Início](../../README.md) · [Módulo](../README.md) · [Catálogo](../../catalogo/README.md#d01) · [Laboratório](../../06-laboratorios/01-fundamentos-python-r/README.md)
+[Início](../../README.md) · [Área das disciplinas](../../disciplinas-mba/README.md) · [Módulo](../README.md) · [✍️ Acompanhamento](acompanhamento/README.md) · [Catálogo](../../catalogo/README.md#d01) · [🧪 Laboratório](../../06-laboratorios/01-fundamentos-python-r/README.md)
 
-> **Primeira disciplina do MBA (início em 07/12/2026).** Esta página é uma **trilha complementar** construída pelos estudantes. Não é a ementa oficial nem a substitui.
+> 📚 **Trilha complementar** construída pelos estudantes a partir de fontes externas. **Não é a ementa oficial** nem reproduz o conteúdo das aulas.
+> 🏛️ Ementa, materiais, atividades, avaliações e datas: **ambiente oficial da FGV**, que sempre prevalece.
+> ✍️ Tópicos efetivamente abordados, anotações, resumos e lembretes da turma: [área de acompanhamento](acompanhamento/README.md).
+> Regras: [integridade acadêmica](../../docs/integridade-academica.md).
 
-## Objetivos de aprendizagem
+## 📚 Objetivos da trilha complementar
 
 Ao final da trilha você deve conseguir:
 
@@ -57,7 +60,7 @@ flowchart LR
 | Pacotes | `pip install pandas` | `install.packages("dplyr")` |
 | Ajuda | `help(len)` | `?length` |
 
-## Trilhas
+## 📚 Trilhas
 
 Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ marca o núcleo recomendado.
 
@@ -89,9 +92,9 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 
 | Momento | O que fazer |
 |---|---|
-| **Antes** (até 07/12) | Instalar Python, R, VS Code/RStudio e Git. Fazer a primeira aula do CS50P e a do CS50R. Ler o capítulo "Whole game" do R4DS (r034/r103). |
-| **Durante** | Após cada aula, reproduzir os exemplos nas duas linguagens. Fazer o [laboratório 01](../../06-laboratorios/01-fundamentos-python-r/README.md). Registrar dúvidas como Issues. |
-| **Depois** | Resumo próprio de uma página, um notebook reprodutível com dados públicos agregados e revisão por um colega (PR). |
+| **Antes** das aulas | Instalar Python, R, VS Code/RStudio e Git. Fazer a primeira aula do CS50P e a do CS50R. Ler o capítulo "Whole game" do R4DS (r034/r103). |
+| **Durante** | Após cada aula, registrar os tópicos em [acompanhamento](acompanhamento/topicos-abordados.md) e praticar os conceitos nas duas linguagens com material próprio. Fazer o [laboratório 01](../../06-laboratorios/01-fundamentos-python-r/README.md). Registrar dúvidas como Issues. |
+| **Depois** | [Resumo autoral](acompanhamento/resumos-autorais.md) de uma página, um notebook reprodutível com dados públicos agregados e revisão por um colega (PR). |
 
 ## Glossário essencial
 
@@ -108,7 +111,7 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 | Depuração | Processo de localizar e corrigir a causa de um erro. |
 | Semente aleatória | Valor inicial que torna reproduzível uma sequência pseudoaleatória. |
 
-## Prática
+## 🧪 Prática independente
 
 - **Laboratório 01, [Fundamentos em Python e R](../../06-laboratorios/01-fundamentos-python-r/README.md):** a mesma análise de uma série sintética de indicadores, nas duas linguagens, com testes.
 - **Exercícios propostos:**
@@ -126,7 +129,7 @@ Os códigos (`r0xx`) remetem ao [catálogo](../../catalogo/README.md#d01). ⭐ m
 - [ ] Entreguei um notebook ou relatório Quarto reprodutível, com fonte e licença dos dados.
 - [ ] Revisei o trabalho de um colega via PR.
 
-## Referências
+## 📚 Referências
 
 <!-- catalogo:inicio -->
 _25 referências no catálogo · ✅ 23 validadas. Lista gerada automaticamente; para sugerir ou corrigir, edite `catalogo/recursos.yaml` ou abra uma Issue._

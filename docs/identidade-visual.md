@@ -1,6 +1,12 @@
 # Identidade visual
 
-Nome: Analytics & AI Knowledge Hub. Sigla: AAI Hub. Slug: analytics-ai-knowledge-hub.
+Nome: Analytics & AI Knowledge Hub. Sigla: AAI HUB. Slug: analytics-ai-knowledge-hub.
+
+Identidade: *uma comunidade independente de conhecimento complementar, pesquisa, experimentação e inovação em Big Data Analytics e Inteligência Artificial.*
+
+Posicionamento: *o AAI HUB nasce a partir de uma experiência acadêmica, mas não pretende reproduzi-la. Pretende ampliá-la por meio da colaboração, da pesquisa, da experimentação e do compartilhamento responsável do conhecimento.*
+
+Selos de natureza do conteúdo: 🏛️ oficial da instituição · ✍️ autoral dos estudantes · 📚 complementar externo · 🧪 experimentação independente.
 
 Slogan: **Learn. Share. Experiment. Innovate.** Alternativo: Conhecimento compartilhado, inteligência multiplicada.
 
@@ -8,8 +14,10 @@ Paleta: navy `#0F172A`, azul `#38BDF8`, teal `#14B8A6`, violeta `#A78BFA`, branc
 
 ![Logo](../assets/logo.svg)
 
+![Organização](../assets/organizacao.svg)
+
 ![Organograma](../assets/organograma.svg)
 
 ![Arquitetura de colaboração](../assets/arquitetura.svg)
 
-Os SVG são originais e editáveis. Use banner.svg no README, logo.svg como avatar e os cabeçalhos nos módulos.
+Os SVG são originais e editáveis. Use banner.svg e organizacao.svg no README, logo.svg como avatar e os cabeçalhos nos módulos.

@@ -46,7 +46,7 @@ def links_locais_quebrados() -> list[str]:
     for md in arquivos_md():
         texto = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
         for alvo in LINK.findall(texto):
-            if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or alvo.startswith("#"):
+            if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or alvo.startswith("#") or "{{" in alvo:
                 continue
             caminho = unquote(alvo.split("#", 1)[0])
             if not caminho:

@@ -14,8 +14,9 @@ python -m unittest discover -s tests -v   # suíte completa
 | `tests/test_catalogo.py` | Schema, IDs, URLs normalizadas, encurtadores, rastreamento, regras de `validado`, derivados em dia, prioridade da Disciplina 01 |
 | `tests/test_import.py` | Importador em cópia temporária do repositório: simulação sem escrita, novos, complementos sem sobrescrita, conflitos, rejeição de encurtadores, CSV, ZIP, ZIP inseguro, pacote inválido, histórico e bloqueio de reprocessamento |
 | `tests/test_laboratorio.py` | Funções do laboratório 01, reprodutibilidade dos dados sintéticos e igualdade das saídas Python e R |
+| `tests/test_integridade.py` | Diretrizes de integridade acadêmica nos arquivos exigidos, texto oficial em destaque no README, modelos com aviso, ausência de datas não confirmadas, biblioteca temática e criação de áreas de acompanhamento |
 | `tests/test_repositorio.py` | Links locais, SVG bem-formados, ausência de segredos, termos internos e PDFs versionados |
 
 ## Última execução
 
-2026-12-02, Python 3.13 e R 4.3.3: **27 testes, todos aprovados**, incluindo a equivalência Python × R. A verificação remota de links (`check_links.py --rede`) é opt-in e não roda no CI.
+2026-12-02, Python 3.13 e R 4.3.3: **35 testes, todos aprovados**, incluindo a equivalência Python × R. A verificação remota de links (`check_links.py --rede`) é opt-in e não roda no CI.

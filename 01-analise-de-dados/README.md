@@ -2,7 +2,9 @@
 
 ![Módulo 01](../assets/modulo-1.svg)
 
-[Início](../README.md) · [Catálogo](../catalogo/README.md)
+[Início](../README.md) · [Área das disciplinas](../disciplinas-mba/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md)
+
+> 📚 Páginas de **apoio complementar** às disciplinas: não são ementas oficiais. 🏛️ Informações oficiais: ambiente da FGV, que sempre prevalece. Veja [integridade acadêmica](../docs/integridade-academica.md).
 
 - [01. Programação (Python e R)](01-programacao-python-r/README.md)
 - [02. Data Science aplicada à segurança](02-data-science/README.md)

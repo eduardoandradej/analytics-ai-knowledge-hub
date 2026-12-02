@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalogo_lib import CAMPOS, DISCIPLINAS, RAIZ, carregar_catalogo, carregar_json, serializar  # noqa: E402
+from catalogo_lib import CAMPOS, DISCIPLINAS, RAIZ, TEMAS, carregar_catalogo, carregar_json, serializar  # noqa: E402
 
 STATUS = {"validado": "✅ validado", "revisar": "🔎 revisar", "pendente": "⏳ pendente", "indisponivel": "⛔ indisponível"}
 ACESSO = {
@@ -106,16 +106,51 @@ def bloco_disciplina(itens: list[dict], n: int) -> str:
     return "\n".join(linhas)
 
 
-def bloco_principal(itens: list[dict], meta: dict) -> str:
+def bloco_principal(itens: list[dict], meta: dict, prefixo: str = "") -> str:
     linhas = []
     for m in meta["modulos"]:
-        linhas += ["", f"### Módulo {m['numero']} · [{m['titulo']}]({m['caminho']}/README.md)", "",
-                   "| # | Disciplina | Referências | Validadas |", "|:-:|---|:-:|:-:|"]
+        linhas += ["", f"### Módulo {m['numero']} · [{m['titulo']}]({prefixo}{m['caminho']}/README.md)", "",
+                   "| # | Disciplina | Referências complementares | Validadas | Acompanhamento |", "|:-:|---|:-:|:-:|:-:|"]
         for d in (d for d in meta["disciplinas"] if d["modulo"] == m["numero"]):
             sel = [r for r in itens if d["numero"] in r["disciplinas"]]
             val = sum(r["status"] == "validado" for r in sel)
-            linhas.append(f"| {d['numero']:02d} | [{d['titulo']}]({d['caminho']}/README.md) | {len(sel)} | {val} |")
+            acomp = RAIZ / d["caminho"] / "acompanhamento" / "README.md"
+            link = f"[abrir]({prefixo}{d['caminho']}/acompanhamento/README.md)" if acomp.exists() else "—"
+            linhas.append(f"| {d['numero']:02d} | [{d['titulo']}]({prefixo}{d['caminho']}/README.md) | {len(sel)} | {val} | {link} |")
     return "\n".join(linhas).strip("\n")
+
+
+def tabela_tema(itens: list[dict]) -> list[str]:
+    linhas = ["| Recurso | Autoria | Idioma | Tipo | Acesso | Status | Disciplinas |", "|---|---|---|---|---|---|---|"]
+    for r in sorted(itens, key=ordem):
+        autoria = " · ".join(x for x in (r.get("autor"), r.get("instituicao")) if x) or "—"
+        destaque = "⭐ " if r.get("classificacao") == "essencial" else ""
+        disc = ", ".join(f"{n:02d}" for n in r["disciplinas"]) or "—"
+        linhas.append(f"| {destaque}[{esc(r['titulo'])}]({r['url']}) <sub>`{r['id']}`</sub> | {esc(autoria)} | "
+                      f"{IDIOMA.get(r['idioma'], r['idioma'])} | {r['tipo']} | {ACESSO[r['acesso']]} | {STATUS[r['status']]} | {disc} |")
+    return linhas
+
+
+def bloco_biblioteca(itens: list[dict], temas: list[dict]) -> str:
+    por_tema = {t["slug"]: [r for r in itens if t["slug"] in r.get("temas", [])] for t in temas}
+    linhas = [f"_{len(itens)} referências em {len(temas)} temas. Índice gerado a partir do catálogo único; "
+              "um recurso pode aparecer em mais de um tema sem duplicar seus metadados._", "",
+              "| Tema | Referências | Validadas |", "|---|:-:|:-:|"]
+    for t in temas:
+        sel = por_tema[t["slug"]]
+        linhas.append(f"| {t['icone']} [{t['titulo']}](#{t['slug']}) | {len(sel)} | {sum(r['status'] == 'validado' for r in sel)} |")
+    for t in temas:
+        linhas += ["", f'<a id="{t["slug"]}"></a>', "", f"### {t['icone']} {t['titulo']}", "", f"_{t['descricao']}_", ""]
+        linhas += tabela_tema(por_tema[t["slug"]]) if por_tema[t["slug"]] else ["_Nenhuma referência ainda: contribua!_"]
+    return "\n".join(linhas)
+
+
+def bloco_temas_resumo(itens: list[dict], temas: list[dict]) -> str:
+    partes = []
+    for t in temas:
+        n = sum(t["slug"] in r.get("temas", []) for r in itens)
+        partes.append(f"{t['icone']} [{t['titulo']}](04-biblioteca/README.md#{t['slug']}) <sub>{n}</sub>")
+    return " · ".join(partes)
 
 
 def substituir_bloco(texto: str, nome: str, conteudo: str) -> str:
@@ -135,8 +170,14 @@ def saidas(itens: list[dict]) -> dict[Path, str]:
     for d in meta["disciplinas"]:
         p = RAIZ / d["caminho"] / "README.md"
         res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "catalogo", bloco_disciplina(itens, d["numero"]))
+    temas = carregar_json(TEMAS)["temas"]
+    p = RAIZ / "04-biblioteca" / "README.md"
+    res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "biblioteca", bloco_biblioteca(itens, temas))
+    p = RAIZ / "disciplinas-mba" / "README.md"
+    res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "disciplinas", bloco_principal(itens, meta, "../"))
     p = RAIZ / "README.md"
     res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "disciplinas", bloco_principal(itens, meta))
+    res[p] = substituir_bloco(res[p], "temas", bloco_temas_resumo(itens, temas))
     total = len(itens)
     val = sum(r["status"] == "validado" for r in itens)
     res[p] = substituir_bloco(res[p], "contagem", f"{total} referências · {val} validadas")

@@ -2,7 +2,9 @@
 
 ![Módulo 02](../assets/modulo-2.svg)
 
-[Início](../README.md) · [Catálogo](../catalogo/README.md)
+[Início](../README.md) · [Área das disciplinas](../disciplinas-mba/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md)
+
+> 📚 Páginas de **apoio complementar** às disciplinas: não são ementas oficiais. 🏛️ Informações oficiais: ambiente da FGV, que sempre prevalece. Veja [integridade acadêmica](../docs/integridade-academica.md).
 
 - [09. Fundamentos de IA e redes neurais](09-fundamentos-ia-redes-neurais/README.md)
 - [10. Processamento de Linguagem Natural](10-nlp/README.md)

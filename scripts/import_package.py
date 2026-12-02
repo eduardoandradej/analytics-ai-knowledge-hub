@@ -35,7 +35,7 @@ import catalogo_lib as lib  # noqa: E402
 INBOX = lib.RAIZ / "inbox"
 HISTORICO = INBOX / "historico-importacoes.json"
 LIMITE_ZIP = 50 * 1024 * 1024
-CAMPOS_LISTA = {"disciplinas", "topicos", "relacionados"}
+CAMPOS_LISTA = {"disciplinas", "temas", "topicos", "relacionados"}
 PADROES = {"status": "pendente", "acesso": "nao-verificado", "licenca": "nao-verificado"}
 # Campos que nunca são alterados por importação, mesmo se ausentes no registro.
 PROTEGIDOS = {"id"}

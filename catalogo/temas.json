@@ -1,0 +1,23 @@
+{
+  "temas": [
+    {"slug": "fundamentos-computacao", "titulo": "Programação e computação", "icone": "💻", "descricao": "Python, R, algoritmos e pensamento computacional."},
+    {"slug": "ferramentas", "titulo": "Ferramentas e reprodutibilidade", "icone": "🛠️", "descricao": "Terminal, Git, ambientes, notebooks e boas práticas de pesquisa reprodutível."},
+    {"slug": "matematica", "titulo": "Matemática para dados e IA", "icone": "📐", "descricao": "Álgebra linear, cálculo, otimização e grafos."},
+    {"slug": "estatistica", "titulo": "Estatística e inferência", "icone": "📊", "descricao": "Probabilidade, inferência, regressão, Bayes e séries temporais."},
+    {"slug": "ciencia-de-dados", "titulo": "Ciência de dados", "icone": "🔎", "descricao": "Ciclo de análise: importar, limpar, transformar, explorar e comunicar."},
+    {"slug": "bancos-de-dados", "titulo": "Bancos de dados", "icone": "🗄️", "descricao": "SQL, modelagem relacional e bancos não relacionais."},
+    {"slug": "machine-learning", "titulo": "Machine Learning", "icone": "🤖", "descricao": "Aprendizado supervisionado e não supervisionado, validação e métricas."},
+    {"slug": "deep-learning", "titulo": "IA e redes neurais", "icone": "🧠", "descricao": "Fundamentos de IA, redes neurais e deep learning."},
+    {"slug": "nlp-llms", "titulo": "NLP e modelos de linguagem", "icone": "💬", "descricao": "Processamento de linguagem natural, embeddings e transformers."},
+    {"slug": "ia-generativa", "titulo": "IA generativa", "icone": "✨", "descricao": "LLMs, prompts, RAG, agentes e avaliação."},
+    {"slug": "engenharia-dados", "titulo": "Engenharia de dados e Big Data", "icone": "🏗️", "descricao": "Pipelines, processamento distribuído, lakehouse e qualidade de dados."},
+    {"slug": "mlops", "titulo": "MLOps e produção", "icone": "🚀", "descricao": "Versionamento, implantação, monitoramento e operação de modelos."},
+    {"slug": "geoanalytics", "titulo": "Análise espacial", "icone": "🗺️", "descricao": "GIS, geocomputação e estatística espacial."},
+    {"slug": "redes", "titulo": "Redes e grafos", "icone": "🕸️", "descricao": "Ciência de redes e análise de redes sociais."},
+    {"slug": "visualizacao", "titulo": "Visualização de dados", "icone": "📈", "descricao": "Gráficos, comunicação e acessibilidade."},
+    {"slug": "governanca-etica", "titulo": "Governança, ética e riscos de IA", "icone": "⚖️", "descricao": "Gestão de riscos, transparência, viés e regulação."},
+    {"slug": "dados-publicos", "titulo": "Dados públicos e segurança pública", "icone": "🏛️", "descricao": "Fontes oficiais, indicadores agregados e pesquisas aplicadas."},
+    {"slug": "pesquisa-cientifica", "titulo": "Pesquisa científica e metodologia", "icone": "🔬", "descricao": "Bases acadêmicas, preprints, revisão e ciência aberta."},
+    {"slug": "plataformas", "titulo": "Plataformas e canais de aprendizagem", "icone": "🎓", "descricao": "Portais de cursos e canais amplos; prefira itens específicos quando disponíveis."}
+  ]
+}

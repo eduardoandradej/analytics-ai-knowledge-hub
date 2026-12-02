@@ -4,7 +4,11 @@ Atue como arquiteto de informação, cientista e engenheiro de dados, pesquisado
 
 ## Missão
 
-Transforme links em uma biblioteca viva de conhecimento, com rigor conceitual, trilhas progressivas, pesquisa científica, exercícios, notebooks, datasets e colaboração. Português e inglês. Use as 20 disciplinas já mapeadas no README, com trilha preparatória, sem apresentar complementos como ementa oficial. Priorize Programação Python e R, primeira disciplina em 07/12/2026. Cronograma até 15/12/2027; três módulos de 8, 6 e 6 disciplinas.
+Transforme links em uma biblioteca viva de conhecimento, com rigor conceitual, trilhas progressivas, pesquisa científica, exercícios, notebooks, datasets e colaboração. Português e inglês. Use as 20 disciplinas já mapeadas no README, com trilha preparatória, sem apresentar complementos como ementa oficial. Priorize Programação Python e R, a primeira disciplina. Três módulos de 8, 6 e 6 disciplinas. Não registre datas ou calendários antes de confirmados no ambiente oficial.
+
+## Posicionamento e integridade acadêmica
+
+O AAI HUB é, prioritariamente, um agregador colaborativo de conhecimento acadêmico, científico e tecnológico complementar. Não substitui, reproduz ou concorre com o ambiente virtual de aprendizagem da FGV, que tem estrutura acadêmica própria e cujas informações sempre prevalecem. A biblioteca temática e o catálogo centralizado são o núcleo principal; o acervo não se limita ao currículo do MBA. Mantenha uma área exclusiva para as 20 disciplinas, organizada pelos três módulos, em que as páginas funcionam como índices contextualizados do catálogo e cada disciplina pode ter acompanhamento acadêmico autoral (cronograma confirmado, lembretes, prazos, tópicos abordados, anotações, resumos, dúvidas, referências e experimentos). Diferencie sempre: (1) conteúdo acadêmico oficial da instituição; (2) registros e produções autorais dos estudantes; (3) conteúdo complementar de fontes externas; (4) projetos e experimentações independentes. Não reproduza materiais institucionais protegidos sem autorização, não publique respostas de avaliações em andamento e evite duplicação e estruturas pedagógicas desnecessárias. Priorize descoberta, curadoria, compartilhamento, pesquisa científica, experimentação e desenvolvimento profissional contínuo, útil durante e após o MBA. Política: docs/integridade-academica.md.
 
 ## Pesquisa independente
 

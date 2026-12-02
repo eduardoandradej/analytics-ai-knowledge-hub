@@ -10,6 +10,9 @@
     "disciplinas": [
       1
     ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
     "topicos": [
       "python",
       "funções",
@@ -42,6 +45,9 @@
     "disciplinas": [
       1
     ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
     "topicos": [
       "R",
       "vetores",
@@ -72,6 +78,9 @@
     "disciplinas": [
       3
     ],
+    "temas": [
+      "bancos-de-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -86,6 +95,10 @@
     "tipo": "curso",
     "disciplinas": [
       9
+    ],
+    "temas": [
+      "deep-learning",
+      "machine-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -104,6 +117,10 @@
       5,
       6
     ],
+    "temas": [
+      "estatistica",
+      "ciencia-de-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -118,6 +135,9 @@
     "tipo": "repositorio",
     "disciplinas": [
       2
+    ],
+    "temas": [
+      "ciencia-de-dados"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -136,6 +156,10 @@
       12,
       13
     ],
+    "temas": [
+      "ciencia-de-dados",
+      "engenharia-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -150,6 +174,9 @@
     "tipo": "plataforma",
     "disciplinas": [
       2
+    ],
+    "temas": [
+      "plataformas"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -167,6 +194,9 @@
     "tipo": "curso",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "python",
@@ -199,6 +229,9 @@
       1,
       2
     ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
     "topicos": [
       "R",
       "RStudio",
@@ -228,6 +261,9 @@
     "disciplinas": [
       2
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -245,6 +281,9 @@
       1,
       2,
       9
+    ],
+    "temas": [
+      "plataformas"
     ],
     "descricao": "Canal oficial da UNIVESP com disciplinas gravadas de computação, matemática e estatística.",
     "justificativa": "Fonte pública brasileira; recomenda-se indicar playlists específicas em vez do canal.",
@@ -268,6 +307,9 @@
       2,
       9
     ],
+    "temas": [
+      "matematica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -283,6 +325,9 @@
     "disciplinas": [
       16,
       17
+    ],
+    "temas": [
+      "plataformas"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -300,6 +345,9 @@
       19,
       20
     ],
+    "temas": [
+      "pesquisa-cientifica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -315,6 +363,9 @@
     "disciplinas": [
       19,
       20
+    ],
+    "temas": [
+      "pesquisa-cientifica"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -332,6 +383,9 @@
       2,
       9
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -348,6 +402,9 @@
       5,
       6
     ],
+    "temas": [
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -362,6 +419,9 @@
     "tipo": "curso",
     "disciplinas": [
       10
+    ],
+    "temas": [
+      "nlp-llms"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -378,6 +438,9 @@
     "disciplinas": [
       9
     ],
+    "temas": [
+      "deep-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -392,6 +455,9 @@
     "tipo": "plataforma",
     "disciplinas": [
       2
+    ],
+    "temas": [
+      "plataformas"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -408,6 +474,9 @@
     "disciplinas": [
       2
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -423,6 +492,9 @@
     "disciplinas": [
       5
     ],
+    "temas": [
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -437,6 +509,9 @@
     "tipo": "curso",
     "disciplinas": [
       9
+    ],
+    "temas": [
+      "deep-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -454,6 +529,10 @@
       10,
       11
     ],
+    "temas": [
+      "nlp-llms",
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -468,6 +547,10 @@
     "tipo": "curso",
     "disciplinas": [
       14
+    ],
+    "temas": [
+      "deep-learning",
+      "mlops"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -485,6 +568,9 @@
     "disciplinas": [
       1,
       2
+    ],
+    "temas": [
+      "plataformas"
     ],
     "classificacao": "complementar",
     "prioridade": 3,
@@ -505,6 +591,9 @@
       12,
       16
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -519,6 +608,9 @@
     "tipo": "curso",
     "disciplinas": [
       5
+    ],
+    "temas": [
+      "machine-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -536,6 +628,9 @@
       12,
       13
     ],
+    "temas": [
+      "engenharia-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -550,6 +645,9 @@
     "tipo": "curso",
     "disciplinas": [
       14
+    ],
+    "temas": [
+      "mlops"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -568,6 +666,10 @@
       5,
       6
     ],
+    "temas": [
+      "estatistica",
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -583,6 +685,9 @@
     "disciplinas": [
       2,
       9
+    ],
+    "temas": [
+      "matematica"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -601,6 +706,10 @@
       1,
       2,
       15
+    ],
+    "temas": [
+      "ciencia-de-dados",
+      "visualizacao"
     ],
     "topicos": [
       "tidyverse",
@@ -636,6 +745,9 @@
       1,
       2
     ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
     "topicos": [
       "pandas",
       "NumPy",
@@ -665,6 +777,9 @@
     "disciplinas": [
       2
     ],
+    "temas": [
+      "estatistica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -681,6 +796,10 @@
       5,
       6
     ],
+    "temas": [
+      "estatistica",
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -695,6 +814,9 @@
     "tipo": "livro",
     "disciplinas": [
       9
+    ],
+    "temas": [
+      "deep-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -712,6 +834,9 @@
       9,
       10
     ],
+    "temas": [
+      "deep-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -726,6 +851,9 @@
     "tipo": "livro",
     "disciplinas": [
       10
+    ],
+    "temas": [
+      "nlp-llms"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -742,6 +870,9 @@
     "disciplinas": [
       18
     ],
+    "temas": [
+      "estatistica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -757,6 +888,9 @@
     "disciplinas": [
       7
     ],
+    "temas": [
+      "geoanalytics"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -771,6 +905,9 @@
     "tipo": "livro",
     "disciplinas": [
       8
+    ],
+    "temas": [
+      "redes"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -788,6 +925,9 @@
     "tipo": "livro",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "python",
@@ -820,6 +960,10 @@
       5,
       6
     ],
+    "temas": [
+      "estatistica",
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -835,6 +979,10 @@
     "disciplinas": [
       2,
       9
+    ],
+    "temas": [
+      "matematica",
+      "deep-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -852,6 +1000,10 @@
       9,
       11
     ],
+    "temas": [
+      "deep-learning",
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -866,6 +1018,9 @@
     "tipo": "canal",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "descricao": "Canal brasileiro com cursos em vídeo de Python para iniciantes absolutos.",
     "classificacao": "complementar",
@@ -888,6 +1043,10 @@
       1,
       2
     ],
+    "temas": [
+      "fundamentos-computacao",
+      "ciencia-de-dados"
+    ],
     "classificacao": "complementar",
     "prioridade": 4,
     "acesso": "integral-sem-cadastro",
@@ -908,6 +1067,9 @@
       5,
       9
     ],
+    "temas": [
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -923,6 +1085,9 @@
     "disciplinas": [
       2
     ],
+    "temas": [
+      "matematica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -937,6 +1102,9 @@
     "tipo": "canal",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "classificacao": "complementar",
     "prioridade": 4,
@@ -958,6 +1126,9 @@
       2,
       9
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -974,6 +1145,9 @@
     "disciplinas": [
       1,
       9
+    ],
+    "temas": [
+      "plataformas"
     ],
     "descricao": "Canal oficial do CS50 com aulas completas dos cursos e palestras (Tech Talks).",
     "classificacao": "complementar",
@@ -996,6 +1170,9 @@
       9,
       10
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1012,6 +1189,10 @@
       9,
       11
     ],
+    "temas": [
+      "deep-learning",
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1026,6 +1207,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       3
+    ],
+    "temas": [
+      "bancos-de-dados"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1042,6 +1226,9 @@
     "disciplinas": [
       4
     ],
+    "temas": [
+      "bancos-de-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1056,6 +1243,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       13
+    ],
+    "temas": [
+      "engenharia-dados"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1072,6 +1262,9 @@
     "disciplinas": [
       7
     ],
+    "temas": [
+      "geoanalytics"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1086,6 +1279,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       8
+    ],
+    "temas": [
+      "redes"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1103,6 +1299,9 @@
       5,
       6
     ],
+    "temas": [
+      "machine-learning"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1117,6 +1316,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       9
+    ],
+    "temas": [
+      "deep-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1133,6 +1335,9 @@
     "disciplinas": [
       14
     ],
+    "temas": [
+      "mlops"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1148,6 +1353,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1162,6 +1370,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       11
+    ],
+    "temas": [
+      "ia-generativa"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1180,6 +1391,9 @@
       7,
       18
     ],
+    "temas": [
+      "dados-publicos"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1195,6 +1409,9 @@
     "disciplinas": [
       7,
       18
+    ],
+    "temas": [
+      "dados-publicos"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1212,6 +1429,9 @@
       12,
       18
     ],
+    "temas": [
+      "dados-publicos"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1227,6 +1447,9 @@
     "disciplinas": [
       12,
       13
+    ],
+    "temas": [
+      "dados-publicos"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1244,6 +1467,9 @@
       18,
       20
     ],
+    "temas": [
+      "dados-publicos"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1260,6 +1486,9 @@
       18,
       20
     ],
+    "temas": [
+      "dados-publicos"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1274,6 +1503,9 @@
     "tipo": "dataset",
     "disciplinas": [
       18
+    ],
+    "temas": [
+      "dados-publicos"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1291,6 +1523,9 @@
       16,
       20
     ],
+    "temas": [
+      "governanca-etica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1307,6 +1542,9 @@
       19,
       20
     ],
+    "temas": [
+      "pesquisa-cientifica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1321,6 +1559,9 @@
     "tipo": "pesquisa",
     "disciplinas": [
       19
+    ],
+    "temas": [
+      "pesquisa-cientifica"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1337,6 +1578,9 @@
     "disciplinas": [
       17
     ],
+    "temas": [
+      "plataformas"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1351,6 +1595,9 @@
     "tipo": "repositorio",
     "disciplinas": [
       5
+    ],
+    "temas": [
+      "machine-learning"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1367,6 +1614,9 @@
     "tipo": "repositorio",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "descricao": "Currículo autodidata que encadeia cursos abertos de ciência da computação equivalentes a uma graduação.",
     "classificacao": "aprofundamento",
@@ -1388,6 +1638,9 @@
     "disciplinas": [
       2
     ],
+    "temas": [
+      "ciencia-de-dados"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1403,6 +1656,9 @@
     "disciplinas": [
       14,
       20
+    ],
+    "temas": [
+      "mlops"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1421,6 +1677,10 @@
       19,
       20
     ],
+    "temas": [
+      "ferramentas",
+      "pesquisa-cientifica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1436,6 +1696,10 @@
     "disciplinas": [
       1,
       12
+    ],
+    "temas": [
+      "fundamentos-computacao",
+      "ferramentas"
     ],
     "classificacao": "complementar",
     "prioridade": 5,
@@ -1455,6 +1719,9 @@
     "disciplinas": [
       19
     ],
+    "temas": [
+      "pesquisa-cientifica"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "pendente",
@@ -1471,6 +1738,9 @@
     "tipo": "aula",
     "disciplinas": [
       11
+    ],
+    "temas": [
+      "ia-generativa"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1490,6 +1760,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "revisar",
@@ -1507,6 +1780,9 @@
     "tipo": "aula",
     "disciplinas": [
       11
+    ],
+    "temas": [
+      "ia-generativa"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1528,6 +1804,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "classificacao": "complementar",
     "acesso": "integral-sem-cadastro",
     "cadastro": "nao-exigido",
@@ -1548,6 +1827,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
     "status": "revisar",
@@ -1565,6 +1847,9 @@
     "tipo": "aula",
     "disciplinas": [
       11
+    ],
+    "temas": [
+      "ia-generativa"
     ],
     "acesso": "nao-verificado",
     "licenca": "nao-verificado",
@@ -1585,6 +1870,10 @@
     "tipo": "aula",
     "disciplinas": [
       9
+    ],
+    "temas": [
+      "deep-learning",
+      "machine-learning"
     ],
     "descricao": "Aula de IA do CS50x 2026 (prompt engineering, aprendizado, redes neurais); aulas dubladas em português.",
     "classificacao": "altamente-recomendado",
@@ -1608,6 +1897,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "classificacao": "complementar",
     "acesso": "integral-sem-cadastro",
     "cadastro": "nao-exigido",
@@ -1629,6 +1921,9 @@
     "tipo": "video",
     "disciplinas": [
       11
+    ],
+    "temas": [
+      "ia-generativa"
     ],
     "classificacao": "complementar",
     "acesso": "integral-sem-cadastro",
@@ -1652,6 +1947,9 @@
     "disciplinas": [
       11
     ],
+    "temas": [
+      "ia-generativa"
+    ],
     "classificacao": "complementar",
     "acesso": "integral-sem-cadastro",
     "cadastro": "nao-exigido",
@@ -1670,6 +1968,9 @@
     "tipo": "documentacao",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "python",
@@ -1702,6 +2003,9 @@
     "disciplinas": [
       1
     ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
     "topicos": [
       "R base",
       "tipos de dados",
@@ -1731,6 +2035,9 @@
     "tipo": "livro",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "R",
@@ -1762,6 +2069,9 @@
     "tipo": "livro",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "R",
@@ -1797,6 +2107,10 @@
       2,
       5
     ],
+    "temas": [
+      "ciencia-de-dados",
+      "machine-learning"
+    ],
     "topicos": [
       "IPython",
       "NumPy",
@@ -1827,6 +2141,9 @@
     "tipo": "curso",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "python",
@@ -1859,6 +2176,9 @@
     "disciplinas": [
       1
     ],
+    "temas": [
+      "fundamentos-computacao"
+    ],
     "topicos": [
       "python",
       "NumPy",
@@ -1888,6 +2208,9 @@
     "tipo": "laboratorio",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "fundamentos-computacao"
     ],
     "topicos": [
       "R",
@@ -1920,6 +2243,10 @@
       1,
       2,
       15
+    ],
+    "temas": [
+      "ciencia-de-dados",
+      "visualizacao"
     ],
     "topicos": [
       "tidyverse",
@@ -1954,6 +2281,9 @@
     "tipo": "curso",
     "disciplinas": [
       1
+    ],
+    "temas": [
+      "ferramentas"
     ],
     "topicos": [
       "shell",

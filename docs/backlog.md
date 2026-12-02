@@ -9,7 +9,15 @@
 - [x] Implementar o verificador de links (local no CI; remoto opt-in com classificação de falhas).
 - [x] Criar o `inbox/` e o importador de pacotes com histórico.
 
+## Concluído na 0.3.0
+
+- [x] Posicionamento acadêmico, integridade acadêmica e selos de natureza do conteúdo.
+- [x] Biblioteca temática como núcleo (19 temas) e área das disciplinas com acompanhamento sob demanda.
+
 ## Próximos
+
+- [ ] Registrar o cronograma da Disciplina 01 **somente após confirmação no ambiente oficial**.
+- [ ] Ampliar a biblioteca em temas sem recursos validados (matemática, estatística, governança e ética de IA).
 
 - [ ] Liberar no ambiente os hosts pendentes e concluir r027, r083, r085–r087, r089 e r090.
 - [ ] Disciplina 01: selecionar playlists específicas (UNIVESP, Curso em Vídeo, Programação Dinâmica) em vez de canais.

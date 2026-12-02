@@ -1,0 +1,35 @@
+{
+  "pacote": {
+    "id": "2026-12-15-exemplo-programacao",
+    "data": "2026-12-15",
+    "origem": "Frente de pesquisa e curadoria acadêmica",
+    "descricao": "Modelo de pacote: copie, renomeie o id e substitua os recursos.",
+    "contribuidor": "nome ou apelido de quem curou"
+  },
+  "recursos": [
+    {
+      "titulo": "Título original exatamente como na fonte",
+      "titulo_pt": "Tradução livre (opcional)",
+      "url": "https://example.org/url-canonica-sem-rastreamento",
+      "url_original": "https://lnkd.in/xxxx (opcional: como o link foi recebido)",
+      "autor": "Autor(es)",
+      "instituicao": "Instituição",
+      "idioma": "pt",
+      "tipo": "curso",
+      "disciplinas": [1],
+      "topicos": ["python", "pandas"],
+      "nivel": "iniciante",
+      "classificacao": "altamente-recomendado",
+      "prioridade": 2,
+      "acesso": "integral-sem-cadastro",
+      "cadastro": "nao-exigido",
+      "licenca": "CC BY 4.0",
+      "edicao": "2025",
+      "descricao": "O que é, em uma ou duas frases.",
+      "justificativa": "Por que merece estar no catálogo (rigor, didática, originalidade).",
+      "status": "validado",
+      "data_verificacao": "2026-12-15",
+      "verificacao": "O que foi conferido: página acessada, licença declarada em X, autoria em Y."
+    }
+  ]
+}

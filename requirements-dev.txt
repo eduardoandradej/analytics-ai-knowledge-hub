@@ -1,0 +1,3 @@
+# Opcional: apenas para importar pacotes em YAML que não sejam JSON válido.
+# Validação, geração, testes e laboratório 01 usam somente a biblioteca padrão.
+PyYAML==6.0.2

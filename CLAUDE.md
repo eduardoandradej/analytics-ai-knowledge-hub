@@ -18,7 +18,7 @@ Frente de **engenharia, integração, testes e manutenção**. A frente de pesqu
 
 - AAI Hub é a única identidade externa. Não use nomes internos de metodologia em arquivos, commits, branches, documentação ou pacotes.
 - Prioridade: qualidade acadêmica, não quantidade de links.
-- **Identidade coletiva:** o protagonismo é do conhecimento e da comunidade, não do idealizador. A identificação do mantenedor é apenas informativa: fica em `docs/mantenedor.md`, com um único link discreto no rodapé do README. Não use banners, badges, fotografias ou destaques pessoais na página principal, nem cargos, vínculos profissionais ou redes sociais.
+- **Identidade coletiva:** o protagonismo é do conhecimento e da comunidade, não do idealizador. A identificação do mantenedor é apenas informativa: um cartão sóbrio no rodapé do README (ícone neutro, sem fotografia, nome "Eduardo Andrade", "Idealizador e mantenedor do AAI HUB" e o ícone do Credly), levando a `docs/mantenedor.md`. Não use banners, badges, fotografias ou destaques pessoais no corpo da página principal, nem cargos ou vínculos profissionais. O único perfil externo é o Credly.
 - Arquivos derivados (`recursos.json`, `recursos.csv`, `catalogo/README.md` e os blocos `<!-- catalogo -->`, `<!-- disciplinas -->`, `<!-- temas -->`, `<!-- biblioteca -->` e `<!-- contagem -->` dos README) são gerados: não edite à mão.
 
 ## Higiene e manutenção do repositório

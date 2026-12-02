@@ -67,15 +67,17 @@ class TestNavegacao(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout)
 
     def test_mantenedor_discreto(self):
-        """Identidade coletiva: só um link no rodapé; nada pessoal no corpo do README."""
+        """Identidade coletiva: cartão sóbrio só no rodapé; nada pessoal no corpo do README."""
         t = (RAIZ / "README.md").read_text(encoding="utf-8")
-        self.assertNotIn("autor.png", t)
-        self.assertEqual(t.count("docs/mantenedor.md"), 1)
-        self.assertGreater(t.index("docs/mantenedor.md"), t.rindex("---"), "o link deve ficar no rodapé")
+        self.assertNotIn("autor.png", t, "sem fotografia na página principal")
+        rodape = t.rindex("\n---\n")
+        self.assertNotIn("docs/mantenedor.md", t[:rodape], "a identificação fica só no rodapé")
+        self.assertIn("Idealizador e mantenedor do AAI HUB", t[rodape:])
+        self.assertNotRegex(t.lower(), r"linkedin|instagram|twitter|facebook")
         pagina = (RAIZ / "docs/mantenedor.md").read_text(encoding="utf-8")
         self.assertIn("](../README.md)", pagina)
         self.assertNotIn("—", pagina)
-        self.assertNotRegex(pagina.lower(), r"linkedin|credly|instagram|twitter|github\.com/")
+        self.assertNotRegex(pagina.lower(), r"linkedin|instagram|twitter|facebook")
 
     def test_slug_github(self):
         sys.path.insert(0, str(RAIZ / "scripts"))

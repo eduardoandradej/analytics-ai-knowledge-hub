@@ -18,6 +18,8 @@ Acredito que o conhecimento ganha ainda mais valor quando compartilhado de forma
 
 **Conhecimento compartilhado, inteligência multiplicada.**
 
+Certificações: [Credly](https://www.credly.com/users/eduardoandradej)
+
 ---
 
 <sub>Esta página tem caráter apenas informativo. O AAI HUB é coletivo, colaborativo e independente, e todas as contribuições têm o mesmo valor. O protagonismo é do conhecimento e da comunidade.</sub>

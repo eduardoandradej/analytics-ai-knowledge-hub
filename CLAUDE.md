@@ -37,6 +37,7 @@ O acervo pode chegar a 500 ou 1.000 referências; a navegação deve continuar s
 - Consistência visual em cabeçalhos, diagramas e elementos gráficos; navegação amigável para quem nunca usou o GitHub.
 - Curadoria responsável: fontes legítimas, respeito à autoria, nenhum material pirata. Livros comerciais entram só como sugestão de leitura ou aquisição por link legítimo, sem cópias. Distinga artigos publicados, preprints e relatórios institucionais.
 - Sem travessões na redação dos textos novos.
+- Em áreas extensas, use seções recolhíveis nativas do GitHub (`<details>` e `<summary>`), fechadas por padrão, para o visitante expandir só o que deseja explorar. Nos blocos gerados, os marcadores `<!-- nome:inicio -->` e `<!-- nome:fim -->` ficam sempre em linha própria.
 
 ## Acessibilidade linguística
 

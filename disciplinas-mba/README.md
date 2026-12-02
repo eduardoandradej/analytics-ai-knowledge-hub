@@ -2,7 +2,11 @@
 
 [🏠 Início](../README.md) · [🧭 Comece aqui](../00-start-here/README.md) · [Biblioteca temática](../04-biblioteca/README.md) · [Catálogo](../catalogo/README.md) · [Integridade acadêmica](../docs/integridade-academica.md)
 
-> **🏛️ As informações oficiais da FGV e de seus professores sempre prevalecem.** Ementas, aulas, materiais, avaliações, critérios e cronogramas estão no **ambiente oficial da instituição**. Esta área não os substitui, reproduz, replica nem concorre com eles.
+![Material complementar, não oficial](../assets/aviso-complementar.svg)
+
+Área destinada à organização dos estudos, acompanhamento acadêmico e compartilhamento de referências complementares.
+
+**As informações oficiais da FGV e de seus professores sempre prevalecem.** Ementas, aulas, materiais, avaliações, critérios e cronogramas estão no **ambiente oficial da instituição**; esta área não os substitui, reproduz, replica nem concorre com eles.
 
 Esta é a área **exclusiva** das 20 disciplinas do MBA, organizadas nos três módulos. Ela tem caráter **complementar e organizacional**. O núcleo do AAI HUB continua sendo a [biblioteca temática](../04-biblioteca/README.md) e o [catálogo central](../catalogo/README.md); as páginas das disciplinas funcionam como **índices contextualizados** desse acervo.
 
@@ -43,8 +47,13 @@ As áreas são criadas **sob demanda**, quando a disciplina começar, para evita
 
 ## Disciplinas
 
+Clique em um módulo para expandir.
+
 <!-- disciplinas:inicio -->
-### Módulo 1 · [Análise de Dados em Segurança Pública](../01-analise-de-dados/README.md)
+<details>
+<summary><b>📁 Módulo I | Análise de Dados em Segurança Pública</b> · 8 disciplinas</summary>
+
+[Página do módulo](../01-analise-de-dados/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -57,7 +66,12 @@ As áreas são criadas **sob demanda**, quando a disciplina começar, para evita
 | 07 | [Inteligência espacial e GeoAnalytics](../01-analise-de-dados/07-geoanalytics/README.md) | 6 | 2 |  |
 | 08 | [Análise de Redes Sociais (SNA)](../01-analise-de-dados/08-analise-redes-sociais/README.md) | 5 | 3 |  |
 
-### Módulo 2 · [Inteligência Artificial e Algoritmos](../02-inteligencia-artificial/README.md)
+</details>
+
+<details>
+<summary><b>📁 Módulo II | Inteligência Artificial e Algoritmos</b> · 6 disciplinas</summary>
+
+[Página do módulo](../02-inteligencia-artificial/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -68,7 +82,12 @@ As áreas são criadas **sob demanda**, quando a disciplina começar, para evita
 | 13 | [Big Data Analytics para segurança](../02-inteligencia-artificial/13-big-data-analytics/README.md) | 7 | 1 |  |
 | 14 | [ML-Ops e soluções inteligentes](../02-inteligencia-artificial/14-mlops/README.md) | 9 | 4 |  |
 
-### Módulo 3 · [Inovação e Aplicações Analíticas](../03-inovacao-e-aplicacoes/README.md)
+</details>
+
+<details>
+<summary><b>📁 Módulo III | Inovação e Aplicações Analíticas</b> · 6 disciplinas</summary>
+
+[Página do módulo](../03-inovacao-e-aplicacoes/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -78,6 +97,8 @@ As áreas são criadas **sob demanda**, quando a disciplina começar, para evita
 | 18 | [Análises para inteligência e operações](../03-inovacao-e-aplicacoes/18-inteligencia-e-operacoes/README.md) | 12 | 3 |  |
 | 19 | [Projeto Aplicado I: modelagem](../03-inovacao-e-aplicacoes/19-projeto-aplicado-i/README.md) | 7 | 1 |  |
 | 20 | [Projeto Aplicado II: impacto operacional](../03-inovacao-e-aplicacoes/20-projeto-aplicado-ii/README.md) | 12 | 4 |  |
+
+</details>
 <!-- disciplinas:fim -->
 
 ## Regras essenciais

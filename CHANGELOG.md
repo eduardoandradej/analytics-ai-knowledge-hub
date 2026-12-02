@@ -2,6 +2,19 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.5.3 (2026-12-02): disciplinas em módulos recolhíveis
+
+### Adicionado
+
+- Aviso vermelho **"Material complementar, não oficial"** (`assets/aviso-complementar.svg`) no topo da seção de disciplinas do README e da área das disciplinas, seguido dos textos "Área destinada à organização dos estudos..." e "As informações oficiais da FGV e de seus professores sempre prevalecem."
+- Teste que garante os três módulos recolhidos, o aviso e os textos nas duas páginas (53 testes).
+
+### Alterado
+
+- Os três módulos passam a ser seções recolhíveis (`<details>` e `<summary>`), fechadas por padrão, com título, quantidade de disciplinas e, ao expandir, a página do módulo e a tabela de disciplinas, referências e acompanhamento. Gerado pelo `generate_catalog.py`, preservado nas próximas atualizações.
+- O destaque da Disciplina 01 no README ficou em uma linha.
+- Diretriz: usar seções recolhíveis em áreas extensas.
+
 ## 0.5.2 (2026-12-02): seção da biblioteca no README mais limpa
 
 ### Alterado

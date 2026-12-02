@@ -95,10 +95,19 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 
 ## 🎓 Disciplinas do MBA
 
-Área **exclusiva e complementar** para as 20 disciplinas, nos três módulos. Cada página funciona como **índice contextualizado** da biblioteca e pode ter uma **área de acompanhamento** com registros autorais da turma. [Como funciona →](disciplinas-mba/README.md)
+![Material complementar, não oficial](assets/aviso-complementar.svg)
+
+Área destinada à organização dos estudos, acompanhamento acadêmico e compartilhamento de referências complementares.
+
+**As informações oficiais da FGV e de seus professores sempre prevalecem.**
+
+Clique em um módulo para ver as disciplinas, as referências complementares e as áreas de acompanhamento. [Como funciona →](disciplinas-mba/README.md)
 
 <!-- disciplinas:inicio -->
-### Módulo 1 · [Análise de Dados em Segurança Pública](01-analise-de-dados/README.md)
+<details>
+<summary><b>📁 Módulo I | Análise de Dados em Segurança Pública</b> · 8 disciplinas</summary>
+
+[Página do módulo](01-analise-de-dados/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -111,7 +120,12 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 | 07 | [Inteligência espacial e GeoAnalytics](01-analise-de-dados/07-geoanalytics/README.md) | 6 | 2 |  |
 | 08 | [Análise de Redes Sociais (SNA)](01-analise-de-dados/08-analise-redes-sociais/README.md) | 5 | 3 |  |
 
-### Módulo 2 · [Inteligência Artificial e Algoritmos](02-inteligencia-artificial/README.md)
+</details>
+
+<details>
+<summary><b>📁 Módulo II | Inteligência Artificial e Algoritmos</b> · 6 disciplinas</summary>
+
+[Página do módulo](02-inteligencia-artificial/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -122,7 +136,12 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 | 13 | [Big Data Analytics para segurança](02-inteligencia-artificial/13-big-data-analytics/README.md) | 7 | 1 |  |
 | 14 | [ML-Ops e soluções inteligentes](02-inteligencia-artificial/14-mlops/README.md) | 9 | 4 |  |
 
-### Módulo 3 · [Inovação e Aplicações Analíticas](03-inovacao-e-aplicacoes/README.md)
+</details>
+
+<details>
+<summary><b>📁 Módulo III | Inovação e Aplicações Analíticas</b> · 6 disciplinas</summary>
+
+[Página do módulo](03-inovacao-e-aplicacoes/README.md)
 
 | # | Disciplina | Referências complementares | Validadas | Acompanhamento |
 |:-:|---|:-:|:-:|:-:|
@@ -132,9 +151,11 @@ Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **ca
 | 18 | [Análises para inteligência e operações](03-inovacao-e-aplicacoes/18-inteligencia-e-operacoes/README.md) | 12 | 3 |  |
 | 19 | [Projeto Aplicado I: modelagem](03-inovacao-e-aplicacoes/19-projeto-aplicado-i/README.md) | 7 | 1 |  |
 | 20 | [Projeto Aplicado II: impacto operacional](03-inovacao-e-aplicacoes/20-projeto-aplicado-ii/README.md) | 12 | 4 |  |
+
+</details>
 <!-- disciplinas:fim -->
 
-**Em destaque: Disciplina 01, Programação (Python e R).** Trilha complementar com objetivos, mapa conceitual, comparativo Python × R, trilhas por nível com referências verificadas, glossário, área de acompanhamento e um laboratório reproduzível nas duas linguagens. [Abrir →](01-analise-de-dados/01-programacao-python-r/README.md)
+**Em destaque:** [Disciplina 01, Programação (Python e R)](01-analise-de-dados/01-programacao-python-r/README.md), com trilhas por nível, glossário e laboratório nas duas linguagens.
 
 ## 🔬 Explore
 

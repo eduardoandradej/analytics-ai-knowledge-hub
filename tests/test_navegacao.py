@@ -151,6 +151,21 @@ class TestFormatos(unittest.TestCase):
                     problemas.append(f"{md.relative_to(RAIZ)}:{n}")
         self.assertEqual(problemas, [])
 
+    def test_disciplinas_recolhiveis(self):
+        """Três módulos fechados por padrão, aviso e textos preservados, no README e na área das disciplinas."""
+        for arquivo, prefixo in (("README.md", ""), ("disciplinas-mba/README.md", "../")):
+            t = (RAIZ / arquivo).read_text(encoding="utf-8")
+            bloco = t[t.index("<!-- disciplinas:inicio -->"):t.index("<!-- disciplinas:fim -->")]
+            self.assertEqual(bloco.count("<details>"), 3, arquivo)
+            self.assertEqual(bloco.count("</details>"), 3, arquivo)
+            self.assertNotIn("<details open", bloco, f"{arquivo}: módulos devem iniciar recolhidos")
+            for n in ("I", "II", "III"):
+                self.assertIn(f"Módulo {n} |", bloco)
+            self.assertIn(f"]({prefixo}assets/aviso-complementar.svg)", t)
+            self.assertIn("Área destinada à organização dos estudos, acompanhamento acadêmico e compartilhamento de referências complementares.", t)
+            self.assertIn("As informações oficiais da FGV e de seus professores sempre prevalecem.", t)
+            self.assertLess(t.index("aviso-complementar.svg"), t.index("<!-- disciplinas:inicio -->"))
+
     def test_readme_com_chamada_compacta(self):
         t = (RAIZ / "README.md").read_text(encoding="utf-8")
         self.assertEqual(t.count("04-biblioteca/videoaulas.md"), 1, "apenas uma chamada compacta no README")

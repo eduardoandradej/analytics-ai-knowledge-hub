@@ -163,17 +163,27 @@ def bloco_disciplina(itens: list[dict], n: int) -> str:
     return "\n".join(linhas)
 
 
+ROMANOS = {1: "I", 2: "II", 3: "III"}
+
+
 def bloco_principal(itens: list[dict], meta: dict, prefixo: str = "") -> str:
+    """Módulos recolhíveis (<details>), fechados por padrão, para manter a página enxuta."""
     linhas = []
     for m in meta["modulos"]:
-        linhas += ["", f"### Módulo {m['numero']} · [{m['titulo']}]({prefixo}{m['caminho']}/README.md)", "",
+        discs = [d for d in meta["disciplinas"] if d["modulo"] == m["numero"]]
+        linhas += ["<details>",
+                   f"<summary><b>📁 Módulo {ROMANOS.get(m['numero'], m['numero'])} | {m['titulo']}</b> · {len(discs)} disciplinas</summary>",
+                   "",
+                   f"[Página do módulo]({prefixo}{m['caminho']}/README.md)",
+                   "",
                    "| # | Disciplina | Referências complementares | Validadas | Acompanhamento |", "|:-:|---|:-:|:-:|:-:|"]
-        for d in (d for d in meta["disciplinas"] if d["modulo"] == m["numero"]):
+        for d in discs:
             sel = [r for r in itens if d["numero"] in r["disciplinas"]]
             val = sum(r["status"] == "validado" for r in sel)
             acomp = RAIZ / d["caminho"] / "acompanhamento" / "README.md"
             link = f"[abrir]({prefixo}{d['caminho']}/acompanhamento/README.md)" if acomp.exists() else VAZIO
             linhas.append(f"| {d['numero']:02d} | [{d['titulo']}]({prefixo}{d['caminho']}/README.md) | {len(sel)} | {val} | {link} |")
+        linhas += ["", "</details>", ""]
     return "\n".join(linhas).strip("\n")
 
 

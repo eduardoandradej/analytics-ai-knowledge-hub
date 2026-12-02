@@ -9,6 +9,8 @@ git switch main
 git pull --ff-only origin main
 python scripts/validate_catalog.py
 python scripts/generate_catalog.py
+python scripts/check_links.py
+python -m unittest discover -s tests
 git diff --check
 git status --short
 # stage apenas arquivos revisados, explicitamente

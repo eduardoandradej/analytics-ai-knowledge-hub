@@ -1,9 +1,21 @@
-# Testes realizados
+# Testes
 
-- Validação estrutural: 94 registros, sem IDs ou URLs duplicados e cobertura das 20 disciplinas.
-- Exportação CSV, JSON e Markdown: concluída.
-- Links Markdown locais: verificados.
-- SVG: XML bem-formado.
-- Laboratório de estatística sintética: executado.
+Todos os testes usam somente a biblioteca padrão do Python. O teste de equivalência Python × R do laboratório 01 roda quando o `Rscript` está instalado; caso contrário, é pulado e o restante segue.
 
-Não foram realizados testes de acesso remoto, GitHub Actions ou push. Não há repositório Git inicializado neste pacote. O PDF do cronograma não foi incluído por cautela institucional; mantenha-o fora do Git ou forneça ao agente localmente.
+```bash
+python scripts/validate_catalog.py        # schema + regras semânticas do catálogo
+python scripts/generate_catalog.py --check  # derivados (JSON, CSV, índices) em dia
+python scripts/check_links.py             # links e imagens locais em todos os .md
+python -m unittest discover -s tests -v   # suíte completa
+```
+
+| Arquivo | O que cobre |
+|---|---|
+| `tests/test_catalogo.py` | Schema, IDs, URLs normalizadas, encurtadores, rastreamento, regras de `validado`, derivados em dia, prioridade da Disciplina 01 |
+| `tests/test_import.py` | Importador em cópia temporária do repositório: simulação sem escrita, novos, complementos sem sobrescrita, conflitos, rejeição de encurtadores, CSV, ZIP, ZIP inseguro, pacote inválido, histórico e bloqueio de reprocessamento |
+| `tests/test_laboratorio.py` | Funções do laboratório 01, reprodutibilidade dos dados sintéticos e igualdade das saídas Python e R |
+| `tests/test_repositorio.py` | Links locais, SVG bem-formados, ausência de segredos, termos internos e PDFs versionados |
+
+## Última execução
+
+2026-12-02, Python 3.13 e R 4.3.3: **27 testes, todos aprovados**, incluindo a equivalência Python × R. A verificação remota de links (`check_links.py --rede`) é opt-in e não roda no CI.

@@ -80,19 +80,18 @@ Cada conteúdo do repositório carrega o selo de sua natureza: 🏛️ oficial (
 
 ## 📚 Biblioteca temática: o núcleo
 
-Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **catálogo central único**: <!-- contagem:inicio -->
-167 referências · 71 validadas
-<!-- contagem:fim -->, com autoria, acesso e licença verificados individualmente ([critérios](docs/validacao-fontes.md)).
+Conhecimento organizado por **tema**, além da grade do MBA, a partir de um **catálogo central único**, com autoria, acesso e licença verificados individualmente ([critérios](docs/validacao-fontes.md)).
 
-<!-- temas:inicio -->
-💻 [Programação e computação](04-biblioteca/README.md#fundamentos-computacao) <sub>21</sub> · 🛠️ [Ferramentas e reprodutibilidade](04-biblioteca/README.md#ferramentas) <sub>5</sub> · 📐 [Matemática para dados e IA](04-biblioteca/README.md#matematica) <sub>9</sub> · 📊 [Estatística e inferência](04-biblioteca/README.md#estatistica) <sub>25</sub> · 🔎 [Ciência de dados](04-biblioteca/README.md#ciencia-de-dados) <sub>20</sub> · 🗄️ [Bancos de dados](04-biblioteca/README.md#bancos-de-dados) <sub>5</sub> · 🤖 [Machine Learning](04-biblioteca/README.md#machine-learning) <sub>19</sub> · 🧠 [IA e redes neurais](04-biblioteca/README.md#deep-learning) <sub>13</sub> · 💬 [NLP e modelos de linguagem](04-biblioteca/README.md#nlp-llms) <sub>4</sub> · ✨ [IA generativa](04-biblioteca/README.md#ia-generativa) <sub>21</sub> · 🏗️ [Engenharia de dados e Big Data](04-biblioteca/README.md#engenharia-dados) <sub>6</sub> · 🚀 [MLOps e produção](04-biblioteca/README.md#mlops) <sub>5</sub> · 🗺️ [Análise espacial](04-biblioteca/README.md#geoanalytics) <sub>2</sub> · 🕸️ [Redes e grafos](04-biblioteca/README.md#redes) <sub>5</sub> · 📈 [Visualização de dados](04-biblioteca/README.md#visualizacao) <sub>3</sub> · ⚖️ [Governança, ética e riscos de IA](04-biblioteca/README.md#governanca-etica) <sub>5</sub> · 🏛️ [Dados públicos e segurança pública](04-biblioteca/README.md#dados-publicos) <sub>10</sub> · 🔬 [Pesquisa científica e metodologia](04-biblioteca/README.md#pesquisa-cientifica) <sub>8</sub> · 🎓 [Plataformas e canais de aprendizagem](04-biblioteca/README.md#plataformas) <sub>13</sub>
-<!-- temas:fim -->
+<!-- entrada:inicio -->
+| | Como explorar | |
+|:-:|---|---|
+| 🗂️ | **Por tema** | [19 temas](04-biblioteca/README.md#temas), de programação a governança de IA |
+| 🎬 | **Por formato** | [Videoaulas](04-biblioteca/videoaulas.md) · [Podcasts](04-biblioteca/podcasts.md) · [Cursos](04-biblioteca/cursos.md) · [Livros](04-biblioteca/livros.md) · [Artigos e relatórios](04-biblioteca/artigos-e-relatorios.md) |
+| 🇧🇷 | **Em português** | [Comece em português](04-biblioteca/README.md#comece-em-portugues): 10 recursos selecionados |
+| 🔎 | **Catálogo completo** | [167 referências, 71 validadas](catalogo/README.md), também em JSON e CSV |
+<!-- entrada:fim -->
 
-**Por formato:** <!-- formatos:inicio -->
-[🎬 Videoaulas e playlists](04-biblioteca/videoaulas.md) · [🎙️ Podcasts](04-biblioteca/podcasts.md) · [🎓 Cursos](04-biblioteca/cursos.md) · [📖 Livros](04-biblioteca/livros.md) · [📄 Artigos e relatórios](04-biblioteca/artigos-e-relatorios.md)
-<!-- formatos:fim --> · [🇧🇷 Comece em português](04-biblioteca/README.md#comece-em-portugues)
-
-[Abrir a biblioteca →](04-biblioteca/README.md) · [Catálogo completo (JSON/CSV) →](catalogo/README.md)
+[Abrir a biblioteca →](04-biblioteca/README.md)
 
 ## 🎓 Disciplinas do MBA
 

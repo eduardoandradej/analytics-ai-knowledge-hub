@@ -4,8 +4,8 @@
 
 **Núcleo do AAI HUB.** Conhecimento complementar organizado por **tema**, independente da grade do MBA: livros, cursos, videoaulas, artigos, documentação e dados públicos selecionados por qualidade acadêmica. Os mesmos recursos aparecem nas páginas das disciplinas como índices contextualizados, sempre a partir do [catálogo central](../catalogo/README.md), sem duplicar metadados.
 
-**Por formato:** <!-- formatos:inicio -->
-[🎬 Videoaulas e playlists](videoaulas.md) · [🎙️ Podcasts](podcasts.md) · [🎓 Cursos](cursos.md) · [📖 Livros](livros.md) · [📄 Artigos e relatórios](artigos-e-relatorios.md)
+<!-- formatos:inicio -->
+**Por formato:** [🎬 Videoaulas e playlists](videoaulas.md) · [🎙️ Podcasts](podcasts.md) · [🎓 Cursos](cursos.md) · [📖 Livros](livros.md) · [📄 Artigos e relatórios](artigos-e-relatorios.md)
 <!-- formatos:fim -->
 
 <a id="comece-em-portugues"></a>

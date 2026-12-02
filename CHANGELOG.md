@@ -2,6 +2,20 @@
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## 0.5.2 (2026-12-02): seção da biblioteca no README mais limpa
+
+### Alterado
+
+- No README, a seção "Biblioteca temática" passa a ter uma frase e uma tabela gerada com quatro caminhos: por tema, por formato, em português e catálogo completo. A lista corrida dos 19 temas fica só na biblioteca.
+
+### Corrigido
+
+- Links que apareciam crus no GitHub (`[critérios](...)` e "Comece em português") porque havia texto na mesma linha dos marcadores dos blocos gerados. Agora todo marcador fica em linha própria, e um teste garante isso (52 testes).
+
+### Removido
+
+- Função `bloco_temas_resumo` e os blocos `temas`, `formatos` e `contagem` do README, substituídos pelo bloco `entrada`.
+
 ## 0.5.1 (2026-12-02): conclusão da verificação do AAI-0002
 
 ### Alterado

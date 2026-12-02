@@ -140,6 +140,17 @@ class TestFormatos(unittest.TestCase):
         for i in re.findall(r"`(r\d+)`", guia[guia.index("Primeira visita: por onde começar"):]):
             self.assertEqual(por_id[i]["status"], "validado", f"guia sugere {i} não validado")
 
+    def test_marcadores_em_linha_propria(self):
+        """Texto na mesma linha de um marcador aparece cru no GitHub."""
+        problemas = []
+        for md in RAIZ.rglob("*.md"):
+            if ".git" in md.parts:
+                continue
+            for n, linha in enumerate(md.read_text(encoding="utf-8").split("\n"), 1):
+                if re.search(r"<!-- [a-z-]+:(inicio|fim) -->", linha) and not re.fullmatch(r"<!-- [a-z-]+:(inicio|fim) -->", linha.strip()):
+                    problemas.append(f"{md.relative_to(RAIZ)}:{n}")
+        self.assertEqual(problemas, [])
+
     def test_readme_com_chamada_compacta(self):
         t = (RAIZ / "README.md").read_text(encoding="utf-8")
         self.assertEqual(t.count("04-biblioteca/videoaulas.md"), 1, "apenas uma chamada compacta no README")

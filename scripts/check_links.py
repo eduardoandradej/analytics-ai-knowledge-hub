@@ -65,6 +65,7 @@ def links_locais_quebrados() -> list[str]:
     cache: dict[Path, set[str]] = {}
     for md in arquivos_md():
         texto = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
+        texto = re.sub(r"`[^`\n]+`", "", texto)  # código inline não vira link no GitHub
         for md_alvo, html_alvo in LINK.findall(texto):
             alvo = md_alvo or html_alvo
             if re.match(r"^[a-z][a-z0-9+.-]*:", alvo, re.I) or "{{" in alvo:

@@ -69,18 +69,18 @@ def eh_preprint(r: dict) -> bool:
 
 # Navegação por formato: páginas especializadas geradas em 04-biblioteca/.
 FORMATOS = [
-    {"slug": "videoaulas", "icone": "🎬", "titulo": "Videoaulas e playlists",
+    {"slug": "videoaulas", "curto": "Videoaulas", "icone": "🎬", "titulo": "Videoaulas e playlists",
      "descricao": "Aulas em vídeo, playlists e canais de aulas. Coleções de aulas nem sempre são playlists do YouTube: confira a página de origem.",
      "filtro": lambda r: r["tipo"] in ("playlist", "video", "aula") or (r["tipo"] == "canal" and not eh_podcast(r))},
-    {"slug": "podcasts", "icone": "🎙️", "titulo": "Podcasts",
+    {"slug": "podcasts", "curto": "Podcasts", "icone": "🎙️", "titulo": "Podcasts",
      "descricao": "Programas em áudio sobre dados, IA e tecnologia, para ouvir no seu ritmo.", "filtro": eh_podcast},
-    {"slug": "cursos", "icone": "🎓", "titulo": "Cursos",
+    {"slug": "cursos", "curto": "Cursos", "icone": "🎓", "titulo": "Cursos",
      "descricao": "Cursos abertos de universidades e escolas de governo. Verifique cadastro e oferta vigente em cada fonte.",
      "filtro": lambda r: r["tipo"] in ("curso", "laboratorio")},
-    {"slug": "livros", "icone": "📖", "titulo": "Livros",
+    {"slug": "livros", "curto": "Livros", "icone": "📖", "titulo": "Livros",
      "descricao": "Livros abertos e sugestões de leitura. Livros comerciais aparecem apenas como sugestão de aquisição: o AAI HUB não hospeda cópias.",
      "filtro": lambda r: r["tipo"] == "livro"},
-    {"slug": "artigos-e-relatorios", "icone": "📄", "titulo": "Artigos e relatórios",
+    {"slug": "artigos-e-relatorios", "curto": "Artigos e relatórios", "icone": "📄", "titulo": "Artigos e relatórios",
      "descricao": "Artigos publicados, preprints e relatórios institucionais, separados para não confundir revisão por pares com divulgação prévia.",
      "filtro": lambda r: r["tipo"] in ("artigo", "relatorio")},
 ]
@@ -204,16 +204,23 @@ def bloco_biblioteca(itens: list[dict], temas: list[dict]) -> str:
     return "\n".join(linhas)
 
 
-def bloco_temas_resumo(itens: list[dict], temas: list[dict]) -> str:
-    partes = []
-    for t in temas:
-        n = sum(t["slug"] in r.get("temas", []) for r in itens)
-        partes.append(f"{t['icone']} [{t['titulo']}](04-biblioteca/README.md#{t['slug']}) <sub>{n}</sub>")
-    return " · ".join(partes)
-
-
 NIVEL = {"iniciante": "iniciante", "intermediario": "intermediário", "avancado": "avançado", "todos": "todos"}
 
+
+def bloco_entrada(itens: list[dict], temas: list[dict]) -> str:
+    """Porta de entrada da biblioteca no README: quatro caminhos, sem listas longas."""
+    val = sum(r["status"] == "validado" for r in itens)
+    pt = len([r for r in itens if r["status"] == "validado" and r["idioma"] == "pt"
+              and r.get("classificacao") in ("essencial", "altamente-recomendado")])
+    formatos = " · ".join(f"[{f['curto']}](04-biblioteca/{f['slug']}.md)" for f in FORMATOS)
+    return "\n".join([
+        "| | Como explorar | |",
+        "|:-:|---|---|",
+        f"| 🗂️ | **Por tema** | [{len(temas)} temas](04-biblioteca/README.md#temas), de programação a governança de IA |",
+        f"| 🎬 | **Por formato** | {formatos} |",
+        f"| 🇧🇷 | **Em português** | [Comece em português](04-biblioteca/README.md#comece-em-portugues): {pt} recursos selecionados |",
+        f"| 🔎 | **Catálogo completo** | [{len(itens)} referências, {val} validadas](catalogo/README.md), também em JSON e CSV |",
+    ])
 
 def nav_formatos(prefixo: str, atual: str = "") -> str:
     return " · ".join(f"**{f['icone']} {f['titulo']}**" if f["slug"] == atual else f"[{f['icone']} {f['titulo']}]({prefixo}{f['slug']}.md)"
@@ -302,18 +309,14 @@ def saidas(itens: list[dict]) -> dict[Path, str]:
     p = RAIZ / "04-biblioteca" / "README.md"
     res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "biblioteca", bloco_biblioteca(itens, temas))
     res[p] = substituir_bloco(res[p], "portugues", bloco_portugues(itens))
-    res[p] = substituir_bloco(res[p], "formatos", nav_formatos(""))
+    res[p] = substituir_bloco(res[p], "formatos", "**Por formato:** " + nav_formatos(""))
     for f in FORMATOS:
         res[RAIZ / "04-biblioteca" / f"{f['slug']}.md"] = pagina_formato(itens, f, temas)
     p = RAIZ / "disciplinas-mba" / "README.md"
     res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "disciplinas", bloco_principal(itens, meta, "../"))
     p = RAIZ / "README.md"
     res[p] = substituir_bloco(p.read_text(encoding="utf-8"), "disciplinas", bloco_principal(itens, meta))
-    res[p] = substituir_bloco(res[p], "temas", bloco_temas_resumo(itens, temas))
-    res[p] = substituir_bloco(res[p], "formatos", nav_formatos("04-biblioteca/"))
-    total = len(itens)
-    val = sum(r["status"] == "validado" for r in itens)
-    res[p] = substituir_bloco(res[p], "contagem", f"{total} referências · {val} validadas")
+    res[p] = substituir_bloco(res[p], "entrada", bloco_entrada(itens, temas))
     return res
 
 

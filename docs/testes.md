@@ -22,4 +22,4 @@ python -m unittest discover -s tests -v   # suíte completa
 
 ## Última execução
 
-2026-12-02, Python 3.13 e R 4.3.3: **51 testes, todos aprovados**, incluindo a equivalência Python × R. A verificação remota de links (`check_links.py --rede`) é opt-in e não roda no CI.
+2026-12-02, Python 3.13 e R 4.3.3: **52 testes, todos aprovados**, incluindo a equivalência Python × R. A verificação remota de links (`check_links.py --rede`) é opt-in e não roda no CI.
